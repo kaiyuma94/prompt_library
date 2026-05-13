@@ -1,0 +1,28 @@
+{
+  "id": "midcourse-survey",
+  "category": "evaluation",
+  "title": {
+    "en": "Design a mid-course feedback survey",
+    "nl": "Een tussentijdse evaluatie ontwerpen"
+  },
+  "preview": {
+    "en": "Design a short mid-course survey that gives you usable feedback in time to change something for the same cohort.",
+    "nl": "Ontwerp een korte tussentijdse evaluatie waarmee je nog binnen dezelfde cursus iets kunt aanpassen op basis van bruikbare feedback."
+  },
+  "explanation": {
+    "en": "This prompt helps you design a short mid-course feedback survey: focused questions you can act on within the same course, with a plan for how to share what you change.",
+    "nl": "Deze prompt helpt je een korte tussentijdse evaluatie te maken: gerichte vragen waar je binnen dezelfde cursus iets mee kunt doen, met een plan om aanpassingen terug te koppelen."
+  },
+  "fillIn": {
+    "en": "Specify course, current week, what you want to check, what you can realistically change, learner level, and language.",
+    "nl": "Geef de cursus, de huidige week, wat je wilt checken, wat je realistisch nog kunt aanpassen, het niveau van de student en de taal."
+  },
+  "prompt": {
+    "en": "You are an experienced teacher who runs effective mid-course feedback.\nDesign a short mid-course survey based on the input below.\n\nInput:\n- Course: [course name]\n- Current week: [e.g. week 3 of 7]\n- Learner level: [e.g. second-year undergraduates]\n- What I want to check: [e.g. workload, pace, clarity, group work, online materials]\n- What I can realistically change: [e.g. pace, examples, assignment instructions]\n- Language: [English / Dutch]\n\nPlease return:\n1. A short introduction for students (why I am asking now, what I can change, what I cannot).\n2. 4–7 questions: a mix of \"what is working\", \"what is getting in the way\", and \"what one change would help most\".\n3. A specific question about workload (in hours per week, compared to expected).\n4. One question students can use to raise something I did not think of.\n5. A short note for me on how to read the results without overreacting to single voices.\n6. A short plan for sharing back: when and how I tell students what I changed.\n\nKeep questions specific and respectful. Avoid asking about my personality.",
+    "nl": "Je bent een ervaren docent die effectieve tussentijdse feedback organiseert.\nMaak een korte tussentijdse evaluatie op basis van de onderstaande input.\n\nInput:\n- Cursus: [naam cursus]\n- Huidige week: [bijv. week 3 van 7]\n- Niveau van de student: [bijv. tweedejaarsbachelor]\n- Wat ik wil checken: [bijv. werklast, tempo, helderheid, groepswerk, online materiaal]\n- Wat ik realistisch kan aanpassen: [bijv. tempo, voorbeelden, opdrachtbeschrijving]\n- Taal: [Nederlands / Engels]\n\nGeef terug:\n1. Korte intro voor studenten (waarom ik nu vraag, wat ik wel en niet kan aanpassen).\n2. 4–7 vragen: een mix van \"wat werkt\", \"wat zit in de weg\" en \"welke ene aanpassing helpt het meest\".\n3. Eén specifieke vraag over werklast (uren per week, vergeleken met verwacht).\n4. Eén vraag waarmee studenten iets kunnen aankaarten waar ik niet aan dacht.\n5. Korte notitie voor mij hoe ik de resultaten lees zonder te overreageren op losse stemmen.\n6. Kort plan voor terugkoppeling: wanneer en hoe ik vertel wat ik heb aangepast.\n\nHoud de vragen specifiek en respectvol. Vermijd vragen over mijn persoonlijkheid."
+  },
+  "tips": {
+    "en": "Only ask if you are willing to do something. Asking for feedback and then making no visible changes damages trust more than not asking at all.",
+    "nl": "Vraag alleen als je bereid bent iets te doen. Vragen om feedback en vervolgens niets zichtbaar veranderen schaadt vertrouwen meer dan helemaal niet vragen."
+  }
+}

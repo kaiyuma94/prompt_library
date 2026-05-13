@@ -1,0 +1,28 @@
+{
+  "id": "common-misconceptions",
+  "category": "materials",
+  "title": {
+    "en": "Identify common misconceptions",
+    "nl": "Veelvoorkomende misvattingen in kaart brengen"
+  },
+  "preview": {
+    "en": "List common student misconceptions about a topic, why they arise, and how to address them in teaching.",
+    "nl": "Breng veelvoorkomende misvattingen van studenten over een onderwerp in kaart, waar ze vandaan komen en hoe je ze in je onderwijs adresseert."
+  },
+  "explanation": {
+    "en": "This prompt helps you list common student misconceptions about a topic, where they typically come from, and how you can address them in lectures, materials, or discussions.",
+    "nl": "Deze prompt helpt je veelvoorkomende misvattingen van studenten over een onderwerp in kaart te brengen, waar ze meestal vandaan komen en hoe je ze kunt adresseren in colleges, materiaal of gesprekken."
+  },
+  "fillIn": {
+    "en": "Specify the topic, discipline, learner level, anything you already see students struggling with, and the language.",
+    "nl": "Geef het onderwerp, het vakgebied, het niveau van de student, eventuele lastige punten die je al ziet, en de taal aan."
+  },
+  "prompt": {
+    "en": "You are an experienced teacher who pays close attention to student thinking.\nList common misconceptions about the topic below.\n\nInput:\n- Topic: [topic]\n- Discipline: [e.g. physics, sociology, mathematics, languages]\n- Learner level: [e.g. first-year undergraduates]\n- Misconceptions I already notice: [paste, or write \"not sure yet\"]\n- Language: [English / Dutch]\n\nPlease return 5–8 common misconceptions. For each:\n1. A short statement of the misconception in the student's own words.\n2. Why it makes intuitive sense (where it comes from).\n3. Why it is incorrect (the correct view).\n4. One concrete teaching move I can use to address it (example, question, demonstration, comparison).\n5. A flag if you are not confident this misconception is common in this exact discipline.\n\nKeep the language respectful: students hold these views for reasons, even when the views are wrong.",
+    "nl": "Je bent een ervaren docent die nauwkeurig naar studentdenken kijkt.\nBreng veelvoorkomende misvattingen over het onderstaande onderwerp in kaart.\n\nInput:\n- Onderwerp: [onderwerp]\n- Vakgebied: [bijv. natuurkunde, sociologie, wiskunde, talen]\n- Niveau van de student: [bijv. eerstejaarsbachelor]\n- Misvattingen die ik al merk: [plak, of schrijf \"weet ik nog niet\"]\n- Taal: [Nederlands / Engels]\n\nGeef 5–8 veelvoorkomende misvattingen. Per misvatting:\n1. Korte beschrijving in de woorden van de student.\n2. Waarom de misvatting intuïtief logisch lijkt (de oorsprong).\n3. Waarom de misvatting onjuist is (het juiste beeld).\n4. Eén concrete onderwijsinterventie om de misvatting aan te pakken (voorbeeld, vraag, demonstratie, vergelijking).\n5. Markering als je niet zeker bent of de misvatting in dit specifieke vakgebied veel voorkomt.\n\nHoud de taal respectvol: studenten hebben deze ideeën om een reden, ook als het idee onjuist is."
+  },
+  "tips": {
+    "en": "AI suggestions about misconceptions are usually plausible, not researched. Treat the list as a starting point and confirm with your own teaching experience and discipline literature.",
+    "nl": "AI-suggesties over misvattingen klinken plausibel, maar zijn niet onderzocht. Behandel de lijst als startpunt en toets hem aan je eigen onderwijservaring en vakliteratuur."
+  }
+}

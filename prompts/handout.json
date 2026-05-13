@@ -1,0 +1,28 @@
+{
+  "id": "handout",
+  "category": "materials",
+  "title": {
+    "en": "Create a one-page student handout",
+    "nl": "Een one-page handout voor studenten maken"
+  },
+  "preview": {
+    "en": "Turn your lecture notes or topic outline into a clear, structured one-page handout for students.",
+    "nl": "Zet je collegenotities of onderwerpoverzicht om in een heldere, gestructureerde one-pager voor studenten."
+  },
+  "explanation": {
+    "en": "This prompt helps you turn your notes or topic outline into a concise one-page handout for students, with key concepts, examples, common pitfalls, and pointers for further study.",
+    "nl": "Deze prompt helpt je je notities of onderwerpoverzicht om te zetten in een beknopte one-pager voor studenten, met kernconcepten, voorbeelden, valkuilen en aanwijzingen voor verdere studie."
+  },
+  "fillIn": {
+    "en": "Paste your notes or outline, specify topic, learner level, intended use (in class or self-study), tone, and language.",
+    "nl": "Plak je notities of overzicht en geef het onderwerp, het niveau van de student, het beoogde gebruik (in de les of zelfstudie), de toon en de taal aan."
+  },
+  "prompt": {
+    "en": "You are an experienced teacher who writes clear student handouts.\nTurn the notes below into a one-page handout.\n\nNotes / outline:\n[paste your notes or outline]\n\nContext:\n- Topic: [topic]\n- Course: [course name]\n- Learner level: [e.g. second-year undergraduates]\n- Intended use: [e.g. distributed in class, self-study, exam preparation]\n- Tone: [friendly / professional / neutral]\n- Language: [English / Dutch]\n\nPlease structure the handout as:\n1. Title and a one-line learning objective for the handout.\n2. Three or four key concepts with short definitions or summaries.\n3. One worked example or short illustration.\n4. Two or three common mistakes or misconceptions and how to avoid them.\n5. Three quick self-check questions students can use.\n6. A short pointer for further reading or practice.\n\nKeep it to one page in plain language. Use short paragraphs and bullets. Do not invent facts beyond my notes; if something is missing, mark it with [add by teacher].",
+    "nl": "Je bent een ervaren docent die heldere studenthandouts schrijft.\nMaak van de onderstaande notities een one-page handout.\n\nNotities / overzicht:\n[plak je notities of overzicht]\n\nContext:\n- Onderwerp: [onderwerp]\n- Cursus: [naam cursus]\n- Niveau van de student: [bijv. tweedejaarsbachelor]\n- Beoogd gebruik: [bijv. uitgedeeld in de les, zelfstudie, tentamenvoorbereiding]\n- Toon: [vriendelijk / professioneel / neutraal]\n- Taal: [Nederlands / Engels]\n\nStructureer de handout als:\n1. Titel en één leerdoel voor de handout in één zin.\n2. Drie of vier kernconcepten met korte definities of samenvattingen.\n3. Eén uitgewerkt voorbeeld of korte illustratie.\n4. Twee of drie veelgemaakte fouten of misvattingen en hoe je ze vermijdt.\n5. Drie korte zelftoetsvragen voor studenten.\n6. Korte aanwijzing voor verdere literatuur of oefening.\n\nHoud het op één pagina in heldere taal. Gebruik korte alinea's en bullets. Verzin geen feiten bovenop mijn notities; markeer ontbrekende inhoud met [aan te vullen door docent]."
+  },
+  "tips": {
+    "en": "Read the handout from a student's perspective. If anything is unclear, ambiguous, or duplicates the lecture without adding value, cut it before sharing.",
+    "nl": "Lees de handout vanuit het perspectief van een student. Schrap wat onduidelijk of dubbel is met het college en niets toevoegt, voordat je de handout deelt."
+  }
+}

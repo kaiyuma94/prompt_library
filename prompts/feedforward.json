@@ -1,0 +1,28 @@
+{
+  "id": "feedforward",
+  "category": "feedback",
+  "title": {
+    "en": "Turn feedback into feedforward",
+    "nl": "Feedback omzetten in feedforward"
+  },
+  "preview": {
+    "en": "Convert backward-looking feedback into concrete, forward-looking suggestions for the student's next piece of work.",
+    "nl": "Zet terugkijkende feedback om in concrete, vooruitkijkende suggesties voor het volgende werk van de student."
+  },
+  "explanation": {
+    "en": "This prompt helps you transform existing feedback (what the student did) into feedforward (what they can do next), so the student has clear, actionable steps for their next assignment, presentation, or learning activity.",
+    "nl": "Deze prompt helpt je bestaande feedback (wat de student deed) om te zetten in feedforward (wat de student kan doen), zodat de student concrete, bruikbare vervolgstappen heeft voor de volgende opdracht, presentatie of leeractiviteit."
+  },
+  "fillIn": {
+    "en": "Paste the existing feedback, describe what the student will do next, specify learner level, tone, and language.",
+    "nl": "Plak de bestaande feedback, beschrijf wat de student als volgende gaat doen en geef het niveau van de student, de toon en de taal aan."
+  },
+  "prompt": {
+    "en": "You are an experienced teacher who coaches learners.\nTurn the feedback below into forward-looking suggestions for the student's next piece of work.\n\nOriginal feedback:\n[paste the existing feedback]\n\nWhat the student will do next:\n[describe the next assignment, presentation, project, or activity]\n\nContext:\n- Learner level: [e.g. second-year undergraduate]\n- Tone: [supportive / professional / neutral]\n- Language: [English / Dutch]\n\nPlease return:\n1. A short bridge that connects what the student did to what they can do next.\n2. Three to five concrete, doable next steps, each one based on a point from the original feedback.\n3. For each step, a short \"how to start\" suggestion (1 sentence).\n4. One question the student can ask themselves while working on the next task.\n\nRules:\n- Keep the language forward-looking (\"next time you could...\", \"in your next draft, try...\").\n- Do not invent new criticisms beyond the original feedback.\n- Be specific, practical, and respectful.",
+    "nl": "Je bent een ervaren docent die studenten coacht.\nZet de onderstaande feedback om in vooruitkijkende suggesties voor het volgende werk van de student.\n\nOorspronkelijke feedback:\n[plak de bestaande feedback]\n\nWat de student als volgende gaat doen:\n[beschrijf de volgende opdracht, presentatie, project of activiteit]\n\nContext:\n- Niveau van de student: [bijv. tweedejaarsbachelor]\n- Toon: [ondersteunend / professioneel / neutraal]\n- Taal: [Nederlands / Engels]\n\nGeef terug:\n1. Een korte brug tussen wat de student deed en wat hij/zij nu kan doen.\n2. Drie tot vijf concrete, haalbare vervolgstappen, elk gebaseerd op een punt uit de oorspronkelijke feedback.\n3. Per stap een korte \"hoe begin je\"-suggestie (1 zin).\n4. Eén vraag die de student zichzelf kan stellen tijdens de volgende taak.\n\nRegels:\n- Houd de taal vooruitkijkend (\"de volgende keer kun je...\", \"probeer in je volgende concept...\").\n- Verzin geen nieuwe kritiek bovenop de oorspronkelijke feedback.\n- Wees specifiek, praktisch en respectvol."
+  },
+  "tips": {
+    "en": "Feedforward works best when the student has time and a clear next task to apply it to. If there is no next assignment soon, link the steps to longer-term skill building.",
+    "nl": "Feedforward werkt het best als de student tijd heeft en een duidelijke volgende taak waar hij/zij het op kan toepassen. Is er geen vervolgopdracht op korte termijn, koppel de stappen dan aan vaardigheden voor de langere termijn."
+  }
+}

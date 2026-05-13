@@ -1,0 +1,28 @@
+{
+  "id": "flashcards",
+  "category": "learning",
+  "title": {
+    "en": "Generate flashcards (Q&A pairs)",
+    "nl": "Flashcards (vraag-antwoord) maken"
+  },
+  "preview": {
+    "en": "Generate clear, level-appropriate flashcards (question on one side, answer on the other) from your source material.",
+    "nl": "Maak heldere, niveaupassende flashcards (vraag voor, antwoord achter) op basis van je bronmateriaal."
+  },
+  "explanation": {
+    "en": "This prompt helps you generate flashcards (Q&A pairs) for active recall, based on your topic or source material, at a level that fits your students.",
+    "nl": "Deze prompt helpt je flashcards te maken (vraag-antwoordparen) voor actief ophalen, op basis van een onderwerp of bronmateriaal, op een niveau dat past bij je studenten."
+  },
+  "fillIn": {
+    "en": "Provide the topic or paste source text, learner level, number of cards, type of cards (definition, concept, application, etc.), and language.",
+    "nl": "Geef het onderwerp of plak een bron, het niveau van de student, het aantal kaartjes, het type (definitie, concept, toepassing enz.) en de taal."
+  },
+  "prompt": {
+    "en": "You are an experienced teacher who creates flashcards for active recall.\nCreate flashcards based on the input below.\n\nInput:\n- Topic: [topic]\n- Source material: [paste your text, or write \"please base on the topic\"]\n- Learner level: [e.g. first-year undergraduates]\n- Number of cards: [e.g. 20]\n- Card types: [definition / concept / example-to-name / application / mix]\n- Language: [English / Dutch]\n\nFor each card, return:\n- Front: one clear question, term, or prompt.\n- Back: a concise answer (no more than 2–3 sentences) and, where helpful, a short reminder of why.\n- Tag: which subtopic the card covers.\n\nRules:\n- Avoid trivia. Each card should support a learning goal, not a random fact.\n- Avoid cards where the front gives away the answer.\n- Avoid combining two ideas in one card.\n- Flag any card I should verify against my own course materials.",
+    "nl": "Je bent een ervaren docent die flashcards maakt voor actief ophalen.\nMaak flashcards op basis van de onderstaande input.\n\nInput:\n- Onderwerp: [onderwerp]\n- Bronmateriaal: [plak je tekst, of schrijf \"baseer op het onderwerp\"]\n- Niveau van de student: [bijv. eerstejaarsbachelor]\n- Aantal kaartjes: [bijv. 20]\n- Type kaartjes: [definitie / concept / voorbeeld-naar-term / toepassing / mix]\n- Taal: [Nederlands / Engels]\n\nGeef per kaartje:\n- Voorkant: één heldere vraag, term of prompt.\n- Achterkant: beknopt antwoord (max. 2–3 zinnen) en waar nuttig een korte toelichting van het waarom.\n- Tag: welk subonderwerp het kaartje dekt.\n\nRegels:\n- Vermijd weetjes. Elk kaartje hoort bij een leerdoel, niet bij een willekeurig feitje.\n- Vermijd kaartjes waarbij de voorkant het antwoord weggeeft.\n- Combineer niet twee ideeën in één kaartje.\n- Markeer welk kaartje ik moet verifiëren aan de hand van mijn cursusmateriaal."
+  },
+  "tips": {
+    "en": "Flashcards work best when students make them themselves. Use AI-generated cards as a starting point and invite students to add and rephrase their own.",
+    "nl": "Flashcards werken het best als studenten ze zelf maken. Gebruik AI-gegenereerde kaartjes als startpunt en nodig studenten uit om eigen kaartjes toe te voegen en te herschrijven."
+  }
+}

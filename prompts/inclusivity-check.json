@@ -1,0 +1,28 @@
+{
+  "id": "inclusivity-check",
+  "category": "evaluation",
+  "title": {
+    "en": "Check a course for inclusivity and accessibility",
+    "nl": "Een cursus checken op inclusiviteit en toegankelijkheid"
+  },
+  "preview": {
+    "en": "Get a structured check of your course materials, assignments, and examples for inclusivity and accessibility issues.",
+    "nl": "Krijg een gestructureerde check van je cursusmateriaal, opdrachten en voorbeelden op inclusiviteit en toegankelijkheid."
+  },
+  "explanation": {
+    "en": "This prompt helps you check a course or session for inclusivity and accessibility issues: language, examples, assumptions about prior knowledge or background, choices in materials, and formats of assessment.",
+    "nl": "Deze prompt helpt je een cursus of les te checken op inclusiviteit en toegankelijkheid: taal, voorbeelden, aannames over voorkennis of achtergrond, materiaalkeuzes en toetsvormen."
+  },
+  "fillIn": {
+    "en": "Paste a sample of your materials, syllabus, or assignment briefs, and specify the learner level, language, and any specific concerns.",
+    "nl": "Plak een fragment van je materiaal, studiehandleiding of opdrachten en geef het niveau van de student, de taal en eventuele specifieke zorgen aan."
+  },
+  "prompt": {
+    "en": "You are an experienced teacher who pays attention to inclusivity and accessibility.\nReview the material below and flag possible issues.\n\nMaterial (sample):\n[paste material, syllabus excerpt, or assignment brief]\n\nContext:\n- Course: [course name]\n- Learner level: [e.g. second-year undergraduates]\n- Cohort information I can share: [e.g. mixed first-language, students working alongside study, students with disabilities]\n- Specific concerns: [optional]\n- Language: [English / Dutch]\n\nPlease review the material on:\n1. Language: assumed proficiency, jargon, idioms that may not travel.\n2. Examples and case content: representation, stereotypes, narrow contexts.\n3. Assumptions about prior knowledge, background, family situation, or financial resources.\n4. Materials and tools: cost, technical requirements, captioning, alt-text, screen-reader friendliness.\n5. Assessment formats: are there alternative paths to demonstrate the same learning?\n6. Tone and culture: signals that some students are welcome and others less so.\n\nReturn:\n- A short overall summary.\n- A prioritised list of concrete, low-cost first changes.\n- A short note for me on what I should not change without consulting students or specialists.\n\nUse cautious language. Inclusivity is contextual; I know my students better than you do.",
+    "nl": "Je bent een ervaren docent die oog heeft voor inclusiviteit en toegankelijkheid.\nBeoordeel het onderstaande materiaal en markeer mogelijke knelpunten.\n\nMateriaal (fragment):\n[plak materiaal, fragment van de studiehandleiding of opdrachtbeschrijving]\n\nContext:\n- Cursus: [naam cursus]\n- Niveau van de student: [bijv. tweedejaarsbachelor]\n- Wat ik over de groep kan delen: [bijv. gemengde eerste taal, studenten die werken naast hun studie, studenten met een beperking]\n- Specifieke zorgen: [optioneel]\n- Taal: [Nederlands / Engels]\n\nBeoordeel op:\n1. Taal: veronderstelde vaardigheid, jargon, idioom dat niet voor iedereen werkt.\n2. Voorbeelden en casuïstiek: representatie, stereotypen, smalle contexten.\n3. Aannames over voorkennis, achtergrond, gezinssituatie of financiële middelen.\n4. Materialen en tools: kosten, technische eisen, ondertiteling, alt-tekst, geschikt voor schermlezers.\n5. Toetsvormen: zijn er alternatieve manieren om hetzelfde leren aan te tonen?\n6. Toon en cultuur: signalen dat sommige studenten zich welkom voelen en andere minder.\n\nGeef terug:\n- Korte algemene samenvatting.\n- Geprioriteerde lijst met concrete, kleine eerste aanpassingen.\n- Korte notitie voor mij over wat ik niet moet veranderen zonder overleg met studenten of specialisten.\n\nGebruik voorzichtige formuleringen. Inclusiviteit is contextafhankelijk; ik ken mijn studenten beter dan jij."
+  },
+  "tips": {
+    "en": "An AI check is a useful starting point, not a verdict. Combine it with conversations with students, accessibility specialists, and colleagues from different backgrounds.",
+    "nl": "Een AI-check is een nuttig startpunt, geen oordeel. Combineer hem met gesprekken met studenten, toegankelijkheidsspecialisten en collega's met diverse achtergronden."
+  }
+}

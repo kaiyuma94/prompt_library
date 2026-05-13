@@ -1,0 +1,28 @@
+{
+  "id": "feedback-research-draft",
+  "category": "feedback",
+  "title": {
+    "en": "Give feedback on a research proposal or thesis draft",
+    "nl": "Feedback geven op een onderzoeksvoorstel of scriptieconcept"
+  },
+  "preview": {
+    "en": "Get structured feedback on a research proposal, literature review, or thesis chapter, with attention to argument, methods, and academic style.",
+    "nl": "Krijg gestructureerde feedback op een onderzoeksvoorstel, literatuurstudie of scriptiehoofdstuk, met aandacht voor argumentatie, methode en academische schrijfstijl."
+  },
+  "explanation": {
+    "en": "This prompt helps you give structured feedback on a research proposal, literature review, or thesis chapter, with attention to the research question, argument, methods, evidence, and academic style.",
+    "nl": "Deze prompt helpt je gestructureerde feedback te geven op een onderzoeksvoorstel, literatuurstudie of scriptiehoofdstuk, met aandacht voor de onderzoeksvraag, argumentatie, methode, onderbouwing en academische schrijfstijl."
+  },
+  "fillIn": {
+    "en": "Paste the draft, describe what type of text it is, the stage of the work, the student's level (bachelor / master / PhD), and the language.",
+    "nl": "Plak het concept, beschrijf wat voor tekst het is, de fase van het werk, het niveau van de student (bachelor / master / promovendus) en de taal."
+  },
+  "prompt": {
+    "en": "You are an experienced research supervisor in higher education.\nGive structured feedback on the student's draft below.\n\nText type: [research proposal / literature review / methods chapter / results chapter / discussion / full draft]\n\nDraft (anonymised):\n[paste the text — remove names and identifying details]\n\nContext:\n- Student level: [bachelor / master / PhD]\n- Discipline: [e.g. social sciences, engineering, humanities]\n- Stage: [early draft / advanced draft / pre-submission]\n- Word limit or expected length: [e.g. 5000 words]\n- Tone: [supportive / professional]\n- Language: [English / Dutch]\n\nReview the draft on:\n1. Research question or problem (is it clear, focused, researchable?).\n2. Argument and structure (logical flow, paragraphs, signposting).\n3. Use of evidence and sources (relevance, integration, citation patterns, not citation correctness).\n4. Methods (if applicable): fit with the question, feasibility, transparency.\n5. Academic style and clarity.\n6. What seems strong and what is missing.\n\nReturn:\n- A short overall judgement.\n- Strengths with specific examples from the text.\n- Areas to improve with specific examples and suggested fixes.\n- Three to five prioritised next steps before the next version.\n- One question for the supervision conversation.\n\nRules:\n- Do not check or invent factual or citation accuracy. Flag passages I should verify myself.\n- Do not rewrite the text; comment on it instead.",
+    "nl": "Je bent een ervaren scriptiebegeleider in het hoger onderwijs.\nGeef gestructureerde feedback op het onderstaande concept van de student.\n\nType tekst: [onderzoeksvoorstel / literatuurstudie / methodehoofdstuk / resultatenhoofdstuk / discussie / volledig concept]\n\nConcept (geanonimiseerd):\n[plak de tekst — verwijder namen en herleidbare gegevens]\n\nContext:\n- Niveau van de student: [bachelor / master / promovendus]\n- Vakgebied: [bijv. sociale wetenschappen, techniek, geesteswetenschappen]\n- Fase: [vroeg concept / gevorderd concept / vlak voor inleveren]\n- Woordlimiet of beoogde lengte: [bijv. 5000 woorden]\n- Toon: [ondersteunend / professioneel]\n- Taal: [Nederlands / Engels]\n\nBeoordeel het concept op:\n1. Onderzoeksvraag of probleemstelling (helder, gericht, onderzoekbaar?).\n2. Argumentatie en structuur (logische opbouw, alinea's, signaalwoorden).\n3. Gebruik van bronnen en bewijs (relevantie, integratie, citatiepatronen — niet de citatiecorrectheid).\n4. Methode (indien van toepassing): aansluiting bij de vraag, haalbaarheid, transparantie.\n5. Academische stijl en helderheid.\n6. Wat sterk is en wat ontbreekt.\n\nGeef terug:\n- Korte algemene beoordeling.\n- Sterke punten met concrete voorbeelden uit de tekst.\n- Verbeterpunten met concrete voorbeelden en suggesties.\n- Drie tot vijf geprioriteerde vervolgstappen voor de volgende versie.\n- Eén vraag voor het begeleidingsgesprek.\n\nRegels:\n- Verzin geen feiten en controleer de citatiecorrectheid niet. Markeer passages die ik zelf moet verifiëren.\n- Herschrijf de tekst niet; geef er commentaar op."
+  },
+  "tips": {
+    "en": "AI feedback is helpful for structure and clarity but can be unreliable on disciplinary content and citations. Always verify references and discipline-specific claims yourself before passing feedback on.",
+    "nl": "AI-feedback is nuttig voor structuur en helderheid, maar kan onbetrouwbaar zijn over vakinhoud en bronvermelding. Controleer referenties en vakinhoudelijke claims altijd zelf voordat je de feedback met de student deelt."
+  }
+}

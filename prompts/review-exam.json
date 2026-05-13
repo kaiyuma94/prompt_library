@@ -1,0 +1,28 @@
+{
+  "id": "review-exam",
+  "category": "assessment",
+  "title": {
+    "en": "Review an exam paper for quality",
+    "nl": "Een tentamen beoordelen op kwaliteit"
+  },
+  "preview": {
+    "en": "Get a structured quality review of a draft exam: clarity, alignment with objectives, fairness, level, time pressure, and item quality.",
+    "nl": "Krijg een gestructureerde kwaliteitsbeoordeling van een concepttentamen: helderheid, aansluiting bij leerdoelen, eerlijkheid, niveau, tijdsdruk en kwaliteit van de vragen."
+  },
+  "explanation": {
+    "en": "This prompt helps you review a draft exam paper for clarity, alignment with the learning objectives, fairness, item quality, and overall balance, with concrete suggestions for improvement.",
+    "nl": "Deze prompt helpt je een conceptversie van een tentamen te beoordelen op helderheid, aansluiting bij de leerdoelen, eerlijkheid, kwaliteit van de vragen en algehele balans, met concrete verbetersuggesties."
+  },
+  "fillIn": {
+    "en": "Paste the exam questions and instructions, the matching learning objectives, the time allowed, the learner level, format (closed/open book), total marks, language, and any specific concerns.",
+    "nl": "Plak de tentamenvragen en instructies, de bijbehorende leerdoelen, de beschikbare tijd, het niveau van de student, de vorm (gesloten/open boek), totaal aantal punten, de taal en eventuele specifieke zorgen."
+  },
+  "prompt": {
+    "en": "You are an experienced assessor in higher education.\nReview the draft exam below and give me practical, prioritised feedback I can act on.\n\nExam (questions and instructions):\n[paste your exam paper here]\n\nLearning objectives the exam should cover:\n[paste your objectives]\n\nContext:\n- Course: [course name]\n- Learner level: [e.g. second-year undergraduates]\n- Time allowed: [e.g. 90 minutes]\n- Format: [e.g. closed book, open book, online proctored]\n- Total marks: [e.g. 100]\n- Specific concerns I want you to check: [optional]\n- Language: [English / Dutch]\n\nReview the exam on:\n1. Clarity of instructions and individual questions.\n2. Alignment between questions and learning objectives (which objectives are over- or under-covered?).\n3. Fairness and accessibility (language, examples, assumptions about prior knowledge).\n4. Item quality (ambiguity, double-barrelled questions, trick wording, cueing across items).\n5. Cognitive level and balance (mix of recall, application, analysis).\n6. Time pressure: is the paper realistically doable in the time given?\n7. Concrete suggestions to improve weak items.\n\nReturn:\n- A short overall summary.\n- An objective-coverage table (objective → which questions test it).\n- Item-by-item flags (only for items that need attention).\n- A prioritised list of suggested fixes.\n- A note on any factual content I should double-check.",
+    "nl": "Je bent een ervaren beoordelaar in het hoger onderwijs.\nBeoordeel het onderstaande concepttentamen en geef mij praktische, geprioriteerde feedback waar ik direct mee aan de slag kan.\n\nTentamen (vragen en instructies):\n[plak hier het tentamen]\n\nLeerdoelen die het tentamen moet dekken:\n[plak de leerdoelen]\n\nContext:\n- Cursus: [naam cursus]\n- Niveau van de student: [bijv. tweedejaarsbachelor]\n- Beschikbare tijd: [bijv. 90 minuten]\n- Vorm: [bijv. gesloten boek, open boek, online proctored]\n- Totaal aantal punten: [bijv. 100]\n- Specifieke punten waar ik op wil laten letten: [optioneel]\n- Taal: [Nederlands / Engels]\n\nBeoordeel het tentamen op:\n1. Helderheid van de instructies en de afzonderlijke vragen.\n2. Aansluiting tussen vragen en leerdoelen (welke leerdoelen worden over- of ondervraagd?).\n3. Eerlijkheid en toegankelijkheid (taal, voorbeelden, aannames over voorkennis).\n4. Kwaliteit van de vragen (dubbelzinnigheid, dubbelvragen, strikvragen, cues tussen vragen).\n5. Cognitief niveau en balans (mix van reproductie, toepassing, analyse).\n6. Tijdsdruk: is het tentamen realistisch haalbaar binnen de beschikbare tijd?\n7. Concrete verbetersuggesties voor zwakke vragen.\n\nGeef terug:\n- Korte algemene samenvatting.\n- Tabel met dekking van leerdoelen (leerdoel → welke vragen toetsen het).\n- Markeringen per vraag (alleen voor vragen die aandacht nodig hebben).\n- Geprioriteerde lijst met voorgestelde aanpassingen.\n- Opmerking over feitelijke inhoud die ik moet verifiëren."
+  },
+  "tips": {
+    "en": "An AI review is a useful second pair of eyes, not a substitute for a human peer review. Always ask a colleague to do a final pass for high-stakes exams.",
+    "nl": "Een AI-review is een nuttig tweede paar ogen, geen vervanging voor collegiale toetsing. Laat bij belangrijke tentamens altijd nog een collega meekijken."
+  }
+}

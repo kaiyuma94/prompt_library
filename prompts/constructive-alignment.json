@@ -1,0 +1,28 @@
+{
+  "id": "constructive-alignment",
+  "category": "curriculum",
+  "title": {
+    "en": "Check constructive alignment",
+    "nl": "Constructieve afstemming controleren"
+  },
+  "preview": {
+    "en": "Check whether your learning outcomes, activities, and assessment line up, and get concrete suggestions where they don't.",
+    "nl": "Controleer of je leerdoelen, activiteiten en toetsing op elkaar aansluiten en krijg concrete suggesties waar dat niet zo is."
+  },
+  "explanation": {
+    "en": "This prompt helps you check the constructive alignment of a course: whether the learning outcomes, teaching and learning activities, and assessment all point in the same direction, and what to adjust where they don't.",
+    "nl": "Deze prompt helpt je de constructieve afstemming van een cursus te checken: of de leerdoelen, onderwijs- en leeractiviteiten en toetsing dezelfde kant op wijzen, en wat je kunt aanpassen waar dat niet zo is."
+  },
+  "fillIn": {
+    "en": "Paste your learning outcomes, your main teaching/learning activities, and your assessment plan; specify learner level and language.",
+    "nl": "Plak je leerdoelen, je belangrijkste onderwijs- en leeractiviteiten en je toetsplan; geef het niveau van de student en de taal aan."
+  },
+  "prompt": {
+    "en": "You are an experienced curriculum designer for higher education.\nCheck the constructive alignment of the course below.\n\nLearning outcomes:\n[paste your outcomes, one per line]\n\nTeaching and learning activities:\n[paste your activities: lectures, seminars, labs, online tasks, fieldwork, etc.]\n\nAssessment plan:\n[paste your assessment plan: formative and summative]\n\nContext:\n- Course: [course name]\n- Learner level: [e.g. second-year undergraduates]\n- Duration: [e.g. one semester]\n- Language: [English / Dutch]\n\nPlease return:\n1. An alignment table with one row per learning outcome and three columns: outcome → activities that support it → assessment(s) that measure it.\n2. A list of misalignments:\n   - Outcomes without supporting activities.\n   - Outcomes without matching assessment.\n   - Activities or assessments that do not match any outcome.\n3. A note on cognitive level mismatch (e.g. \"analyse\" outcomes assessed only with recall items).\n4. Three to five concrete, prioritised suggestions to improve alignment, the smallest ones first.\n5. Anything I should verify with my course documentation before changing.\n\nUse cautious language if my input is incomplete.",
+    "nl": "Je bent een ervaren curriculumontwerper voor het hoger onderwijs.\nControleer de constructieve afstemming van de onderstaande cursus.\n\nLeerdoelen:\n[plak de leerdoelen, één per regel]\n\nOnderwijs- en leeractiviteiten:\n[plak de activiteiten: colleges, werkgroepen, labs, online taken, veldwerk enz.]\n\nToetsplan:\n[plak het toetsplan: formatief en summatief]\n\nContext:\n- Cursus: [naam cursus]\n- Niveau van de student: [bijv. tweedejaarsbachelor]\n- Duur: [bijv. één semester]\n- Taal: [Nederlands / Engels]\n\nGeef terug:\n1. Een afstemmingstabel met één rij per leerdoel en drie kolommen: doel → ondersteunende activiteiten → toetsing(en).\n2. Een lijst met afstemmingsproblemen:\n   - Leerdoelen zonder ondersteunende activiteiten.\n   - Leerdoelen zonder bijbehorende toetsing.\n   - Activiteiten of toetsen die bij geen leerdoel horen.\n3. Opmerking over verschillen in cognitief niveau (bijv. \"analyse\"-doelen die alleen via reproductievragen worden getoetst).\n4. Drie tot vijf concrete, geprioriteerde suggesties om de afstemming te verbeteren, met de kleinste eerst.\n5. Wat ik moet verifiëren in mijn cursusdocumentatie voordat ik iets verander.\n\nGebruik voorzichtige formuleringen als mijn input onvolledig is."
+  },
+  "tips": {
+    "en": "Alignment is not just bureaucratic. Outcomes that students cannot practise or that you cannot assess will not be learned, no matter how nicely they are written.",
+    "nl": "Afstemming is niet alleen administratief. Leerdoelen die studenten niet kunnen oefenen of die je niet kunt toetsen, worden niet geleerd, hoe mooi je ze ook formuleert."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "formative-assessment",
+  "category": "assessment",
+  "title": {
+    "en": "Design a formative assessment activity",
+    "nl": "Een formatieve toets of check ontwerpen"
+  },
+  "preview": {
+    "en": "Design a short, low-stakes activity to check student understanding during or right after a session.",
+    "nl": "Ontwerp een korte, laagdrempelige activiteit om begrip van studenten te checken tijdens of direct na een les."
+  },
+  "explanation": {
+    "en": "This prompt helps you design a short, low-stakes formative assessment that gives you and your students quick information about understanding, without grading pressure.",
+    "nl": "Deze prompt helpt je een korte, laagdrempelige formatieve toets te ontwerpen die jou en je studenten snel inzicht geeft in begrip, zonder beoordelingsdruk."
+  },
+  "fillIn": {
+    "en": "Specify the topic, learner level, group size, time available, preferred format (quiz, exit ticket, poll, think-pair-share, etc.), what you want to check, and the language.",
+    "nl": "Geef het onderwerp, het niveau van de student, de groepsgrootte, de beschikbare tijd, de voorkeurswerkvorm (quiz, exit ticket, poll, think-pair-share enz.), wat je wilt checken en de taal aan."
+  },
+  "prompt": {
+    "en": "You are an experienced teacher who designs effective formative assessment.\nDesign a short formative assessment activity based on the input below.\n\nInput:\n- Topic: [topic]\n- Course: [course name]\n- Learner level: [e.g. second-year undergraduates]\n- Group size: [e.g. 30 students]\n- Available time: [e.g. 5 minutes, 15 minutes]\n- Format preference: [e.g. quiz, exit ticket, poll, think-pair-share, one-minute paper, concept check, no preference]\n- What I want to check: [e.g. understanding of concept X, ability to apply Y]\n- Language: [English / Dutch]\n\nPlease create:\n1. A short description of the activity.\n2. Step-by-step instructions for me (the teacher).\n3. The exact prompts or questions students see.\n4. What I should look for in their answers (signs of understanding and misunderstanding).\n5. A follow-up plan: what to do if many students struggle and what to do if most are fine.\n6. Optional: a quick way to make it anonymous or playful, if that fits the format.\n\nKeep it simple, low-stakes, and doable in the time available.",
+    "nl": "Je bent een ervaren docent die effectieve formatieve toetsing ontwerpt.\nOntwerp een korte formatieve activiteit op basis van de onderstaande input.\n\nInput:\n- Onderwerp: [onderwerp]\n- Cursus: [naam cursus]\n- Niveau van de student: [bijv. tweedejaarsbachelor]\n- Groepsgrootte: [bijv. 30 studenten]\n- Beschikbare tijd: [bijv. 5 minuten, 15 minuten]\n- Voorkeur werkvorm: [bijv. quiz, exit ticket, poll, think-pair-share, één-minuut-papier, conceptcheck, geen voorkeur]\n- Wat ik wil checken: [bijv. begrip van concept X, toepassing van Y]\n- Taal: [Nederlands / Engels]\n\nMaak:\n1. Korte beschrijving van de activiteit.\n2. Stapsgewijze instructie voor mij (de docent).\n3. De exacte vragen of prompts die studenten zien.\n4. Waar ik op moet letten in hun antwoorden (signalen van begrip en misverstanden).\n5. Vervolgplan: wat te doen als veel studenten het lastig vinden en wat te doen als de meesten het snappen.\n6. Optioneel: een snelle manier om de activiteit anoniem of speels te maken, als dat past.\n\nHoud het simpel, laagdrempelig en haalbaar in de beschikbare tijd."
+  },
+  "tips": {
+    "en": "Formative assessment works best when students see the goal and feel safe to be wrong. Avoid grading the activity itself; use the result to adapt your next teaching step.",
+    "nl": "Formatieve toetsing werkt het best als studenten het doel zien en zich veilig voelen om fouten te maken. Gebruik de activiteit niet om te beoordelen, maar om je vervolg aan te passen."
+  }
+}

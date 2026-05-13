@@ -1,0 +1,28 @@
+{
+  "id": "case-study",
+  "category": "materials",
+  "title": {
+    "en": "Create a case study",
+    "nl": "Een casus / case study maken"
+  },
+  "preview": {
+    "en": "Generate a realistic teaching case in any discipline, with background, materials, and discussion questions.",
+    "nl": "Maak een realistische onderwijscasus in elk vakgebied, met achtergrond, materiaal en discussievragen."
+  },
+  "explanation": {
+    "en": "This prompt helps you generate a realistic teaching case in your discipline (non-clinical), with background, data or documents, and questions for discussion, self-study, or assessment.",
+    "nl": "Deze prompt helpt je een realistische onderwijscasus te maken in jouw vakgebied (niet-klinisch), met achtergrond, gegevens of documenten en vragen voor discussie, zelfstudie of toetsing."
+  },
+  "fillIn": {
+    "en": "Specify discipline, topic, learner level, setting or context, complexity, intended use, and language. Optionally add characters or details to include or avoid.",
+    "nl": "Geef het vakgebied, het onderwerp, het niveau van de student, de setting of context, de complexiteit, het beoogde gebruik en de taal aan. Voeg optioneel personages of details toe die je wel of juist niet wilt opnemen."
+  },
+  "prompt": {
+    "en": "You are an experienced teacher and case writer in higher education.\nCreate a realistic teaching case for [learner level] in [course name].\n\nSpecifications:\n- Discipline: [e.g. business, public policy, history, software engineering, education, environmental science]\n- Topic or concept: [topic]\n- Setting / context: [e.g. a small organisation, a historical event, a research project, a community problem]\n- Complexity: [introductory / intermediate / advanced]\n- Intended use: [e.g. small-group discussion, self-study, written assignment, exam]\n- Characters or details to include or avoid: [optional]\n- Length: [e.g. half a page, two pages]\n- Language: [English / Dutch]\n\nPlease create the case with:\n1. A short title and one-paragraph hook.\n2. Background and context.\n3. Characters or stakeholders (anonymous, no real organisations).\n4. Relevant data, documents, or quotes (described, not invented as factual sources).\n5. A clear tension, decision, or problem the student must engage with.\n6. 3–6 discussion or analysis questions, mapped to the topic or learning objectives.\n7. A short teaching note for me: key learning points, alternative interpretations, and what to verify before use.\n\nKeep the case plausible, respectful, and free of stereotypes. Mark anything I should fact-check.",
+    "nl": "Je bent een ervaren docent en casusontwerper in het hoger onderwijs.\nMaak een realistische onderwijscasus voor [niveau van de student] in [vaknaam].\n\nSpecificaties:\n- Vakgebied: [bijv. bedrijfskunde, beleid, geschiedenis, software-engineering, onderwijs, milieuwetenschappen]\n- Onderwerp of concept: [onderwerp]\n- Setting / context: [bijv. een kleine organisatie, een historische gebeurtenis, een onderzoeksproject, een maatschappelijk vraagstuk]\n- Complexiteit: [introductie / gemiddeld / gevorderd]\n- Beoogd gebruik: [bijv. werkgroep, zelfstudie, schriftelijke opdracht, tentamen]\n- Personages of details om wel/niet op te nemen: [optioneel]\n- Lengte: [bijv. halve pagina, twee pagina's]\n- Taal: [Nederlands / Engels]\n\nMaak de casus met:\n1. Korte titel en een alinea als opening.\n2. Achtergrond en context.\n3. Personages of belanghebbenden (anoniem, geen echte organisaties).\n4. Relevante gegevens, documenten of citaten (beschreven, niet als echte bronnen verzonnen).\n5. Een duidelijke spanning, beslissing of probleem waar de student mee aan de slag gaat.\n6. 3–6 discussie- of analysevragen, gekoppeld aan het onderwerp of de leerdoelen.\n7. Korte docentennotitie: kernleerpunten, alternatieve interpretaties en wat ik moet verifiëren.\n\nHoud de casus plausibel, respectvol en stereotypevrij. Markeer wat ik feitelijk moet controleren."
+  },
+  "tips": {
+    "en": "AI cases can sound convincing but invent statistics, organisations, or laws. Treat any specific number, name, or law in the case as a draft and verify or replace it before use.",
+    "nl": "AI-casussen klinken vaak overtuigend maar verzinnen soms cijfers, organisaties of wetten. Behandel elk specifiek getal, naam of artikel in de casus als concept en verifieer of vervang het voordat je het gebruikt."
+  }
+}

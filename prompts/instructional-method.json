@@ -1,0 +1,28 @@
+{
+  "id": "instructional-method",
+  "category": "curriculum",
+  "title": {
+    "en": "Suggest an instructional method for a topic",
+    "nl": "Een werkvorm voorstellen bij een onderwerp"
+  },
+  "preview": {
+    "en": "Get suggestions for the best teaching methods for a specific topic, with reasons and trade-offs.",
+    "nl": "Krijg suggesties voor passende werkvormen bij een specifiek onderwerp, met onderbouwing en afwegingen."
+  },
+  "explanation": {
+    "en": "This prompt helps you choose an instructional method for a topic, by suggesting two or three approaches that fit the goal, with reasons, trade-offs, and a short outline of each.",
+    "nl": "Deze prompt helpt je een werkvorm te kiezen voor een onderwerp, door twee of drie passende opties voor te stellen met onderbouwing, afwegingen en een korte schets per optie."
+  },
+  "fillIn": {
+    "en": "Specify topic, learning goal, learner level, group size, time, available room / tools, constraints, and language.",
+    "nl": "Geef het onderwerp, de leerintentie, het niveau van de student, de groepsgrootte, de tijd, de beschikbare ruimte / middelen, eventuele beperkingen en de taal aan."
+  },
+  "prompt": {
+    "en": "You are an experienced teacher and curriculum designer.\nSuggest instructional methods for the topic below.\n\nInput:\n- Topic: [topic]\n- Specific learning goal: [paste your goal]\n- Course: [course name]\n- Learner level: [e.g. master students]\n- Group size: [e.g. 25 students]\n- Available time: [e.g. 90 minutes]\n- Available room / tools: [e.g. flexible classroom, online, lab]\n- Constraints: [e.g. limited preparation time, mixed-language group]\n- Language: [English / Dutch]\n\nPlease return:\n1. Two or three instructional methods that fit the goal (e.g. lecture with peer instruction, problem-based learning, role-play, lab exercise, jigsaw, debate, simulation).\n2. For each method:\n   - Why it fits this goal and group.\n   - What students do and what I do.\n   - A short outline (intro, main activity, debrief), with timing.\n   - Strengths.\n   - Trade-offs or risks.\n3. A short recommendation: which method I would pick if I want the safest option, and which one if I want the most learning.\n\nAvoid one-size-fits-all advice. Use the constraints I gave you.",
+    "nl": "Je bent een ervaren docent en curriculumontwerper.\nStel werkvormen voor bij het onderstaande onderwerp.\n\nInput:\n- Onderwerp: [onderwerp]\n- Specifiek leerdoel: [plak je doel]\n- Cursus: [naam cursus]\n- Niveau van de student: [bijv. masterstudenten]\n- Groepsgrootte: [bijv. 25 studenten]\n- Beschikbare tijd: [bijv. 90 minuten]\n- Beschikbare ruimte / middelen: [bijv. flexibele zaal, online, lab]\n- Beperkingen: [bijv. weinig voorbereidingstijd, gemengd-talige groep]\n- Taal: [Nederlands / Engels]\n\nGeef terug:\n1. Twee of drie werkvormen die passen bij het doel (bijv. hoorcollege met peer instruction, probleemgestuurd onderwijs, rollenspel, laboefening, jigsaw, debat, simulatie).\n2. Per werkvorm:\n   - Waarom hij past bij dit doel en deze groep.\n   - Wat de studenten doen en wat ik doe.\n   - Korte schets (intro, kernactiviteit, debrief) met tijden.\n   - Sterke punten.\n   - Afwegingen of risico's.\n3. Een korte aanbeveling: welke werkvorm ik zou kiezen voor de veiligste optie en welke voor de grootste leerwinst.\n\nVermijd algemene adviezen. Houd rekening met de beperkingen die ik heb aangegeven."
+  },
+  "tips": {
+    "en": "Pick the simplest method that achieves your goal. Novel, complex formats can backfire when you and your students are new to them.",
+    "nl": "Kies de eenvoudigste werkvorm waarmee je het doel haalt. Nieuwe, complexe vormen kunnen averechts werken als jij en je studenten ze nog niet kennen."
+  }
+}

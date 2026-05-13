@@ -1,0 +1,28 @@
+{
+  "id": "student-instructions",
+  "category": "learning",
+  "title": {
+    "en": "Write student instructions",
+    "nl": "Studentinstructies schrijven"
+  },
+  "preview": {
+    "en": "Write clear, student-facing instructions for an assignment, activity, or assessment.",
+    "nl": "Schrijf heldere instructies voor studenten bij een opdracht, activiteit of toets."
+  },
+  "explanation": {
+    "en": "This prompt helps you write or rewrite clear, student-facing instructions for an assignment, activity, or assessment, including what students must do, submit, how they are assessed, and the deadlines.",
+    "nl": "Deze prompt helpt je heldere studentinstructies te schrijven of herschrijven bij een opdracht, activiteit of toets, met wat studenten moeten doen, inleveren, hoe ze beoordeeld worden en de deadlines."
+  },
+  "fillIn": {
+    "en": "Paste the activity or assignment description and specify the course, learner level, type, available time, submission method, assessment, tone, and language.",
+    "nl": "Plak de activiteit- of opdrachtbeschrijving en geef de cursus, het niveau van de student, het type, de beschikbare tijd, de inlevermethode, de beoordeling, de toon en de taal aan."
+  },
+  "prompt": {
+    "en": "You are an experienced teacher who writes clear instructions for students.\nWrite or rewrite student-facing instructions for the activity below.\n\nActivity / assignment:\n[paste your assignment description, activity, or assessment briefing]\n\nContext:\n- Course: [course name]\n- Learner level: [e.g. second-year undergraduates]\n- Type: [e.g. assignment, group activity, exam preparation, e-learning, self-study]\n- Available time: [e.g. 2 weeks, 60 minutes in class]\n- Submission method: [e.g. uploaded PDF, presented in class, oral exam, or not applicable]\n- Assessment / grading: [e.g. pass-fail with rubric, formative, graded out of 10, or not applicable]\n- Tone: [e.g. clear and supportive, formal, neutral]\n- Language: [English / Dutch]\n\nPlease include:\n1. A short overview of the activity and its purpose.\n2. Learning objectives or what students will gain (1–3 lines).\n3. Step-by-step instructions for what students must do.\n4. What they must submit (if anything) and how.\n5. How they will be assessed (link to rubric if any).\n6. Deadlines and time expectations: [deadline date / time].\n7. Where to ask questions and how.\n8. A short note on academic integrity and responsible AI use, if relevant.\n\nUse direct, friendly language and avoid jargon.\nMark anything I still need to fill in with [in brackets].",
+    "nl": "Je bent een ervaren docent die heldere instructies voor studenten schrijft.\nSchrijf of herschrijf de studentinstructie voor de onderstaande activiteit.\n\nActiviteit / opdracht:\n[plak hier de opdrachtbeschrijving, activiteit of toetsbriefing]\n\nContext:\n- Cursus: [naam cursus]\n- Niveau van de student: [bijv. tweedejaars bachelor]\n- Type: [bijv. opdracht, groepswerk, tentamenvoorbereiding, e-learning, zelfstudie]\n- Beschikbare tijd: [bijv. 2 weken, 60 minuten in de les]\n- Inleveren via: [bijv. PDF in de leeromgeving, presentatie in de les, mondeling tentamen, of n.v.t.]\n- Beoordeling: [bijv. voldoende/onvoldoende met rubric, formatief, cijfer t/m 10, of n.v.t.]\n- Toon: [bijv. helder en ondersteunend, formeel, neutraal]\n- Taal: [Nederlands / Engels]\n\nNeem op:\n1. Korte beschrijving van de activiteit en het doel.\n2. Leerdoelen of wat de student ervan leert (1–3 regels).\n3. Stapsgewijze instructie voor wat studenten moeten doen.\n4. Wat ze moeten inleveren (indien van toepassing) en hoe.\n5. Hoe ze beoordeeld worden (verwijzing naar rubric indien aanwezig).\n6. Deadlines en tijdsinschatting: [deadlinedatum / tijd].\n7. Waar en hoe ze vragen kunnen stellen.\n8. Korte opmerking over academische integriteit en verantwoord AI-gebruik, indien relevant.\n\nGebruik directe, vriendelijke taal en vermijd jargon.\nMarkeer met [tussen haakjes] wat ik nog moet invullen."
+  },
+  "tips": {
+    "en": "Read the instructions as if you were a student. If anything is unclear, ambiguous, or could be interpreted differently, revise it before publishing.",
+    "nl": "Lees de instructies alsof je student bent. Als iets onduidelijk is of voor meerdere uitleg vatbaar, pas het dan aan voordat je het publiceert."
+  }
+}

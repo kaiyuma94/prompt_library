@@ -1,0 +1,28 @@
+{
+  "id": "improvement-proposal",
+  "category": "evaluation",
+  "title": {
+    "en": "Draft a course improvement proposal",
+    "nl": "Een verbetervoorstel voor een cursus schrijven"
+  },
+  "preview": {
+    "en": "Draft a short proposal to improve a course, with rationale, planned changes, costs, and how success will be measured.",
+    "nl": "Maak een kort verbetervoorstel voor een cursus, met onderbouwing, geplande aanpassingen, kosten en hoe je succes meet."
+  },
+  "explanation": {
+    "en": "This prompt helps you draft a short, structured course improvement proposal for a programme committee, head of department, or curriculum review: what to change, why, what it costs, and how success will be measured.",
+    "nl": "Deze prompt helpt je een kort, gestructureerd verbetervoorstel te schrijven voor een opleidingscommissie, leidinggevende of curriculumcommissie: wat je wilt veranderen, waarom, wat het kost en hoe je succes meet."
+  },
+  "fillIn": {
+    "en": "Specify the course, what triggered the proposal, the main proposed changes, who needs to approve it, available resources, and the language.",
+    "nl": "Geef de cursus, de aanleiding, de belangrijkste voorstellen, wie het moet goedkeuren, beschikbare middelen en de taal aan."
+  },
+  "prompt": {
+    "en": "You are an experienced teacher who writes clear improvement proposals.\nDraft a short improvement proposal based on the input below.\n\nInput:\n- Course or programme: [name]\n- Trigger / evidence: [e.g. evaluation results, exam outcomes, peer review, accreditation]\n- Proposed changes: [paste your ideas, or write \"please structure based on the trigger\"]\n- Audience: [e.g. programme committee, head of department, faculty board]\n- Available resources: [time, money, support]\n- Time horizon: [e.g. next academic year]\n- Language: [English / Dutch]\n\nPlease return a proposal of about one page with:\n1. A short executive summary (3–4 sentences): what, why, expected effect.\n2. Context and evidence (what triggered this, with cautious language).\n3. The proposed changes, prioritised, with a short rationale per change.\n4. Resource implications (time, support, cost) and dependencies.\n5. Risks and how to handle them.\n6. How success will be measured (with realistic indicators, not vague claims).\n7. A short timeline.\n8. A list of decisions or approvals needed.\n\nKeep the tone professional and constructive. Avoid blaming individuals.",
+    "nl": "Je bent een ervaren docent die heldere verbetervoorstellen schrijft.\nMaak een kort verbetervoorstel op basis van de onderstaande input.\n\nInput:\n- Cursus of opleiding: [naam]\n- Aanleiding / onderbouwing: [bijv. evaluatieresultaten, tentamenuitkomsten, collegiale review, accreditatie]\n- Voorgestelde aanpassingen: [plak je ideeën, of schrijf \"structureer op basis van de aanleiding\"]\n- Doelgroep: [bijv. opleidingscommissie, afdelingshoofd, faculteitsbestuur]\n- Beschikbare middelen: [tijd, geld, ondersteuning]\n- Tijdspad: [bijv. komend studiejaar]\n- Taal: [Nederlands / Engels]\n\nMaak een voorstel van ongeveer één pagina met:\n1. Korte managementsamenvatting (3–4 zinnen): wat, waarom, verwacht effect.\n2. Context en onderbouwing (wat de aanleiding was, met voorzichtige formuleringen).\n3. Voorgestelde aanpassingen, geprioriteerd, met korte motivatie per aanpassing.\n4. Wat dit kost (tijd, ondersteuning, geld) en afhankelijkheden.\n5. Risico's en hoe ermee om te gaan.\n6. Hoe succes wordt gemeten (realistische indicatoren, geen vage beloftes).\n7. Korte planning.\n8. Lijst met benodigde besluiten of goedkeuringen.\n\nHoud de toon professioneel en constructief. Vermijd verwijten naar personen."
+  },
+  "tips": {
+    "en": "Proposals succeed when they are concrete and modest. Pair big ideas with at least one small change that can start next term without new approval.",
+    "nl": "Voorstellen slagen vooral als ze concreet en bescheiden zijn. Koppel grote ideeën aan minstens één kleine aanpassing die volgend blok al kan starten zonder nieuwe goedkeuring."
+  }
+}

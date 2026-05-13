@@ -1,0 +1,28 @@
+{
+  "id": "study-guide",
+  "category": "learning",
+  "title": {
+    "en": "Create a study guide for a topic",
+    "nl": "Een studiegids voor een onderwerp maken"
+  },
+  "preview": {
+    "en": "Create a study guide that helps students focus their preparation and self-assessment for a topic or unit.",
+    "nl": "Maak een studiegids waarmee studenten hun voorbereiding en zelftoetsing voor een onderwerp of unit kunnen richten."
+  },
+  "explanation": {
+    "en": "This prompt helps you create a student-facing study guide for a topic or unit, with key concepts, suggested order of study, self-check questions, and time estimates.",
+    "nl": "Deze prompt helpt je een studiegids voor studenten te maken bij een onderwerp of unit, met kernconcepten, een suggestie voor volgorde, zelftoetsvragen en een tijdsinschatting."
+  },
+  "fillIn": {
+    "en": "Specify topic, learner level, learning objectives or scope, available materials, total study time, and language.",
+    "nl": "Geef het onderwerp, het niveau van de student, de leerdoelen of afbakening, het beschikbare materiaal, de totale studietijd en de taal aan."
+  },
+  "prompt": {
+    "en": "You are an experienced teacher who writes student-friendly study guides.\nCreate a study guide for the topic below.\n\nInput:\n- Topic / unit: [topic]\n- Course: [course name]\n- Learner level: [e.g. first-year undergraduates]\n- Learning objectives or scope: [paste objectives or describe]\n- Materials students have: [paste links / chapters / videos, or describe]\n- Total study time available: [e.g. 4 hours over a week]\n- Language: [English / Dutch]\n\nPlease return a study guide students can use directly, including:\n1. A short orientation: \"what you will be able to do after this unit\".\n2. A suggested order of study, with realistic time estimates per step.\n3. Key concepts students should master, with a one-line description each.\n4. Two or three worked questions or examples students can use to practise.\n5. A short list of self-check questions with answers at the end of the guide.\n6. Common pitfalls and how to avoid them.\n7. A reminder of where to get help.\n\nWrite directly to students in clear, friendly language. Mark anything I still need to verify or replace with [check].",
+    "nl": "Je bent een ervaren docent die studentvriendelijke studiegidsen schrijft.\nMaak een studiegids voor het onderstaande onderwerp.\n\nInput:\n- Onderwerp / unit: [onderwerp]\n- Cursus: [naam cursus]\n- Niveau van de student: [bijv. eerstejaarsbachelor]\n- Leerdoelen of afbakening: [plak de leerdoelen of beschrijf]\n- Materiaal dat studenten hebben: [plak links / hoofdstukken / video's, of beschrijf]\n- Totale studietijd: [bijv. 4 uur over een week]\n- Taal: [Nederlands / Engels]\n\nGeef een studiegids die studenten direct kunnen gebruiken, met:\n1. Korte oriëntatie: \"wat je na deze unit kunt\".\n2. Voorgestelde volgorde van studie, met realistische tijdsinschatting per stap.\n3. Kernconcepten die de student moet beheersen, met een korte omschrijving.\n4. Twee of drie uitgewerkte vragen of voorbeelden om te oefenen.\n5. Een korte lijst met zelftoetsvragen, antwoorden achterin.\n6. Veelvoorkomende valkuilen en hoe je ze vermijdt.\n7. Verwijzing naar waar hulp te halen is.\n\nSchrijf rechtstreeks tegen de student in heldere, vriendelijke taal. Markeer met [check] wat ik nog moet verifiëren of vervangen."
+  },
+  "tips": {
+    "en": "Ask one student to test the guide before you publish it. If they cannot get started without you, the guide is not finished.",
+    "nl": "Laat één student de gids uitproberen voor je hem publiceert. Als die zonder jou niet aan de slag kan, is de gids nog niet klaar."
+  }
+}

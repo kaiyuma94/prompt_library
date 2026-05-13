@@ -1,0 +1,28 @@
+{
+  "id": "flipped-classroom",
+  "category": "curriculum",
+  "title": {
+    "en": "Design a flipped-classroom unit",
+    "nl": "Een flipped-classroom-unit ontwerpen"
+  },
+  "preview": {
+    "en": "Design a flipped-classroom unit: what students do before class, what happens during class, and how follow-up looks.",
+    "nl": "Ontwerp een flipped-classroom-unit: wat studenten voor de les doen, wat er in de les gebeurt en hoe het vervolg eruitziet."
+  },
+  "explanation": {
+    "en": "This prompt helps you design a flipped-classroom unit for a specific topic: what students do before class, how the contact session uses that preparation, and what students do afterwards.",
+    "nl": "Deze prompt helpt je een flipped-classroom-unit te ontwerpen voor een specifiek onderwerp: wat studenten voor de les doen, hoe de contactsessie gebruikmaakt van die voorbereiding en wat studenten daarna doen."
+  },
+  "fillIn": {
+    "en": "Specify topic, learner level, group size, length of the contact session, time budget for preparation, available digital tools, and language.",
+    "nl": "Geef het onderwerp, het niveau van de student, de groepsgrootte, de lengte van de contactsessie, het tijdsbudget voor voorbereiding, de beschikbare digitale middelen en de taal aan."
+  },
+  "prompt": {
+    "en": "You are an experienced teacher who designs flipped-classroom units.\nDesign a flipped-classroom unit for the topic below.\n\nInput:\n- Topic: [topic]\n- Course: [course name]\n- Learner level: [e.g. second-year undergraduates]\n- Group size: [e.g. 40 students]\n- Length of the contact session: [e.g. 90 minutes]\n- Reasonable preparation time for students: [e.g. 60 minutes]\n- Available digital tools / platform: [e.g. LMS, video platform, polling tool]\n- Language: [English / Dutch]\n\nPlease return:\n1. Learning intentions for the unit (3–5 short statements).\n2. Pre-class plan: what students watch / read / do, a few comprehension prompts, and a way to surface questions.\n3. In-class plan: time-stamped activities that build on the preparation (discussion, problem-solving, application).\n4. A short check of understanding during the session.\n5. Post-class plan: a small task to consolidate or extend.\n6. A risk-management note: what to do for students who didn't prepare and how to keep things fair.\n\nKeep the design realistic for the time and tools available.",
+    "nl": "Je bent een ervaren docent die flipped-classroom-units ontwerpt.\nOntwerp een flipped-classroom-unit voor het onderstaande onderwerp.\n\nInput:\n- Onderwerp: [onderwerp]\n- Cursus: [naam cursus]\n- Niveau van de student: [bijv. tweedejaarsbachelor]\n- Groepsgrootte: [bijv. 40 studenten]\n- Lengte contactsessie: [bijv. 90 minuten]\n- Redelijke voorbereidingstijd voor studenten: [bijv. 60 minuten]\n- Beschikbare digitale middelen / platform: [bijv. leeromgeving, videoplatform, pollingtool]\n- Taal: [Nederlands / Engels]\n\nGeef terug:\n1. Leerintenties voor de unit (3–5 korte zinnen).\n2. Plan voor voorbereiding: wat studenten kijken / lezen / doen, enkele begripsvragen en een manier om vragen op te halen.\n3. Plan voor de contactsessie: tijdgebonden activiteiten die voortbouwen op de voorbereiding (discussie, probleemoplossen, toepassen).\n4. Korte begripscheck tijdens de sessie.\n5. Plan voor na de les: een kleine taak om te consolideren of te verdiepen.\n6. Risicoplan: wat te doen voor studenten die zich niet hebben voorbereid en hoe je het eerlijk houdt.\n\nHoud het ontwerp realistisch binnen de tijd en middelen."
+  },
+  "tips": {
+    "en": "A flipped classroom only works if the in-class session genuinely depends on the preparation. If you could give the same lecture either way, students will stop preparing.",
+    "nl": "Een flipped classroom werkt alleen als de contactsessie echt afhangt van de voorbereiding. Als je dezelfde les ook zou kunnen geven zonder voorbereiding, stoppen studenten met voorbereiden."
+  }
+}

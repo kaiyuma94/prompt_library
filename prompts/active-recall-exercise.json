@@ -1,0 +1,28 @@
+{
+  "id": "active-recall-exercise",
+  "category": "learning",
+  "title": {
+    "en": "Design an active-recall exercise",
+    "nl": "Een actief-ophalen-oefening ontwerpen"
+  },
+  "preview": {
+    "en": "Design a short exercise that helps students remember and use what they learned, instead of re-reading their notes.",
+    "nl": "Ontwerp een korte oefening waarmee studenten ophalen wat ze geleerd hebben en het toepassen, in plaats van hun notities opnieuw te lezen."
+  },
+  "explanation": {
+    "en": "This prompt helps you design an active-recall exercise for students: a short, structured activity that asks them to retrieve and use what they have learned, rather than re-reading or highlighting.",
+    "nl": "Deze prompt helpt je een actief-ophalen-oefening voor studenten te ontwerpen: een korte, gestructureerde activiteit waarbij ze ophalen en toepassen wat ze geleerd hebben, in plaats van opnieuw lezen of markeren."
+  },
+  "fillIn": {
+    "en": "Specify topic, learner level, time available, whether the exercise is individual or in a small group, and language.",
+    "nl": "Geef het onderwerp, het niveau van de student, de beschikbare tijd, of de oefening individueel of in een klein groepje is en de taal aan."
+  },
+  "prompt": {
+    "en": "You are an experienced teacher who uses active recall in learning.\nDesign an active-recall exercise based on the input below.\n\nInput:\n- Topic: [topic]\n- Course: [course name]\n- Learner level: [e.g. second-year undergraduates]\n- Available time: [e.g. 15 minutes]\n- Setting: [individual / pair / small group / online]\n- Language: [English / Dutch]\n\nPlease return:\n1. A short description of the exercise and its goal.\n2. The instructions students see, step by step. The instructions should ask students to retrieve information from memory first, before consulting notes.\n3. The exact prompts or questions students answer.\n4. A short check at the end: how students can compare what they recalled with the correct content.\n5. A self-assessment grid (e.g. \"can recall easily / partially / not yet\") with what to do for each level.\n6. A short note for me on how to introduce the exercise so students take it seriously.\n\nKeep the activity low-stakes and supportive. Mark anything I should verify against my course materials.",
+    "nl": "Je bent een ervaren docent die actief ophalen gebruikt in leren.\nOntwerp een actief-ophalen-oefening op basis van de onderstaande input.\n\nInput:\n- Onderwerp: [onderwerp]\n- Cursus: [naam cursus]\n- Niveau van de student: [bijv. tweedejaarsbachelor]\n- Beschikbare tijd: [bijv. 15 minuten]\n- Setting: [individueel / duo / klein groepje / online]\n- Taal: [Nederlands / Engels]\n\nGeef terug:\n1. Korte beschrijving van de oefening en het doel.\n2. De instructie die de student stap voor stap ziet. Vraag eerst om uit het hoofd op te halen, daarna pas notities te raadplegen.\n3. De exacte vragen of prompts die studenten beantwoorden.\n4. Korte check aan het einde: hoe studenten hun antwoord vergelijken met de juiste inhoud.\n5. Een zelfbeoordelingsraster (bijv. \"haal ik makkelijk op / deels / nog niet\") met wat te doen per niveau.\n6. Korte notitie voor mij hoe ik de oefening introduceer zodat studenten er werk van maken.\n\nHoud de oefening laagdrempelig en ondersteunend. Markeer wat ik moet verifiëren aan de hand van mijn cursusmateriaal."
+  },
+  "tips": {
+    "en": "Active recall feels harder than re-reading, and students often resist it. Tell them why it works and use it briefly several times rather than once for too long.",
+    "nl": "Actief ophalen voelt lastiger dan opnieuw lezen, en studenten houden er soms niet van. Vertel waarom het werkt en doe het meerdere keren kort in plaats van één keer te lang."
+  }
+}

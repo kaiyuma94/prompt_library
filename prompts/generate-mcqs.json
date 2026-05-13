@@ -1,0 +1,28 @@
+{
+  "id": "generate-mcqs",
+  "category": "assessment",
+  "title": {
+    "en": "Generate MCQs from learning objectives",
+    "nl": "Meerkeuzevragen maken op basis van leerdoelen"
+  },
+  "preview": {
+    "en": "Create realistic and course-relevant multiple-choice questions based on your own learning objectives.",
+    "nl": "Maak realistische, vakgerichte meerkeuzevragen op basis van je eigen leerdoelen."
+  },
+  "explanation": {
+    "en": "This prompt helps you generate realistic and course-relevant multiple-choice questions from learning objectives you provide, at a learner level you choose, with the number of options and rationales you specify.",
+    "nl": "Deze prompt helpt je realistische, vakgerichte meerkeuzevragen te maken op basis van leerdoelen die jij aanlevert, op een studentniveau dat jij kiest, met het aantal opties en de onderbouwing die jij vraagt."
+  },
+  "fillIn": {
+    "en": "Provide your topic, learner level, course name, learning objectives, number of questions, number of options per question, and whether you want rationales per option.",
+    "nl": "Geef je onderwerp, het niveau van de student, de naam van de cursus, de leerdoelen, het aantal vragen, het aantal antwoordopties per vraag en of je per optie een onderbouwing wilt."
+  },
+  "prompt": {
+    "en": "You are an experienced item-writer for higher education.\nCreate [number of questions] multiple-choice questions based on the learning objectives below, for [learner level] in [course name].\n\nTopic: [topic]\nLearner level: [e.g. third-year undergraduates]\nLearning objectives:\n[paste your learning objectives, one per line]\n\nQuestion specifications:\n- Number of options per question: [e.g. 4]\n- Include rationale per option: [yes / no]\n- Style: realistic, course-relevant scenarios where possible\n- Cognitive level: mainly [application / analysis]\n- Language: [English / Dutch]\n\nPlease:\n1. Make each question clear, focused, and free of trick wording.\n2. Make distractors plausible, homogeneous, and based on realistic misconceptions.\n3. Ensure exactly one best answer per question.\n4. Avoid \"all of the above\" or \"none of the above\".\n5. Link each question to the learning objective it tests.\n\nReturn per question:\n- Stem (with vignette if relevant)\n- Options\n- Correct answer\n- Rationale per option (if requested)\n- Linked learning objective\n\nFlag any factual content I should verify before use.",
+    "nl": "Je bent een ervaren itemontwikkelaar voor het hoger onderwijs.\nMaak [aantal vragen] meerkeuzevragen op basis van de onderstaande leerdoelen, voor [niveau van de student] in [vaknaam].\n\nOnderwerp: [onderwerp]\nNiveau: [bijv. derdejaars bachelor]\nLeerdoelen:\n[plak de leerdoelen, één per regel]\n\nSpecificaties:\n- Aantal opties per vraag: [bijv. 4]\n- Onderbouwing per optie meeleveren: [ja / nee]\n- Stijl: realistische, vakgerichte voorbeelden waar mogelijk\n- Cognitief niveau: vooral [toepassing / analyse]\n- Taal: [Nederlands / Engels]\n\nDoe het volgende:\n1. Maak elke vraag helder, gericht en zonder strikvragen.\n2. Maak afleiders plausibel, vergelijkbaar in stijl en gebaseerd op realistische misvattingen.\n3. Zorg voor één duidelijk beste antwoord per vraag.\n4. Vermijd \"alle bovenstaande\" of \"geen van bovenstaande\".\n5. Koppel elke vraag aan het bijbehorende leerdoel.\n\nGeef per vraag:\n- Stam (eventueel met casus)\n- Opties\n- Juist antwoord\n- Onderbouwing per optie (indien gevraagd)\n- Gekoppeld leerdoel\n\nMarkeer feitelijke inhoud die ik moet verifiëren voordat ik de vragen gebruik."
+  },
+  "tips": {
+    "en": "AI-generated questions can contain subtle errors. Treat them as drafts, review each item, and verify the factual content against your course materials and trusted sources before use with students.",
+    "nl": "Door AI gemaakte vragen kunnen subtiele fouten bevatten. Behandel ze als concepten, beoordeel elke vraag en controleer de feitelijke inhoud aan de hand van je cursusmateriaal en betrouwbare bronnen voordat je ze met studenten gebruikt."
+  }
+}

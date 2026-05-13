@@ -1,0 +1,28 @@
+{
+  "id": "exam-preparation",
+  "category": "learning",
+  "title": {
+    "en": "Create exam-preparation guidance",
+    "nl": "Tentamenvoorbereiding voor studenten maken"
+  },
+  "preview": {
+    "en": "Write clear, supportive exam-preparation guidance for students, with what to study, how to study, and what to do in the exam.",
+    "nl": "Schrijf heldere, ondersteunende tentamenvoorbereiding voor studenten, met wat ze leren, hoe ze leren en wat ze tijdens het tentamen doen."
+  },
+  "explanation": {
+    "en": "This prompt helps you write clear, supportive exam-preparation guidance for students, covering what to study, how to study effectively, what to expect in the exam, and how to handle exam stress responsibly.",
+    "nl": "Deze prompt helpt je heldere, ondersteunende tentamenvoorbereiding voor studenten te schrijven: wat ze leren, hoe ze effectief leren, wat ze tijdens het tentamen kunnen verwachten en hoe ze verstandig omgaan met tentamenstress."
+  },
+  "fillIn": {
+    "en": "Specify course name, exam date, learner level, exam format, topics covered, time available before the exam, key advice you want to give, and language.",
+    "nl": "Geef de cursusnaam, de tentamendatum, het niveau van de student, de vorm van het tentamen, de onderwerpen, de beschikbare tijd voor het tentamen, kernadvies dat je wilt meegeven en de taal."
+  },
+  "prompt": {
+    "en": "You are an experienced teacher who supports students preparing for exams.\nWrite exam-preparation guidance for students.\n\nInput:\n- Course: [course name]\n- Exam date: [date]\n- Learner level: [e.g. second-year undergraduates]\n- Exam format: [e.g. closed-book written, oral, take-home, multiple choice, mixed]\n- Topics covered: [paste the topics or learning outcomes]\n- Time available for preparation: [e.g. 2 weeks]\n- Key advice I want to convey: [paste your priorities, or write \"please suggest\"]\n- Language: [English / Dutch]\n\nPlease return guidance written directly to students, including:\n1. A short reassuring opening.\n2. What is being tested (topics + level of understanding expected).\n3. A practical study plan that fits the available time, mixing review and active recall / practice.\n4. Two or three study techniques that fit this exam format, with concrete examples.\n5. What to do the day before and on the day of the exam.\n6. What to do during the exam (managing time, handling tricky questions).\n7. A short note on academic integrity and on responsible AI use for exam preparation.\n8. Where to get help if they are stuck or stressed.\n\nKeep the tone calm and realistic. Avoid making promises about what \"will\" be in the exam.",
+    "nl": "Je bent een ervaren docent die studenten ondersteunt bij tentamens.\nSchrijf tentamenvoorbereiding voor studenten.\n\nInput:\n- Cursus: [naam cursus]\n- Tentamendatum: [datum]\n- Niveau van de student: [bijv. tweedejaarsbachelor]\n- Vorm van het tentamen: [bijv. gesloten boek, mondeling, take-home, meerkeuze, gemengd]\n- Onderwerpen: [plak de onderwerpen of leerdoelen]\n- Beschikbare voorbereidingstijd: [bijv. 2 weken]\n- Kernadvies dat ik wil meegeven: [plak je prioriteiten, of schrijf \"stel zelf voor\"]\n- Taal: [Nederlands / Engels]\n\nGeef advies dat direct aan de student is gericht, met:\n1. Korte geruststellende opening.\n2. Wat wordt getoetst (onderwerpen + verwacht niveau van begrip).\n3. Praktische studieplanning binnen de beschikbare tijd, met afwisseling van herhaling en actief oefenen.\n4. Twee of drie studietechnieken die passen bij deze tentamenvorm, met concrete voorbeelden.\n5. Wat te doen op de dag ervoor en op de dag van het tentamen.\n6. Wat te doen tijdens het tentamen (tijd verdelen, omgaan met lastige vragen).\n7. Korte opmerking over academische integriteit en verantwoord AI-gebruik bij voorbereiding.\n8. Waar hulp te halen is bij vastlopen of stress.\n\nHoud de toon kalm en realistisch. Doe geen beloftes over wat er \"in\" het tentamen zit."
+  },
+  "tips": {
+    "en": "Be careful not to over-promise. Students remember specific predictions about exam content and feel misled if they don't match. Stick to what topics are in scope and what kinds of questions to expect.",
+    "nl": "Wees voorzichtig met beloftes. Studenten onthouden specifieke voorspellingen over tentameninhoud en voelen zich misleid als die niet kloppen. Beperk je tot onderwerpen die binnen het tentamen vallen en typen vragen die ze kunnen verwachten."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "project-brief",
+  "category": "learning",
+  "title": {
+    "en": "Create a project-based learning brief",
+    "nl": "Een project-brief voor projectonderwijs maken"
+  },
+  "preview": {
+    "en": "Draft a clear project brief that gives students a meaningful challenge, milestones, and assessment expectations.",
+    "nl": "Maak een heldere projectbrief met een betekenisvolle uitdaging, milestones en toetsverwachtingen voor studenten."
+  },
+  "explanation": {
+    "en": "This prompt helps you draft a project-based learning brief for students: a meaningful challenge, the milestones along the way, expectations for the final product, and how the project will be assessed.",
+    "nl": "Deze prompt helpt je een projectbrief te schrijven voor projectonderwijs: een betekenisvolle uitdaging, milestones onderweg, verwachtingen voor het eindproduct en hoe het project wordt beoordeeld."
+  },
+  "fillIn": {
+    "en": "Specify project topic or theme, learner level, duration, team size, available resources, learning outcomes, deliverables, and language.",
+    "nl": "Geef het projectonderwerp of -thema, het niveau van de student, de duur, de teamgrootte, beschikbare middelen, leerdoelen, op te leveren producten en de taal aan."
+  },
+  "prompt": {
+    "en": "You are an experienced teacher who designs project-based learning.\nDraft a project brief based on the input below.\n\nInput:\n- Project topic or theme: [topic]\n- Course: [course name]\n- Learner level: [e.g. third-year undergraduates]\n- Duration: [e.g. 6 weeks]\n- Team size: [e.g. groups of 4]\n- Available resources: [e.g. equipment, dataset, partner organisation]\n- Intended learning outcomes: [paste outcomes]\n- Deliverables: [e.g. report, prototype, presentation, code]\n- Language: [English / Dutch]\n\nPlease produce a student-facing brief with:\n1. A short, motivating description of the project.\n2. The challenge or question students will tackle.\n3. The deliverables and what \"good\" looks like.\n4. Milestones (week by week or stage by stage), each with a small intermediate deliverable.\n5. How the project will be assessed (product, process, individual contribution).\n6. Expectations on teamwork, attribution, and AI use.\n7. Where to get help and how to ask for it.\n\nAlso give me a short, separate teacher note on:\n- Risks (e.g. workload spikes, scope creep, dependency on external partners).\n- Suggested check-ins.\n- Anything to verify before publishing.",
+    "nl": "Je bent een ervaren docent die projectonderwijs ontwerpt.\nMaak een projectbrief op basis van de onderstaande input.\n\nInput:\n- Onderwerp of thema: [onderwerp]\n- Cursus: [naam cursus]\n- Niveau van de student: [bijv. derdejaarsbachelor]\n- Duur: [bijv. 6 weken]\n- Teamgrootte: [bijv. groepen van 4]\n- Beschikbare middelen: [bijv. apparatuur, dataset, partnerorganisatie]\n- Leerdoelen: [plak de doelen]\n- Op te leveren producten: [bijv. rapport, prototype, presentatie, code]\n- Taal: [Nederlands / Engels]\n\nMaak een brief voor studenten met:\n1. Korte, motiverende beschrijving van het project.\n2. De uitdaging of vraag waar studenten mee aan de slag gaan.\n3. De op te leveren producten en waar \"goed\" eruitziet.\n4. Milestones (per week of fase), elk met een klein tussenproduct.\n5. Hoe het project wordt beoordeeld (product, proces, individuele bijdrage).\n6. Verwachtingen rond samenwerken, bronvermelding en AI-gebruik.\n7. Waar en hoe ze hulp kunnen vragen.\n\nGeef daarnaast een korte aparte docentennotitie over:\n- Risico's (bijv. werkdrukpieken, scope creep, afhankelijkheid van externe partners).\n- Voorgestelde tussentijdse momenten.\n- Wat ik moet verifiëren voordat ik de brief publiceer."
+  },
+  "tips": {
+    "en": "Real-world projects look exciting but can drift. Lock the scope and assessment criteria before students start; revisit milestones together rather than ignoring them.",
+    "nl": "Praktijkprojecten zijn aantrekkelijk maar kunnen uitdijen. Leg de scope en beoordelingscriteria vast voor studenten starten en bespreek tussentijdse momenten samen in plaats van ze te laten vervagen."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "self-study-questions",
+  "category": "learning",
+  "title": {
+    "en": "Create self-study questions",
+    "nl": "Zelfstudievragen maken"
+  },
+  "preview": {
+    "en": "Generate self-study questions with model answers and explanations, based on a topic or learning objectives.",
+    "nl": "Maak zelfstudievragen met modelantwoorden en toelichting op basis van een onderwerp of leerdoelen."
+  },
+  "explanation": {
+    "en": "This prompt helps you generate self-study questions for students, including model answers and short explanations, based on a topic, source material, or learning objectives you provide.",
+    "nl": "Deze prompt helpt je zelfstudievragen voor studenten te maken, met modelantwoorden en een korte toelichting, op basis van een onderwerp, bronmateriaal of leerdoelen die jij aanlevert."
+  },
+  "fillIn": {
+    "en": "Specify the topic, optionally paste learning objectives or source material, and specify the learner level, number of questions, question types, cognitive level, and language.",
+    "nl": "Geef het onderwerp, plak optioneel leerdoelen of bronmateriaal en geef het niveau van de student, het aantal vragen, de vraagtypen, het cognitieve niveau en de taal aan."
+  },
+  "prompt": {
+    "en": "You are an experienced teacher who designs self-study questions for learners.\nCreate self-study questions based on the input below.\n\nInput:\n- Topic: [topic]\n- Learning objectives: [paste objectives, optional]\n- Source material: [paste text, optional]\n- Learner level: [e.g. second-year undergraduate]\n- Number of questions: [e.g. 8]\n- Question types: [e.g. short answer, open-ended, MCQ, reasoning]\n- Cognitive level: [e.g. knowledge, application, analysis]\n- Language: [English / Dutch]\n\nPlease:\n1. Make the questions clear, focused, and at the requested level.\n2. Cover the main learning objectives if provided.\n3. Vary the question types if more than one type is requested.\n4. For each question, provide:\n   - The question\n   - A model answer or key points\n   - A short explanation\n   - The learning objective it relates to (if objectives were provided)\n5. Avoid trick questions and unnecessary detail.\n\nReturn:\n- A numbered list of questions with answers and explanations\n- A note flagging any content I should verify with trusted sources",
+    "nl": "Je bent een ervaren docent die zelfstudievragen voor studenten ontwerpt.\nMaak zelfstudievragen op basis van de onderstaande input.\n\nInput:\n- Onderwerp: [onderwerp]\n- Leerdoelen: [plak de leerdoelen, optioneel]\n- Bronmateriaal: [plak de tekst, optioneel]\n- Niveau van de student: [bijv. tweedejaars bachelor]\n- Aantal vragen: [bijv. 8]\n- Vraagtypen: [bijv. korte antwoord, open vraag, meerkeuze, redeneervraag]\n- Cognitief niveau: [bijv. kennis, toepassing, analyse]\n- Taal: [Nederlands / Engels]\n\nDoe het volgende:\n1. Maak de vragen helder, gericht en op het gevraagde niveau.\n2. Dek de belangrijkste leerdoelen af, als die zijn aangeleverd.\n3. Wissel vraagtypen af als er meer dan één type is gevraagd.\n4. Geef per vraag:\n   - De vraag\n   - Modelantwoord of kernpunten\n   - Korte toelichting\n   - Het bijbehorende leerdoel (indien aangeleverd)\n5. Vermijd strikvragen en overbodige details.\n\nGeef terug:\n- Genummerde lijst met vragen, antwoorden en toelichting\n- Opmerking over inhoud die ik bij een betrouwbare bron moet verifiëren"
+  },
+  "tips": {
+    "en": "Verify model answers against your course materials and trusted sources. Treat AI explanations as a starting point, not as authoritative source material for students.",
+    "nl": "Controleer modelantwoorden aan de hand van je cursusmateriaal en betrouwbare bronnen. Behandel AI-uitleg als startpunt, niet als gezaghebbend bronmateriaal voor studenten."
+  }
+}

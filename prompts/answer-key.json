@@ -1,0 +1,28 @@
+{
+  "id": "answer-key",
+  "category": "assessment",
+  "title": {
+    "en": "Write an answer key with explanations",
+    "nl": "Een nakijksleutel met toelichting schrijven"
+  },
+  "preview": {
+    "en": "Turn a set of exam questions or assignment tasks into a clear answer key with model answers and scoring notes for assessors.",
+    "nl": "Zet een set tentamenvragen of opdrachten om in een heldere nakijksleutel met modelantwoorden en scoringsinstructies voor beoordelaars."
+  },
+  "explanation": {
+    "en": "This prompt helps you turn a set of exam questions or assignment tasks into a clear, consistent answer key with model answers, brief explanations, and scoring notes so multiple assessors grade in a comparable way.",
+    "nl": "Deze prompt helpt je een set tentamenvragen of opdrachten om te zetten in een heldere, consistente nakijksleutel met modelantwoorden, korte toelichting en scoringsinstructies zodat meerdere beoordelaars op vergelijkbare wijze nakijken."
+  },
+  "fillIn": {
+    "en": "Paste the questions or tasks, add any answers you already prefer, and specify the learner level, total points or weighting (if any), and language.",
+    "nl": "Plak de vragen of opdrachten, voeg eventueel je eigen voorkeursantwoorden toe en geef het niveau van de student, het totaal aantal punten of de weging (indien van toepassing) en de taal aan."
+  },
+  "prompt": {
+    "en": "You are an experienced assessor in higher education.\nCreate a clear answer key for the questions or tasks below, for [learner level] in [course name].\n\nQuestions / tasks:\n[paste your questions or tasks, numbered]\n\nMy own indicated answers or notes:\n[paste anything you already have, or write \"none\"]\n\nSpecifications:\n- Total points available: [e.g. 100, or not applicable]\n- Per-question weighting: [e.g. equal / paste weights] or not applicable\n- Tone of explanation: [concise / detailed]\n- Language: [English / Dutch]\n\nFor each question, return:\n1. A model answer or key points.\n2. A short explanation that an assessor can use to recognise a strong answer.\n3. Scoring notes: what counts as insufficient, sufficient, and excellent.\n4. Common mistakes or partial answers and how to score them.\n5. Suggested points if weighting is requested.\n\nThen return a short overall note for assessors (e.g. consistency tips, frequent borderline cases).\n\nDo not change the original questions. If a question is ambiguous, flag it rather than inventing an interpretation.",
+    "nl": "Je bent een ervaren beoordelaar in het hoger onderwijs.\nMaak een heldere nakijksleutel voor de onderstaande vragen of opdrachten, voor [niveau van de student] in [vaknaam].\n\nVragen / opdrachten:\n[plak de vragen of opdrachten, genummerd]\n\nMijn eigen indicatieve antwoorden of notities:\n[plak wat je al hebt, of schrijf \"geen\"]\n\nSpecificaties:\n- Totaal aantal punten: [bijv. 100, of n.v.t.]\n- Weging per vraag: [bijv. gelijk / plak de weging] of n.v.t.\n- Toon van de toelichting: [beknopt / uitgebreid]\n- Taal: [Nederlands / Engels]\n\nGeef per vraag:\n1. Modelantwoord of kernpunten.\n2. Korte toelichting waarmee een beoordelaar een sterk antwoord herkent.\n3. Scoringsinstructie: wat is onvoldoende, voldoende, uitstekend.\n4. Veelvoorkomende fouten of gedeeltelijke antwoorden en hoe je deze beoordeelt.\n5. Voorgestelde punten als om weging is gevraagd.\n\nGeef daarna een korte algemene opmerking voor beoordelaars (bijv. tips voor consistentie, lastige grensgevallen).\n\nVerander de oorspronkelijke vragen niet. Markeer onduidelijke vragen in plaats van een interpretatie te verzinnen."
+  },
+  "tips": {
+    "en": "Pilot the answer key by asking a colleague to grade a few sample answers with it. Adjust scoring notes wherever assessors disagree before using it for a high-stakes assessment.",
+    "nl": "Test de nakijksleutel door een collega een paar voorbeeldantwoorden te laten beoordelen. Pas de scoringsinstructies aan waar beoordelaars verschillen voordat je de sleutel gebruikt voor een belangrijke toets."
+  }
+}

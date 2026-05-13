@@ -1,0 +1,28 @@
+{
+  "id": "peer-assessment-form",
+  "category": "assessment",
+  "title": {
+    "en": "Create a peer-assessment form",
+    "nl": "Een peer-assessmentformulier maken"
+  },
+  "preview": {
+    "en": "Design a clear peer-assessment form so students can give each other useful, fair feedback on their work.",
+    "nl": "Ontwerp een helder peer-assessmentformulier waarmee studenten elkaar bruikbare, eerlijke feedback geven op werk."
+  },
+  "explanation": {
+    "en": "This prompt helps you create a peer-assessment form for an assignment, presentation, or group task, with clear criteria, prompts, and guidance so students give each other useful and fair feedback.",
+    "nl": "Deze prompt helpt je een peer-assessmentformulier te maken voor een opdracht, presentatie of groepswerk, met heldere criteria, vragen en uitleg zodat studenten elkaar bruikbare en eerlijke feedback geven."
+  },
+  "fillIn": {
+    "en": "Describe the task, learner level, focus of the feedback, whether the form is formative or contributes to a grade, how many peers each student reviews, and the language.",
+    "nl": "Beschrijf de taak, het niveau van de student, de focus van de feedback, of het formulier formatief is of meetelt voor een cijfer, hoeveel medestudenten elke student beoordeelt en de taal."
+  },
+  "prompt": {
+    "en": "You are an experienced teacher who designs peer-assessment activities.\nCreate a peer-assessment form for the task described below.\n\nTask description:\n[paste your assignment description or describe the activity]\n\nContext:\n- Course: [course name]\n- Learner level: [e.g. second-year undergraduates]\n- Type of work reviewed: [e.g. essay, presentation, code project, group work, lab report]\n- Focus of the feedback: [e.g. argument quality, structure, clarity, evidence, teamwork]\n- Stakes: [formative / contributes to grade with weight X%]\n- Number of peers per student: [e.g. 2]\n- Language: [English / Dutch]\n\nPlease include:\n1. A short intro for students: why they are doing this, what they gain.\n2. 4–6 clear criteria with simple descriptors students can use.\n3. A mix of short rating scales and open-ended questions.\n4. One reflective question for the reviewer (\"what will you take from this for your own work?\").\n5. Guidance on tone: respectful, specific, and focused on the work, not the person.\n6. A short note for me on how to brief students and what to watch out for.\n\nUse simple language students will recognise. Avoid jargon.",
+    "nl": "Je bent een ervaren docent die peer-assessmentactiviteiten ontwerpt.\nMaak een peer-assessmentformulier voor de hieronder beschreven taak.\n\nBeschrijving van de taak:\n[plak de opdrachtbeschrijving of beschrijf de activiteit]\n\nContext:\n- Cursus: [naam cursus]\n- Niveau van de student: [bijv. tweedejaarsbachelor]\n- Wat wordt beoordeeld: [bijv. essay, presentatie, codeproject, groepswerk, labverslag]\n- Focus van de feedback: [bijv. argumentatie, structuur, helderheid, onderbouwing, samenwerking]\n- Belang: [formatief / telt mee voor cijfer met weging X%]\n- Aantal medestudenten per student: [bijv. 2]\n- Taal: [Nederlands / Engels]\n\nNeem op:\n1. Korte intro voor studenten: waarom ze dit doen, wat het ze oplevert.\n2. 4–6 heldere criteria met simpele omschrijvingen.\n3. Een mix van korte schaalvragen en open vragen.\n4. Eén reflectievraag voor de beoordelaar (\"wat neem je hieruit mee voor je eigen werk?\").\n5. Aanwijzingen voor de toon: respectvol, specifiek en gericht op het werk, niet op de persoon.\n6. Korte notitie voor mij hoe ik studenten brief en waar ik op moet letten.\n\nGebruik eenvoudige taal die studenten herkennen. Vermijd jargon."
+  },
+  "tips": {
+    "en": "Peer assessment works best with training. Run a calibration round on a sample piece before students review each other's real work, especially if the form contributes to a grade.",
+    "nl": "Peer assessment werkt het best met oefening. Doe eerst een kalibratieronde op een voorbeeld voordat studenten elkaars echte werk beoordelen, zeker als het formulier meetelt voor een cijfer."
+  }
+}

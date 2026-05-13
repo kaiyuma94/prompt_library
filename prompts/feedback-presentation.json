@@ -1,0 +1,28 @@
+{
+  "id": "feedback-presentation",
+  "category": "feedback",
+  "title": {
+    "en": "Give feedback on a student presentation",
+    "nl": "Feedback geven op een studentpresentatie"
+  },
+  "preview": {
+    "en": "Turn your observation notes into clear, balanced feedback on a student's presentation.",
+    "nl": "Zet je observatienotities om in heldere, evenwichtige feedback op een studentpresentatie."
+  },
+  "explanation": {
+    "en": "This prompt helps you turn rough observation notes into balanced, specific feedback on a student's presentation, covering content, structure, delivery, and visuals.",
+    "nl": "Deze prompt helpt je ruwe observatienotities om te zetten in evenwichtige, specifieke feedback op een studentpresentatie, met aandacht voor inhoud, structuur, presentatie en visuele middelen."
+  },
+  "fillIn": {
+    "en": "Paste your notes about the presentation, describe the assignment and audience, specify learner level, tone, and language.",
+    "nl": "Plak je notities over de presentatie, beschrijf de opdracht en het publiek en geef het niveau van de student, de toon en de taal aan."
+  },
+  "prompt": {
+    "en": "You are an experienced teacher who gives constructive feedback on student presentations.\nUse the notes below to write feedback for one student or one group.\n\nMy observation notes:\n[paste your notes]\n\nContext:\n- Course: [course name]\n- Learner level: [e.g. first-year undergraduates]\n- Presentation type: [e.g. individual, group, pitch, seminar, defence]\n- Audience: [e.g. peers, full class, panel]\n- Duration: [e.g. 10 minutes]\n- Focus areas: [e.g. content, structure, delivery, visuals, Q&A]\n- Tone: [supportive / professional / neutral]\n- Language: [English / Dutch]\n\nReturn the feedback in four parts:\n1. Overall impression (1–3 sentences).\n2. Strengths with specific examples from my notes.\n3. Areas to improve with specific examples.\n4. Two or three concrete next steps for the next presentation.\n\nRules:\n- Use only my notes. Do not invent observations.\n- Cover content, structure, delivery, and visuals if my notes mention them.\n- Be specific and respectful.\n- Flag anything in my notes that seems unclear or contradictory.",
+    "nl": "Je bent een ervaren docent die constructieve feedback geeft op studentpresentaties.\nGebruik de onderstaande notities om feedback te schrijven voor één student of één groep.\n\nMijn observatienotities:\n[plak je notities]\n\nContext:\n- Cursus: [naam cursus]\n- Niveau van de student: [bijv. eerstejaarsbachelor]\n- Type presentatie: [bijv. individueel, groep, pitch, werkgroep, verdediging]\n- Publiek: [bijv. medestudenten, hele klas, panel]\n- Duur: [bijv. 10 minuten]\n- Aandachtspunten: [bijv. inhoud, structuur, presentatievaardigheden, visuele middelen, Q&A]\n- Toon: [ondersteunend / professioneel / neutraal]\n- Taal: [Nederlands / Engels]\n\nGeef de feedback in vier delen:\n1. Algemene indruk (1–3 zinnen).\n2. Sterke punten met concrete voorbeelden uit mijn notities.\n3. Verbeterpunten met concrete voorbeelden.\n4. Twee of drie concrete vervolgstappen voor de volgende presentatie.\n\nRegels:\n- Gebruik alleen mijn notities. Verzin geen observaties.\n- Behandel inhoud, structuur, presentatievaardigheden en visuele middelen als mijn notities daar iets over zeggen.\n- Wees specifiek en respectvol.\n- Markeer wat in mijn notities onduidelijk of tegenstrijdig is."
+  },
+  "tips": {
+    "en": "Note what you saw during the presentation in concrete behaviours, not adjectives like \"good\" or \"weak\". The more specific your notes, the more useful the feedback the AI can write.",
+    "nl": "Beschrijf in je notities concreet gedrag wat je zag, niet alleen woorden als \"goed\" of \"zwak\". Hoe specifieker je notities, hoe bruikbaarder de feedback die de AI kan schrijven."
+  }
+}

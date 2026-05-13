@@ -1,0 +1,28 @@
+{
+  "id": "self-reflection",
+  "category": "learning",
+  "title": {
+    "en": "Create reflection prompts for students",
+    "nl": "Reflectievragen voor studenten maken"
+  },
+  "preview": {
+    "en": "Get a set of short reflection prompts students can use after a task, session, or week.",
+    "nl": "Krijg een set korte reflectievragen die studenten kunnen gebruiken na een opdracht, les of week."
+  },
+  "explanation": {
+    "en": "This prompt helps you create a short, focused set of reflection prompts for students, so they can review their learning, identify next steps, and develop metacognitive habits.",
+    "nl": "Deze prompt helpt je een korte, gerichte set reflectievragen voor studenten te maken, waarmee ze hun leren bekijken, vervolgstappen kiezen en metacognitieve gewoonten ontwikkelen."
+  },
+  "fillIn": {
+    "en": "Specify when the reflection happens (after a session, assignment, week, end of course), focus area, learner level, length, and language.",
+    "nl": "Geef het moment van reflectie (na een les, opdracht, week, einde cursus), de focus, het niveau van de student, de lengte en de taal aan."
+  },
+  "prompt": {
+    "en": "You are an experienced teacher who helps students develop metacognition.\nCreate reflection prompts for students based on the input below.\n\nInput:\n- Moment: [e.g. end of a session, end of an assignment, weekly, end of course]\n- Focus area: [e.g. study strategy, understanding of a topic, collaboration, motivation, exam preparation]\n- Course: [course name]\n- Learner level: [e.g. second-year undergraduates]\n- Length: [e.g. 5 minutes / one page]\n- Language: [English / Dutch]\n\nPlease return:\n1. A short intro for students (1–2 sentences) explaining why this reflection matters.\n2. 3–6 reflection prompts in plain language:\n   - At least one looking back (\"what did you do, what worked, what didn't\").\n   - At least one looking forward (\"what will you try next time\").\n   - At least one about self-awareness (\"what did you notice about yourself\").\n3. One short prompt that helps students decide if they need to ask for help, and where.\n4. A short note for me on how to use the answers (e.g. only for the student, shared with me, anonymous summary).\n\nKeep the language warm and low-pressure. Avoid leading questions.",
+    "nl": "Je bent een ervaren docent die studenten helpt metacognitie te ontwikkelen.\nMaak reflectievragen voor studenten op basis van de onderstaande input.\n\nInput:\n- Moment: [bijv. einde van een les, einde van een opdracht, wekelijks, einde cursus]\n- Focus: [bijv. studieaanpak, begrip van een onderwerp, samenwerking, motivatie, tentamenvoorbereiding]\n- Cursus: [naam cursus]\n- Niveau van de student: [bijv. tweedejaarsbachelor]\n- Lengte: [bijv. 5 minuten / één pagina]\n- Taal: [Nederlands / Engels]\n\nGeef terug:\n1. Korte intro voor studenten (1–2 zinnen) waarom deze reflectie belangrijk is.\n2. 3–6 reflectievragen in eenvoudige taal:\n   - Minstens één terugblikkend (\"wat deed je, wat werkte, wat niet\").\n   - Minstens één vooruitkijkend (\"wat ga je de volgende keer proberen\").\n   - Minstens één over zelfbeeld (\"wat viel je over jezelf op\").\n3. Eén korte vraag die de student helpt te bepalen of hij/zij hulp moet vragen, en waar.\n4. Korte notitie voor mij over hoe ik de antwoorden gebruik (alleen voor de student, gedeeld met mij, anonieme samenvatting).\n\nHoud de taal warm en drukloos. Vermijd sturende vragen."
+  },
+  "tips": {
+    "en": "Reflection only helps if students see what they gain. Either give brief feedback on what they wrote, or design the prompts so the act of writing itself is useful.",
+    "nl": "Reflectie helpt alleen als studenten zien wat het ze oplevert. Geef korte feedback op wat ze schreven of ontwerp de vragen zo dat het schrijven zelf al nuttig is."
+  }
+}

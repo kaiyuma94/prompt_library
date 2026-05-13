@@ -1,0 +1,28 @@
+{
+  "id": "workshop-plan",
+  "category": "curriculum",
+  "title": {
+    "en": "Plan a workshop",
+    "nl": "Een workshop plannen"
+  },
+  "preview": {
+    "en": "Plan a longer hands-on workshop with clear objectives, a balanced flow of activities, and practical checks of understanding.",
+    "nl": "Plan een langere praktijkgerichte workshop met heldere doelen, een evenwichtige opbouw van activiteiten en concrete begripschecks."
+  },
+  "explanation": {
+    "en": "This prompt helps you plan a longer hands-on workshop, with clear learning intentions, a balanced flow of activities, time for practice and reflection, and checks of understanding throughout.",
+    "nl": "Deze prompt helpt je een langere praktijkgerichte workshop te plannen, met heldere leerintenties, een evenwichtige opbouw van activiteiten, ruimte voor oefening en reflectie en begripschecks tussendoor."
+  },
+  "fillIn": {
+    "en": "Specify topic, learner level, group size, total duration, available room and materials, intended outcomes, and language.",
+    "nl": "Geef het onderwerp, het niveau van de student, de groepsgrootte, de totale duur, de beschikbare ruimte en materialen, de beoogde uitkomsten en de taal aan."
+  },
+  "prompt": {
+    "en": "You are an experienced teacher who designs workshops.\nPlan a workshop based on the input below.\n\nInput:\n- Topic / focus: [topic]\n- Course or audience: [course or who is attending]\n- Learner level: [e.g. master students, professionals]\n- Group size: [e.g. 18 participants]\n- Total duration: [e.g. 3 hours]\n- Available room / setup: [e.g. flat-floor room with tables, lab, online breakout rooms]\n- Materials available: [e.g. flipcharts, software, sample data]\n- Intended outcomes: [paste 3–5 outcomes]\n- Language: [English / Dutch]\n\nPlease return:\n1. A short workshop description and intended outcomes.\n2. A time-stamped programme alternating short input, hands-on practice, and reflection.\n3. Detailed instructions for each activity (what facilitator does, what participants do, materials needed).\n4. At least two checks of understanding spread across the workshop.\n5. A debrief or closing activity that links back to the outcomes.\n6. A short risk plan: what to do if participants finish quickly or get stuck.\n\nKeep the design realistic for the time and group, with regular breaks if relevant.",
+    "nl": "Je bent een ervaren docent die workshops ontwerpt.\nPlan een workshop op basis van de onderstaande input.\n\nInput:\n- Onderwerp / focus: [onderwerp]\n- Cursus of publiek: [cursus of wie de deelnemers zijn]\n- Niveau: [bijv. masterstudenten, professionals]\n- Groepsgrootte: [bijv. 18 deelnemers]\n- Totale duur: [bijv. 3 uur]\n- Beschikbare ruimte / opstelling: [bijv. zaal met tafels, lab, online breakouts]\n- Beschikbare materialen: [bijv. flipovers, software, voorbeelddata]\n- Beoogde uitkomsten: [plak 3–5 uitkomsten]\n- Taal: [Nederlands / Engels]\n\nGeef terug:\n1. Korte beschrijving van de workshop en de beoogde uitkomsten.\n2. Tijdgebonden programma waarin korte input, hands-on oefenen en reflectie elkaar afwisselen.\n3. Gedetailleerde instructie per activiteit (wat doet de facilitator, wat doen de deelnemers, welke materialen).\n4. Minstens twee begripschecks verspreid over de workshop.\n5. Een afsluitende activiteit of debrief die teruggrijpt op de uitkomsten.\n6. Kort risicoplan: wat te doen als deelnemers snel klaar zijn of juist vastlopen.\n\nHoud het ontwerp realistisch binnen tijd en groep, met regelmatige pauzes indien relevant."
+  },
+  "tips": {
+    "en": "Long workshops live or die by their pacing. Build in more practice and pauses than you think you need; cut content if necessary, not the time for participants to work.",
+    "nl": "Lange workshops staan of vallen met het tempo. Bouw meer oefentijd en pauzes in dan je denkt nodig te hebben; schrap inhoud als het nodig is, niet de werktijd van deelnemers."
+  }
+}

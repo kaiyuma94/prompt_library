@@ -1,0 +1,28 @@
+{
+  "id": "module-overview",
+  "category": "curriculum",
+  "title": {
+    "en": "Plan a module or course overview",
+    "nl": "Een module- of cursusoverzicht plannen"
+  },
+  "preview": {
+    "en": "Sketch a high-level plan for a module or short course: topics, sequence, weekly activities, and assessment.",
+    "nl": "Schets een overzichtsplanning voor een module of korte cursus: onderwerpen, opbouw, wekelijkse activiteiten en toetsing."
+  },
+  "explanation": {
+    "en": "This prompt helps you sketch a high-level plan for a module or short course: how to sequence the topics, what students do each week, and how learning is assessed across the module.",
+    "nl": "Deze prompt helpt je een overzichtsplanning te maken voor een module of korte cursus: hoe je de onderwerpen opbouwt, wat studenten elke week doen en hoe je het leren toetst over de hele module."
+  },
+  "fillIn": {
+    "en": "Provide course or module name, duration (weeks), contact hours, learner level, broad topic, intended learning outcomes, available formats, and language.",
+    "nl": "Geef de naam van de cursus of module, de duur (weken), contacturen, het niveau van de student, het brede onderwerp, de eindtermen, de beschikbare werkvormen en de taal."
+  },
+  "prompt": {
+    "en": "You are an experienced curriculum designer for higher education.\nSketch a high-level plan for the module below.\n\nInput:\n- Course or module name: [name]\n- Duration: [e.g. 7 weeks]\n- Contact hours per week: [e.g. 4 hours]\n- Learner level: [e.g. first-year undergraduates]\n- Broad topic / theme: [topic]\n- Intended learning outcomes: [paste your outcomes, or write \"please suggest based on the topic\"]\n- Available formats: [e.g. lectures, seminars, lab, online]\n- Class size: [e.g. 60 students]\n- Language: [English / Dutch]\n\nPlease return:\n1. A short module description (3–4 sentences).\n2. A weekly outline: each week → main topic, one or two learning outcomes addressed, suggested in-class activity, suggested out-of-class activity.\n3. A short assessment plan (formative checks per week + one or two summative assessments).\n4. Suggested readings or resources per week (described, not invented as exact citations).\n5. A risk and feasibility check: where students typically struggle, where workload may spike.\n6. A short note on alignment between outcomes, activities, and assessment.\n\nKeep the plan realistic for the time and class size. Mark anything I should verify or adapt.",
+    "nl": "Je bent een ervaren curriculumontwerper voor het hoger onderwijs.\nSchets een overzichtsplanning voor de onderstaande module.\n\nInput:\n- Naam cursus of module: [naam]\n- Duur: [bijv. 7 weken]\n- Contacturen per week: [bijv. 4 uur]\n- Niveau van de student: [bijv. eerstejaarsbachelor]\n- Breed onderwerp / thema: [onderwerp]\n- Eindtermen / leerdoelen: [plak de doelen, of schrijf \"stel zelf voor op basis van het onderwerp\"]\n- Beschikbare werkvormen: [bijv. hoorcollege, werkgroep, lab, online]\n- Groepsgrootte: [bijv. 60 studenten]\n- Taal: [Nederlands / Engels]\n\nGeef terug:\n1. Korte modulebeschrijving (3–4 zinnen).\n2. Weekplanning: per week → hoofdonderwerp, één of twee leerdoelen, voorgestelde activiteit in de les, voorgestelde activiteit buiten de les.\n3. Korte toetsplanning (formatieve checks per week + één of twee summatieve toetsen).\n4. Voorgestelde literatuur of bronnen per week (beschreven, niet als exacte referenties verzonnen).\n5. Risico- en haalbaarheidscheck: waar studenten vaak vastlopen, waar de werkdruk piekt.\n6. Korte opmerking over de afstemming tussen leerdoelen, activiteiten en toetsing.\n\nHoud het plan realistisch binnen de tijd en groepsgrootte. Markeer wat ik moet verifiëren of aanpassen."
+  },
+  "tips": {
+    "en": "Treat this overview as a first draft. Compare it with your faculty's regulations, similar existing modules, and the realistic time students have outside class.",
+    "nl": "Behandel dit overzicht als eerste concept. Leg het naast de regels van je faculteit, vergelijkbare bestaande modules en de realistische tijd die studenten buiten de les hebben."
+  }
+}

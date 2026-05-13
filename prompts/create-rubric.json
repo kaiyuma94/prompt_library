@@ -1,0 +1,28 @@
+{
+  "id": "create-rubric",
+  "category": "assessment",
+  "title": {
+    "en": "Create a rubric",
+    "nl": "Een rubric maken"
+  },
+  "preview": {
+    "en": "Design a rubric with criteria, performance levels, descriptors, and optional weighting for an assignment or skill.",
+    "nl": "Ontwerp een rubric met criteria, niveaus, omschrijvingen en eventuele weging voor een opdracht of vaardigheid."
+  },
+  "explanation": {
+    "en": "This prompt helps you design a rubric for an assignment or performance task, including criteria, performance levels, behaviour-based descriptors, and optional weighting.",
+    "nl": "Deze prompt helpt je een rubric te ontwerpen voor een opdracht of prestatie, inclusief criteria, niveaus, gedragsgerichte omschrijvingen en eventuele weging."
+  },
+  "fillIn": {
+    "en": "Paste the assignment description and specify the course, learner level, type of task, number and names of performance levels, whether you want weighting, and the language.",
+    "nl": "Plak de opdrachtbeschrijving en geef de cursus, het niveau van de student, het type taak, het aantal en de namen van de niveaus, of je weging wilt en de taal aan."
+  },
+  "prompt": {
+    "en": "You are an experienced teacher who designs clear assessment rubrics.\nCreate a rubric for the assignment or task below.\n\nTask description:\n[paste your assignment description or describe the performance task]\n\nContext:\n- Course: [course name]\n- Learner level: [e.g. second-year undergraduate, postgraduate student]\n- Type of task: [e.g. written assignment, presentation, practical skill, oral exam]\n- Number of performance levels: [e.g. 3 or 4]\n- Names of performance levels: [e.g. insufficient, sufficient, good, excellent]\n- Weighting needed: [yes/no; if yes, total points available]\n- Language: [English / Dutch]\n\nPlease create the rubric with:\n1. 4–8 clear criteria, each focused on one assessable element.\n2. A short, concrete, behaviour-based descriptor for each performance level per criterion.\n3. Optional weighting per criterion.\n4. A short scoring guide.\n5. A note on common rating errors or unclear judgements assessors should watch for.\n\nReturn:\n- The rubric as a table (criterion × level)\n- A short explanation of how to use it\n- A note on what I should pilot-test before using it for high-stakes assessment",
+    "nl": "Je bent een ervaren docent die heldere beoordelingsrubrics ontwerpt.\nMaak een rubric voor de hieronder beschreven opdracht of taak.\n\nBeschrijving van de taak:\n[plak hier de opdrachtbeschrijving of beschrijf de prestatie]\n\nContext:\n- Cursus: [naam cursus]\n- Niveau van de student: [bijv. tweedejaars bachelor, masterstudent]\n- Type taak: [bijv. schriftelijke opdracht, presentatie, praktische vaardigheid, mondeling tentamen]\n- Aantal niveaus: [bijv. 3 of 4]\n- Naam van de niveaus: [bijv. onvoldoende, voldoende, goed, uitstekend]\n- Weging nodig: [ja/nee; zo ja, totaal beschikbare punten]\n- Taal: [Nederlands / Engels]\n\nMaak de rubric met:\n1. 4–8 heldere criteria, elk gericht op één toetsbaar element.\n2. Korte, concrete en gedragsgerichte omschrijvingen per niveau per criterium.\n3. Eventueel weging per criterium.\n4. Korte scoringsinstructie.\n5. Opmerkingen over veelvoorkomende beoordelingsfouten of onduidelijkheden.\n\nGeef terug:\n- De rubric als tabel (criterium × niveau)\n- Korte uitleg over het gebruik\n- Opmerking over wat ik moet pilottesten voordat ik de rubric voor een belangrijke toets gebruik"
+  },
+  "tips": {
+    "en": "Pilot the rubric on a few example student products and compare ratings between assessors before using it for high-stakes assessment.",
+    "nl": "Test de rubric eerst op een paar voorbeeldwerken en vergelijk de beoordelingen tussen beoordelaars voordat je hem voor een belangrijke toets gebruikt."
+  }
+}

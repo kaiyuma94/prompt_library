@@ -1,0 +1,28 @@
+{
+  "id": "notes-to-feedback",
+  "category": "feedback",
+  "title": {
+    "en": "Turn notes into student feedback",
+    "nl": "Notities omzetten in feedback voor de student"
+  },
+  "preview": {
+    "en": "Transform bullet points or assessor notes into coherent narrative feedback with strengths, areas to improve, and next steps.",
+    "nl": "Zet bullets of beoordelaarsnotities om in samenhangende feedback met sterke punten, verbeterpunten en vervolgstappen."
+  },
+  "explanation": {
+    "en": "This prompt helps you turn quick bullet points or assessor notes into well-structured narrative feedback that highlights strengths, areas for improvement, and concrete next steps.",
+    "nl": "Deze prompt helpt je snelle bullets of beoordelaarsnotities om te zetten in goed gestructureerde feedback in lopende tekst, met sterke punten, verbeterpunten en concrete vervolgstappen."
+  },
+  "fillIn": {
+    "en": "Paste your bullet points or assessor notes and specify the learner level, setting, tone, desired length, and language.",
+    "nl": "Plak je bullets of beoordelaarsnotities en geef het niveau van de student, de setting, de toon, de gewenste lengte en de taal aan."
+  },
+  "prompt": {
+    "en": "You are an experienced teacher who writes narrative feedback for learners.\nUse the bullet points or assessor notes below to write coherent narrative feedback for one learner.\n\nNotes:\n[paste your bullet points or notes]\n\nContext:\n- Learner level: [e.g. second-year undergraduate, advanced student, postgraduate student]\n- Setting: [e.g. internship or placement, presentation, written assignment, oral exam]\n- Tone: [e.g. supportive, professional, neutral]\n- Length: [e.g. short paragraph, half a page]\n- Language: [English / Dutch]\n\nStructure the feedback in three parts:\n1. Strengths: what the learner did well, with specific examples from the notes.\n2. Areas for improvement: what could be better, with specific examples.\n3. Next steps: concrete, doable actions for the learner.\n\nRules:\n- Use only the information I provided. Do not invent new facts.\n- Be specific and behaviour-focused.\n- Use respectful, professional language.\n\nReturn:\n- The narrative feedback\n- A short note if anything in my input is unclear or contradictory\n\nRemind me to check the final feedback before sharing it with the learner.",
+    "nl": "Je bent een ervaren docent die feedback in lopende tekst schrijft.\nGebruik de onderstaande bullets of beoordelaarsnotities om samenhangende feedback voor één student te schrijven.\n\nNotities:\n[plak hier de bullets of notities]\n\nContext:\n- Niveau van de student: [bijv. tweedejaarsstudent, gevorderde student, masterstudent]\n- Setting: [bijv. stage, presentatie, schriftelijke opdracht, mondeling tentamen]\n- Toon: [bijv. ondersteunend, professioneel, neutraal]\n- Lengte: [bijv. korte alinea, halve pagina]\n- Taal: [Nederlands / Engels]\n\nStructureer de feedback in drie delen:\n1. Sterke punten: wat de student goed deed, met concrete voorbeelden uit de notities.\n2. Verbeterpunten: wat beter kan, met concrete voorbeelden.\n3. Vervolgstappen: concrete, haalbare acties.\n\nRegels:\n- Gebruik alleen de informatie die ik aanlever. Verzin geen feiten.\n- Wees specifiek en gedragsgericht.\n- Gebruik respectvolle, professionele taal.\n\nGeef terug:\n- De feedback in lopende tekst\n- Een korte opmerking als iets in mijn input onduidelijk of tegenstrijdig is\n\nHerinner mij eraan de feedback te controleren voordat ik deze met de student deel."
+  },
+  "tips": {
+    "en": "Do not paste names or other identifying details. Verify that the narrative still reflects your original notes before sharing it.",
+    "nl": "Plak geen namen of andere herleidbare gegevens. Controleer of de tekst de oorspronkelijke notities goed weergeeft voordat je deze deelt."
+  }
+}

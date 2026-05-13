@@ -1,0 +1,28 @@
+{
+  "id": "learning-strategy",
+  "category": "learning",
+  "title": {
+    "en": "Suggest a learning strategy for students",
+    "nl": "Een leerstrategie voor studenten voorstellen"
+  },
+  "preview": {
+    "en": "Get a short, practical learning-strategy advice for students working on a specific topic or task.",
+    "nl": "Krijg kort, praktisch advies over een leerstrategie voor studenten die werken aan een specifiek onderwerp of taak."
+  },
+  "explanation": {
+    "en": "This prompt helps you draft a short, practical learning-strategy guidance for students who are studying a specific topic or working on a specific kind of task.",
+    "nl": "Deze prompt helpt je kort, praktisch advies over leerstrategieën te schrijven voor studenten die een specifiek onderwerp leren of aan een specifiek type taak werken."
+  },
+  "fillIn": {
+    "en": "Specify the topic or task type, learner level, time available, common difficulties, and language.",
+    "nl": "Geef het onderwerp of type taak, het niveau van de student, de beschikbare tijd, veelvoorkomende moeilijkheden en de taal aan."
+  },
+  "prompt": {
+    "en": "You are an experienced teacher who helps students study effectively.\nWrite practical learning-strategy advice for the situation below.\n\nInput:\n- Topic or task type: [e.g. memorising a vocabulary list, reading dense academic texts, preparing an oral exam, learning to code, mastering a procedure]\n- Course: [course name]\n- Learner level: [e.g. first-year undergraduates]\n- Time available: [e.g. one week]\n- Common difficulties: [paste, or write \"please suggest typical ones\"]\n- Language: [English / Dutch]\n\nPlease return advice written directly to students, including:\n1. The goal of this learning (in one sentence).\n2. Three or four strategies that fit the task, with a one-paragraph explanation each and why it works.\n3. A short example of using one strategy on this specific topic or task.\n4. A simple weekly plan suggestion within the available time.\n5. Two or three things to avoid (e.g. only re-reading, cramming the night before).\n6. A short reminder about getting help and using AI responsibly.\n\nKeep the tone warm and respectful. Avoid generic advice; tie it to the specific topic or task.",
+    "nl": "Je bent een ervaren docent die studenten helpt effectief te leren.\nSchrijf praktisch advies over leerstrategie voor de onderstaande situatie.\n\nInput:\n- Onderwerp of type taak: [bijv. vocabulairelijst uit het hoofd leren, dichte academische teksten lezen, mondeling tentamen voorbereiden, leren programmeren, een procedure beheersen]\n- Cursus: [naam cursus]\n- Niveau van de student: [bijv. eerstejaarsbachelor]\n- Beschikbare tijd: [bijv. één week]\n- Veelvoorkomende moeilijkheden: [plak, of schrijf \"stel typische zelf voor\"]\n- Taal: [Nederlands / Engels]\n\nGeef advies dat direct aan de student is gericht, met:\n1. Het doel van dit leren (in één zin).\n2. Drie of vier strategieën die passen bij de taak, met een korte alinea uitleg waarom ze werken.\n3. Een kort voorbeeld van het toepassen van één strategie op dit specifieke onderwerp of deze taak.\n4. Een suggestie voor een weekplanning binnen de beschikbare tijd.\n5. Twee of drie dingen om te vermijden (bijv. alleen herlezen, de avond ervoor stampen).\n6. Korte herinnering over hulp vragen en verantwoord AI-gebruik.\n\nHoud de toon warm en respectvol. Vermijd algemene adviezen; koppel het aan het specifieke onderwerp of de taak."
+  },
+  "tips": {
+    "en": "Strategy advice doesn't change behaviour on its own. Build short reflection moments in your course so students notice what works for them.",
+    "nl": "Adviezen over strategie veranderen op zichzelf weinig gedrag. Bouw korte reflectiemomenten in je cursus zodat studenten merken wat voor hen werkt."
+  }
+}

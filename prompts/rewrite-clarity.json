@@ -1,0 +1,28 @@
+{
+  "id": "rewrite-clarity",
+  "category": "materials",
+  "title": {
+    "en": "Rewrite text for clarity",
+    "nl": "Tekst herschrijven voor meer helderheid"
+  },
+  "preview": {
+    "en": "Improve the clarity, structure, and flow of an educational text without changing its meaning.",
+    "nl": "Verbeter de helderheid, structuur en samenhang van een onderwijstekst zonder de inhoud te veranderen."
+  },
+  "explanation": {
+    "en": "This prompt helps you rewrite a text so it is clearer, better structured, and easier to read, while keeping the original meaning, facts, and factual content intact.",
+    "nl": "Deze prompt helpt je een tekst zo te herschrijven dat deze duidelijker, beter gestructureerd en prettiger leesbaar wordt, terwijl de oorspronkelijke betekenis, feiten en feitelijke inhoud behouden blijven."
+  },
+  "fillIn": {
+    "en": "Paste your text and specify the audience, purpose, desired tone, target length, and language.",
+    "nl": "Plak je tekst en geef de doelgroep, het doel, de gewenste toon, de beoogde lengte en de taal aan."
+  },
+  "prompt": {
+    "en": "You are an experienced editor of educational materials.\nRewrite the text below to improve clarity, structure, flow, and readability, without changing the meaning.\n\nText:\n[paste your text here]\n\nContext:\n- Audience: [e.g. undergraduates, postgraduates, colleagues]\n- Purpose: [e.g. lecture handout, slide notes, learning guide, syllabus, e-learning text]\n- Desired tone: [e.g. friendly, formal, neutral]\n- Target length: [e.g. similar to original, shorter, longer]\n- Language: [English / Dutch]\n\nPlease:\n1. Keep all factual and factual content unchanged.\n2. Improve sentence structure and flow.\n3. Use plain, precise language and keep necessary technical terminology.\n4. Use clear headings, short paragraphs, and bullet points where useful.\n5. Make the text more readable for the target audience.\n\nReturn:\n- The rewritten text\n- A short summary of the main changes you made\n\nDo not add new facts or examples that were not in the original. Ask if something is unclear before rewriting.",
+    "nl": "Je bent een ervaren redacteur van lesmateriaal.\nHerschrijf de onderstaande tekst zodat deze duidelijker, beter gestructureerd en prettiger leesbaar wordt, zonder de inhoud te veranderen.\n\nTekst:\n[plak hier de tekst]\n\nContext:\n- Doelgroep: [bijv. bachelorstudenten, masterstudenten, collega's]\n- Doel: [bijv. lesmateriaal, syllabus, e-learning, slidenotities]\n- Gewenste toon: [bijv. vriendelijk, formeel, neutraal]\n- Beoogde lengte: [bijv. vergelijkbaar met origineel, korter, langer]\n- Taal: [Nederlands / Engels]\n\nDoe het volgende:\n1. Houd alle feitelijke en feitelijke inhoud ongewijzigd.\n2. Verbeter zinsbouw en samenhang.\n3. Gebruik heldere, precieze taal en behoud noodzakelijke vakterminologie.\n4. Gebruik duidelijke kopjes, korte alinea's en bullets waar nuttig.\n5. Maak de tekst beter leesbaar voor de doelgroep.\n\nGeef terug:\n- De herschreven tekst\n- Korte samenvatting van de belangrijkste aanpassingen\n\nVoeg geen nieuwe feiten of voorbeelden toe. Vraag het mij als iets onduidelijk is."
+  },
+  "tips": {
+    "en": "Compare the new and original versions side by side to make sure no meaning has been changed. Pay extra attention to numbers, definitions, and specific facts.",
+    "nl": "Vergelijk de nieuwe en oorspronkelijke tekst naast elkaar om er zeker van te zijn dat de betekenis niet is veranderd. Let extra op getallen, doseringen en details."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "feedback-written-assignment",
+  "category": "feedback",
+  "title": {
+    "en": "Give feedback on a written assignment",
+    "nl": "Feedback geven op een schriftelijke opdracht"
+  },
+  "preview": {
+    "en": "Get structured feedback on a student essay, report, or written assignment, mapped to your criteria.",
+    "nl": "Krijg gestructureerde feedback op een essay, verslag of schriftelijke opdracht van een student, gekoppeld aan je criteria."
+  },
+  "explanation": {
+    "en": "This prompt helps you generate structured, criteria-based feedback on a student's written assignment, including strengths, areas to improve, and specific next steps the student can act on.",
+    "nl": "Deze prompt helpt je gestructureerde, op criteria gebaseerde feedback te genereren op een schriftelijke opdracht van een student, met sterke punten, verbeterpunten en concrete vervolgstappen voor de student."
+  },
+  "fillIn": {
+    "en": "Paste the student's text (anonymised), describe the assignment, paste the criteria or rubric, and specify the learner level, tone, and language.",
+    "nl": "Plak de tekst van de student (geanonimiseerd), beschrijf de opdracht, plak de criteria of rubric en geef het niveau van de student, de toon en de taal aan."
+  },
+  "prompt": {
+    "en": "You are an experienced teacher who writes constructive feedback on written work.\nGive structured feedback on the student's assignment below.\n\nAssignment description:\n[describe the assignment, length, and main purpose]\n\nStudent's text (anonymised):\n[paste the text — remove names and identifying details]\n\nCriteria or rubric:\n[paste your criteria or rubric, or write \"see general standards for this level\"]\n\nContext:\n- Learner level: [e.g. second-year undergraduates]\n- Stage of the work: [draft / final]\n- Tone: [supportive / professional / neutral]\n- Length of feedback: [e.g. half a page]\n- Language: [English / Dutch]\n\nPlease return:\n1. A short overall judgement (1–3 sentences).\n2. Strengths with specific examples from the text.\n3. Areas to improve with specific examples from the text.\n4. Two or three concrete next steps the student can take.\n5. One reflective question the student can use to engage with the feedback.\n\nRules:\n- Use only the text I provided. Do not invent facts.\n- Be specific and behaviour-focused.\n- Keep the tone respectful.\n- Mark anything in the text I should re-read carefully before sending the feedback to the student.",
+    "nl": "Je bent een ervaren docent die constructieve feedback op schriftelijk werk schrijft.\nGeef gestructureerde feedback op de onderstaande opdracht van de student.\n\nBeschrijving van de opdracht:\n[beschrijf de opdracht, lengte en hoofddoel]\n\nTekst van de student (geanonimiseerd):\n[plak de tekst — verwijder namen en herleidbare gegevens]\n\nCriteria of rubric:\n[plak de criteria of rubric, of schrijf \"gebruik algemene standaarden voor dit niveau\"]\n\nContext:\n- Niveau van de student: [bijv. tweedejaarsbachelor]\n- Fase van het werk: [concept / eindversie]\n- Toon: [ondersteunend / professioneel / neutraal]\n- Lengte van de feedback: [bijv. halve pagina]\n- Taal: [Nederlands / Engels]\n\nGeef terug:\n1. Korte algemene beoordeling (1–3 zinnen).\n2. Sterke punten met concrete voorbeelden uit de tekst.\n3. Verbeterpunten met concrete voorbeelden uit de tekst.\n4. Twee of drie concrete vervolgstappen die de student kan zetten.\n5. Eén reflectievraag waarmee de student met de feedback aan de slag kan.\n\nRegels:\n- Gebruik alleen de tekst die ik aanlever. Verzin geen feiten.\n- Wees specifiek en gedragsgericht.\n- Houd de toon respectvol.\n- Markeer wat ik in de tekst opnieuw moet lezen voordat ik de feedback met de student deel."
+  },
+  "tips": {
+    "en": "Always read the feedback against the student's text before sending it. AI can miss nuance, misread arguments, or compliment something that is actually weak. You are responsible for the final message.",
+    "nl": "Lees de feedback altijd opnieuw naast de tekst van de student voordat je deze deelt. AI kan nuance missen, argumenten verkeerd interpreteren of iets prijzen wat eigenlijk zwak is. Jij blijft eindverantwoordelijk voor de boodschap."
+  }
+}

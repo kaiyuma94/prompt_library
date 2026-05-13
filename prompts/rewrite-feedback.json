@@ -1,0 +1,28 @@
+{
+  "id": "rewrite-feedback",
+  "category": "feedback",
+  "title": {
+    "en": "Rewrite feedback constructively",
+    "nl": "Feedback constructief herschrijven"
+  },
+  "preview": {
+    "en": "Turn harsh or rough feedback into clear, constructive, actionable comments without losing the message.",
+    "nl": "Zet harde of ruwe feedback om in heldere, constructieve en bruikbare opmerkingen, zonder de boodschap te verliezen."
+  },
+  "explanation": {
+    "en": "This prompt helps you rewrite rough, vague, or harsh feedback into constructive, specific, and actionable feedback that still carries the same essential message.",
+    "nl": "Deze prompt helpt je ruwe, vage of harde feedback om te schrijven naar constructieve, specifieke en bruikbare feedback, waarbij de kernboodschap behouden blijft."
+  },
+  "fillIn": {
+    "en": "Paste your original feedback or rough notes and specify the learner level, setting, desired tone, and language.",
+    "nl": "Plak je oorspronkelijke feedback of ruwe notities en geef het niveau van de student, de setting, de gewenste toon en de taal aan."
+  },
+  "prompt": {
+    "en": "You are an experienced teacher skilled at giving constructive feedback.\nRewrite the feedback below so it is constructive, specific, and actionable, while preserving the original message.\n\nOriginal feedback:\n[paste your feedback or rough notes]\n\nContext:\n- Learner level: [e.g. second-year undergraduate, advanced student, postgraduate student]\n- Setting: [e.g. internship or placement, written assignment, presentation, oral exam]\n- Desired tone: [e.g. supportive, professional, neutral]\n- Language: [English / Dutch]\n\nPlease:\n1. Keep the core message and any factual content.\n2. Remove harsh, judgemental, or vague wording.\n3. Make the feedback specific, concrete, and behaviour-focused.\n4. Make next steps clear and doable.\n5. Use respectful, professional language.\n\nReturn:\n- Rewritten feedback (a short paragraph or a few bullets)\n- A short note on what you changed and why\n- One sentence the learner can use as a take-home message\n\nDo not invent facts. If something is unclear, ask me before rewriting.",
+    "nl": "Je bent een ervaren docent die goed is in het geven van constructieve feedback.\nHerschrijf de onderstaande feedback zodat deze constructief, specifiek en bruikbaar is, met behoud van de oorspronkelijke boodschap.\n\nOorspronkelijke feedback:\n[plak hier de feedback of ruwe notities]\n\nContext:\n- Niveau van de student: [bijv. tweedejaarsstudent, gevorderde student, masterstudent]\n- Setting: [bijv. stage, schriftelijke opdracht, presentatie, mondeling tentamen]\n- Gewenste toon: [bijv. ondersteunend, professioneel, neutraal]\n- Taal: [Nederlands / Engels]\n\nDoe het volgende:\n1. Behoud de kernboodschap en feitelijke inhoud.\n2. Verwijder harde, oordelende of vage formuleringen.\n3. Maak de feedback specifiek, concreet en gericht op gedrag.\n4. Maak de vervolgstappen helder en uitvoerbaar.\n5. Gebruik een respectvolle, professionele toon.\n\nGeef terug:\n- Herschreven feedback (korte alinea of enkele bullets)\n- Korte toelichting op wat je hebt aangepast en waarom\n- Eén zin die de student als kernpunt mee kan nemen\n\nVerzin geen feiten. Vraag het mij als iets onduidelijk is."
+  },
+  "tips": {
+    "en": "Read the rewritten version carefully. The AI should not soften feedback so much that the essential message is lost. You remain responsible for the final tone and content.",
+    "nl": "Lees de herschreven versie zorgvuldig na. AI mag de feedback niet zo afzwakken dat de kernboodschap verdwijnt. Jij blijft eindverantwoordelijk voor toon en inhoud."
+  }
+}

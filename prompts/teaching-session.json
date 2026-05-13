@@ -1,0 +1,28 @@
+{
+  "id": "teaching-session",
+  "category": "curriculum",
+  "title": {
+    "en": "Design a teaching session",
+    "nl": "Een onderwijssessie ontwerpen"
+  },
+  "preview": {
+    "en": "Get a structured session plan with timings, activities, teacher and student instructions, and a check for understanding.",
+    "nl": "Krijg een gestructureerd lesplan met tijden, activiteiten, docent- en studentinstructies en een toets op begrip."
+  },
+  "explanation": {
+    "en": "This prompt helps you design a complete teaching session, with objectives, a time-stamped outline, learning activities, teacher and student instructions, and a check for understanding.",
+    "nl": "Deze prompt helpt je een complete onderwijssessie te ontwerpen, met leerdoelen, een tijdgebonden opzet, leeractiviteiten, docent- en studentinstructies en een toets op begrip."
+  },
+  "fillIn": {
+    "en": "Specify the topic, course, learner level, group size, session duration, learning objectives, format, available resources, and language.",
+    "nl": "Geef onderwerp, cursus, niveau van de student, groepsgrootte, duur, leerdoelen, werkvorm, beschikbare middelen en taal aan."
+  },
+  "prompt": {
+    "en": "You are an experienced teacher who designs effective teaching sessions.\nCreate a structured session plan based on the input below.\n\nInput:\n- Topic: [topic]\n- Course: [course name]\n- Learner level: [e.g. third-year undergraduates, postgraduate students]\n- Group size: [e.g. 12 students]\n- Session duration: [e.g. 90 minutes]\n- Learning objectives: [paste objectives, or ask me to create them first]\n- Session format: [e.g. lecture, small-group, workshop, simulation, flipped classroom]\n- Available resources: [e.g. classroom, lab or studio, online platform]\n- Language: [English / Dutch]\n\nPlease create a session plan that includes:\n1. Title and short description.\n2. Learning objectives (reuse mine or refine them).\n3. Time-stamped outline (e.g. 0:00–0:10 introduction, 0:10–0:30 ...).\n4. Activities (what students do).\n5. Teacher instructions (what I do, key questions to ask, common pitfalls to watch for).\n6. Student instructions (what students need to prepare or do during the session).\n7. Check for understanding / mini-assessment.\n8. Materials needed.\n9. Optional homework or follow-up.\n\nUse active learning strategies where realistic.\nKeep the plan feasible within the time available.",
+    "nl": "Je bent een ervaren docent die effectieve onderwijssessies ontwerpt.\nMaak een gestructureerd lesplan op basis van de onderstaande input.\n\nInput:\n- Onderwerp: [onderwerp]\n- Cursus: [naam cursus]\n- Niveau van de student: [bijv. derdejaars bachelor, masterstudent]\n- Groepsgrootte: [bijv. 12 studenten]\n- Duur: [bijv. 90 minuten]\n- Leerdoelen: [plak de leerdoelen, of vraag mij om ze eerst te maken]\n- Werkvorm: [bijv. hoorcollege, werkgroep, workshop, simulatie, flipped classroom]\n- Beschikbare middelen: [bijv. klaslokaal, lab of studio, online platform]\n- Taal: [Nederlands / Engels]\n\nMaak een lesplan met:\n1. Titel en korte beschrijving.\n2. Leerdoelen (mijn leerdoelen overnemen of verfijnen).\n3. Tijdgebonden opzet (bijv. 0:00–0:10 introductie, 0:10–0:30 ...).\n4. Activiteiten (wat studenten doen).\n5. Docentinstructies (wat ik doe, sleutelvragen, valkuilen).\n6. Studentinstructies (wat studenten voorbereiden of doen tijdens de les).\n7. Toets op begrip / korte tussentijdse toetsing.\n8. Benodigde materialen.\n9. Optionele huiswerkopdracht of vervolg.\n\nGebruik actieve werkvormen waar dat realistisch is.\nHoud het plan haalbaar binnen de beschikbare tijd."
+  },
+  "tips": {
+    "en": "Use the plan as a draft. Adapt timings to your group, add discipline-specific examples, and check that the check-for-understanding really matches your objectives.",
+    "nl": "Gebruik het plan als concept. Pas de tijden aan op jouw groep, voeg vakspecifieke voorbeelden toe en controleer of de toets op begrip aansluit bij de leerdoelen."
+  }
+}

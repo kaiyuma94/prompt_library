@@ -1,0 +1,28 @@
+{
+  "id": "feedback-conversation",
+  "category": "feedback",
+  "title": {
+    "en": "Prepare a feedback conversation",
+    "nl": "Een feedbackgesprek voorbereiden"
+  },
+  "preview": {
+    "en": "Plan a one-to-one feedback conversation with a student: key points, questions, and possible reactions.",
+    "nl": "Bereid een één-op-één feedbackgesprek met een student voor: kernpunten, vragen en mogelijke reacties."
+  },
+  "explanation": {
+    "en": "This prompt helps you prepare a face-to-face feedback conversation with a student, including the key messages you want to convey, questions to ask, and ways to handle likely reactions.",
+    "nl": "Deze prompt helpt je een persoonlijk feedbackgesprek met een student voor te bereiden, met de kernboodschappen, vragen om te stellen en manieren om met waarschijnlijke reacties om te gaan."
+  },
+  "fillIn": {
+    "en": "Describe the situation, what you want the student to take away, the student's likely state of mind, the time available, and the language.",
+    "nl": "Beschrijf de situatie, wat je wilt dat de student meeneemt, de waarschijnlijke gemoedstoestand van de student, de beschikbare tijd en de taal."
+  },
+  "prompt": {
+    "en": "You are an experienced teacher who has skilled feedback conversations with students.\nHelp me prepare a one-to-one conversation.\n\nSituation:\n[describe what happened or what the conversation is about]\n\nWhat I want the student to take away:\n[1–3 key messages]\n\nLikely state of mind of the student:\n[e.g. nervous, defensive, unaware, eager to discuss]\n\nContext:\n- Setting: [e.g. office hour, scheduled meeting, online call]\n- Available time: [e.g. 15 minutes]\n- Stakes: [routine / important / sensitive]\n- Tone I want to set: [supportive / professional / firm]\n- Language: [English / Dutch]\n\nPlease give me:\n1. A short plan for the conversation (opening, exploration, main message, agreements, closing).\n2. Two or three opening sentences I could use.\n3. Three to five questions that invite the student to think rather than defend.\n4. Two or three likely reactions and respectful ways for me to respond.\n5. A short closing summary I can read aloud or note down at the end.\n6. A reminder of one principle I should not forget during the conversation.\n\nDo not invent facts about the student. If something is unclear in my input, ask me before drafting.",
+    "nl": "Je bent een ervaren docent die bekwaam feedbackgesprekken voert met studenten.\nHelp me een één-op-één gesprek voor te bereiden.\n\nSituatie:\n[beschrijf wat er gebeurd is of waar het gesprek over gaat]\n\nWat ik wil dat de student meeneemt:\n[1–3 kernboodschappen]\n\nWaarschijnlijke gemoedstoestand van de student:\n[bijv. zenuwachtig, defensief, niet bewust, graag in gesprek]\n\nContext:\n- Setting: [bijv. spreekuur, ingepland gesprek, online]\n- Beschikbare tijd: [bijv. 15 minuten]\n- Belang: [routine / belangrijk / gevoelig]\n- Toon die ik wil neerzetten: [ondersteunend / professioneel / duidelijk]\n- Taal: [Nederlands / Engels]\n\nGeef mij:\n1. Een kort plan voor het gesprek (opening, verkenning, kernboodschap, afspraken, afsluiting).\n2. Twee of drie openingszinnen die ik kan gebruiken.\n3. Drie tot vijf vragen die de student uitnodigen tot nadenken in plaats van verdedigen.\n4. Twee of drie waarschijnlijke reacties en respectvolle manieren om daarop te reageren.\n5. Een korte afsluitende samenvatting die ik kan uitspreken of noteren.\n6. Eén principe waar ik tijdens het gesprek aan moet blijven denken.\n\nVerzin geen feiten over de student. Vraag het mij als iets in mijn input onduidelijk is."
+  },
+  "tips": {
+    "en": "Use this prompt as preparation, not as a script. The student is a person, not a checklist; listen carefully and adapt your plan during the conversation.",
+    "nl": "Gebruik deze prompt als voorbereiding, niet als script. De student is een persoon, geen checklist; luister goed en pas je plan aan tijdens het gesprek."
+  }
+}

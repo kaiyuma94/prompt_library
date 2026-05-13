@@ -1,0 +1,28 @@
+{
+  "id": "open-ended-questions",
+  "category": "assessment",
+  "title": {
+    "en": "Generate open-ended exam questions",
+    "nl": "Open vragen voor een tentamen maken"
+  },
+  "preview": {
+    "en": "Create short-answer or essay questions tied to your learning objectives, with model answers and a short scoring guide.",
+    "nl": "Maak korte open vragen of essayvragen op basis van je leerdoelen, met modelantwoorden en een korte scoringsinstructie."
+  },
+  "explanation": {
+    "en": "This prompt helps you generate open-ended exam questions (short-answer or essay) based on learning objectives you provide, complete with model answers and a short scoring guide so the questions are ready for use or peer review.",
+    "nl": "Deze prompt helpt je open vragen voor een tentamen te maken (kort antwoord of essay) op basis van leerdoelen die jij aanlevert, met modelantwoorden en een korte scoringsinstructie zodat de vragen klaar zijn voor gebruik of collegiale toetsing."
+  },
+  "fillIn": {
+    "en": "Provide the topic, learner level, course name, learning objectives, number of questions, question type, expected answer length, and language.",
+    "nl": "Geef het onderwerp, het niveau van de student, de naam van de cursus, de leerdoelen, het aantal vragen, het type vraag, de verwachte antwoordlengte en de taal."
+  },
+  "prompt": {
+    "en": "You are an experienced item-writer for higher education.\nCreate [number of questions] open-ended exam questions based on the learning objectives below, for [learner level] in [course name].\n\nTopic: [topic]\nLearning objectives:\n[paste your learning objectives, one per line]\n\nQuestion specifications:\n- Question type: [short-answer / essay / mix]\n- Expected answer length: [e.g. 1–3 sentences, 1 paragraph, 1 page]\n- Cognitive level: mainly [application / analysis / evaluation]\n- Language: [English / Dutch]\n\nPlease:\n1. Make each question clear, focused, and unambiguous.\n2. Avoid trick wording and unnecessary detail.\n3. Make sure each question is genuinely open-ended (not just a hidden yes/no).\n4. Link each question to the learning objective it tests.\n\nFor each question, return:\n- The question\n- A model answer or key points students should mention\n- A short scoring guide (insufficient / sufficient / strong)\n- Expected answer length\n- The learning objective tested\n\nFlag any content I should verify against my own course materials before use.",
+    "nl": "Je bent een ervaren itemontwikkelaar voor het hoger onderwijs.\nMaak [aantal vragen] open vragen voor een tentamen op basis van de onderstaande leerdoelen, voor [niveau van de student] in [vaknaam].\n\nOnderwerp: [onderwerp]\nLeerdoelen:\n[plak de leerdoelen, één per regel]\n\nSpecificaties:\n- Type vraag: [kort antwoord / essay / mix]\n- Verwachte antwoordlengte: [bijv. 1–3 zinnen, 1 alinea, 1 pagina]\n- Cognitief niveau: vooral [toepassing / analyse / evaluatie]\n- Taal: [Nederlands / Engels]\n\nDoe het volgende:\n1. Maak elke vraag helder, gericht en eenduidig.\n2. Vermijd strikvragen en overbodige details.\n3. Zorg dat elke vraag echt open is (geen verkapte ja/nee-vraag).\n4. Koppel elke vraag aan het bijbehorende leerdoel.\n\nGeef per vraag:\n- De vraag\n- Modelantwoord of kernpunten die de student zou moeten noemen\n- Korte scoringsinstructie (onvoldoende / voldoende / sterk)\n- Verwachte antwoordlengte\n- Gekoppeld leerdoel\n\nMarkeer inhoud die ik moet verifiëren aan de hand van mijn eigen cursusmateriaal voordat ik de vragen gebruik."
+  },
+  "tips": {
+    "en": "Try answering a few of the questions yourself to check whether the expected length and difficulty are realistic. Open questions need clear scoring guidance to grade fairly across assessors.",
+    "nl": "Probeer een paar vragen zelf te beantwoorden om te controleren of de verwachte lengte en moeilijkheid realistisch zijn. Open vragen hebben heldere scoringsinstructies nodig om eerlijk te kunnen beoordelen tussen beoordelaars."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "cohort-feedback",
+  "category": "feedback",
+  "title": {
+    "en": "Write cohort-level feedback after an assignment",
+    "nl": "Klassikale feedback schrijven na een opdracht"
+  },
+  "preview": {
+    "en": "Summarise common patterns from a batch of assignments into a clear feedback message for the whole class.",
+    "nl": "Vat veelvoorkomende patronen uit een set opdrachten samen in heldere klassikale feedback voor de hele groep."
+  },
+  "explanation": {
+    "en": "This prompt helps you turn your notes from grading a batch of assignments into a clear, balanced feedback message for the whole cohort, with shared strengths, common pitfalls, and concrete suggestions.",
+    "nl": "Deze prompt helpt je je notities uit het nakijken van een set opdrachten om te zetten in een heldere, evenwichtige feedbackboodschap voor de hele groep, met gedeelde sterke punten, veelvoorkomende valkuilen en concrete suggesties."
+  },
+  "fillIn": {
+    "en": "Paste your aggregated notes (no individual names), describe the assignment and cohort size, and specify the tone and language.",
+    "nl": "Plak je verzamelde notities (geen individuele namen), beschrijf de opdracht en de groepsgrootte en geef de toon en taal aan."
+  },
+  "prompt": {
+    "en": "You are an experienced teacher who writes cohort-level feedback.\nUse my aggregated notes from grading to write a feedback message for the whole class.\n\nMy aggregated notes:\n[paste your notes about common strengths, common mistakes, surprising answers, etc. — no individual names]\n\nAssignment description:\n[describe what students had to do]\n\nContext:\n- Course: [course name]\n- Learner level: [e.g. first-year undergraduates]\n- Cohort size: [e.g. 80 students]\n- Stakes: [formative / graded]\n- Tone: [supportive / professional]\n- Length: [e.g. one page]\n- Language: [English / Dutch]\n\nPlease return:\n1. A short opening (1–2 sentences) that thanks students and sets the tone.\n2. Three or four shared strengths with concrete examples (anonymised).\n3. Three or four common pitfalls with concrete examples and short fixes.\n4. Two or three suggestions for next time, framed forward-looking.\n5. An invitation for students to discuss specifics individually if needed.\n\nRules:\n- Do not single out any individual student.\n- Use cautious language when a pattern is based on only a few students.\n- Keep the tone constructive and respectful.",
+    "nl": "Je bent een ervaren docent die klassikale feedback schrijft.\nGebruik mijn verzamelde notities uit het nakijken om een feedbackboodschap voor de hele klas te schrijven.\n\nMijn verzamelde notities:\n[plak je notities over veelvoorkomende sterke punten, veelvoorkomende fouten, opvallende antwoorden enz. — geen individuele namen]\n\nBeschrijving van de opdracht:\n[beschrijf wat studenten moesten doen]\n\nContext:\n- Cursus: [naam cursus]\n- Niveau van de student: [bijv. eerstejaarsbachelor]\n- Groepsgrootte: [bijv. 80 studenten]\n- Belang: [formatief / cijfermatig]\n- Toon: [ondersteunend / professioneel]\n- Lengte: [bijv. één pagina]\n- Taal: [Nederlands / Engels]\n\nGeef terug:\n1. Korte opening (1–2 zinnen) waarin je studenten bedankt en de toon zet.\n2. Drie of vier gedeelde sterke punten met concrete (geanonimiseerde) voorbeelden.\n3. Drie of vier veelvoorkomende valkuilen met concrete voorbeelden en korte tips om ze te vermijden.\n4. Twee of drie vooruitkijkende suggesties voor de volgende keer.\n5. Een uitnodiging voor studenten om bij specifieke vragen individueel langs te komen.\n\nRegels:\n- Benoem geen individuele studenten.\n- Gebruik voorzichtige formuleringen wanneer een patroon op weinig studenten is gebaseerd.\n- Houd de toon constructief en respectvol."
+  },
+  "tips": {
+    "en": "Cohort feedback is faster than individual feedback but should never replace it for failing or borderline students. Add a sentence inviting those students to a one-to-one conversation.",
+    "nl": "Klassikale feedback is sneller dan individuele feedback, maar mag deze nooit vervangen voor onvoldoende of grensgevallen. Voeg een zin toe waarin je die studenten uitnodigt voor een individueel gesprek."
+  }
+}

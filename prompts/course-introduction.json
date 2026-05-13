@@ -1,0 +1,28 @@
+{
+  "id": "course-introduction",
+  "category": "curriculum",
+  "title": {
+    "en": "Create a course introduction for students",
+    "nl": "Een cursusintroductie voor studenten maken"
+  },
+  "preview": {
+    "en": "Write a clear, welcoming course introduction with what students will do, how they will be assessed, and what is expected of them.",
+    "nl": "Schrijf een heldere, welkome cursusintroductie met wat studenten gaan doen, hoe ze worden beoordeeld en wat er van ze verwacht wordt."
+  },
+  "explanation": {
+    "en": "This prompt helps you write a clear, welcoming course introduction for students, including what they will learn, how the course is organised, how they will be assessed, and what is expected of them.",
+    "nl": "Deze prompt helpt je een heldere, welkome cursusintroductie te schrijven voor studenten, met wat ze gaan leren, hoe de cursus is georganiseerd, hoe ze worden beoordeeld en wat er van ze verwacht wordt."
+  },
+  "fillIn": {
+    "en": "Provide course name, duration, learner level, intended outcomes, main activities, assessment overview, important policies (attendance, AI use, late work), and language.",
+    "nl": "Geef de cursusnaam, duur, het niveau van de student, de eindtermen, de belangrijkste activiteiten, een overzicht van de toetsing, belangrijke afspraken (aanwezigheid, AI-gebruik, te laat ingeleverd werk) en de taal."
+  },
+  "prompt": {
+    "en": "You are an experienced teacher who writes welcoming and clear course introductions.\nWrite a course introduction based on the input below.\n\nInput:\n- Course name: [name]\n- Duration: [e.g. 7 weeks]\n- Learner level: [e.g. second-year undergraduates]\n- Intended outcomes: [paste outcomes]\n- Main activities: [lectures, seminars, lab, project, etc.]\n- Assessment overview: [briefly describe what counts and how]\n- Important policies (attendance, late work, academic integrity, AI use): [paste, or write \"please suggest standard wording\"]\n- Tone: [warm and clear / professional / neutral]\n- Length: [e.g. one page]\n- Language: [English / Dutch]\n\nPlease return:\n1. A short welcome (2–3 sentences).\n2. What the course is about and why it matters.\n3. What students will be able to do by the end (in plain language).\n4. How the course is organised week by week (at a high level).\n5. How they will be assessed and what counts.\n6. What is expected of students (preparation, participation, integrity, AI use).\n7. Where to get help and how to contact me.\n8. A short closing line.\n\nUse direct, friendly language. Mark anything I still need to fill in with [in brackets].",
+    "nl": "Je bent een ervaren docent die heldere, welkome cursusintroducties schrijft.\nSchrijf een cursusintroductie op basis van de onderstaande input.\n\nInput:\n- Cursusnaam: [naam]\n- Duur: [bijv. 7 weken]\n- Niveau van de student: [bijv. tweedejaarsbachelor]\n- Eindtermen / leerdoelen: [plak de doelen]\n- Belangrijkste activiteiten: [colleges, werkgroepen, lab, project enz.]\n- Overzicht toetsing: [beschrijf kort wat meetelt en hoe]\n- Belangrijke afspraken (aanwezigheid, te laat ingeleverd, academische integriteit, AI-gebruik): [plak, of schrijf \"stel standaardformuleringen voor\"]\n- Toon: [warm en helder / professioneel / neutraal]\n- Lengte: [bijv. één pagina]\n- Taal: [Nederlands / Engels]\n\nGeef terug:\n1. Kort welkomstwoord (2–3 zinnen).\n2. Waar de cursus over gaat en waarom het belangrijk is.\n3. Wat studenten aan het eind kunnen (in eenvoudige taal).\n4. Hoe de cursus per week is opgebouwd (op hoofdlijnen).\n5. Hoe ze worden beoordeeld en wat meetelt.\n6. Wat er van studenten wordt verwacht (voorbereiding, deelname, integriteit, AI-gebruik).\n7. Waar ze hulp krijgen en hoe ze mij bereiken.\n8. Korte afsluitende zin.\n\nGebruik directe, vriendelijke taal. Markeer met [tussen haakjes] wat ik nog moet invullen."
+  },
+  "tips": {
+    "en": "Read the introduction as if you were a student on day one of the course. Cut anything that is unclear, scary, or sounds like a contract clause.",
+    "nl": "Lees de introductie alsof je student bent op dag één. Schrap alles wat onduidelijk of afschrikwekkend is of klinkt als een contractbepaling."
+  }
+}

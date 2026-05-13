@@ -1,0 +1,28 @@
+{
+  "id": "discussion-questions",
+  "category": "materials",
+  "title": {
+    "en": "Generate discussion questions",
+    "nl": "Discussievragen maken"
+  },
+  "preview": {
+    "en": "Generate layered discussion questions about a reading, video, or topic for a seminar or small-group session.",
+    "nl": "Maak gelaagde discussievragen over een tekst, video of onderwerp voor een werkgroep of seminar."
+  },
+  "explanation": {
+    "en": "This prompt helps you generate a set of layered discussion questions (from comprehension to evaluation) about a reading, video, or topic, suitable for a seminar, small-group session, or asynchronous online discussion.",
+    "nl": "Deze prompt helpt je een set gelaagde discussievragen te maken (van begrip tot evaluatie) over een tekst, video of onderwerp, geschikt voor een werkgroep, seminar of asynchrone online discussie."
+  },
+  "fillIn": {
+    "en": "Provide the material (paste text or describe it), learner level, group format, time available, learning goals, and language.",
+    "nl": "Geef het materiaal (plak een tekst of beschrijf het), het niveau van de student, de werkvorm, de beschikbare tijd, de leerdoelen en de taal."
+  },
+  "prompt": {
+    "en": "You are an experienced teacher who designs discussion questions.\nGenerate discussion questions based on the material below.\n\nMaterial:\n[paste the text or describe the video / topic and key points]\n\nContext:\n- Course: [course name]\n- Learner level: [e.g. second-year undergraduates]\n- Group format: [e.g. small group of 8, full class, online forum]\n- Available time: [e.g. 45 minutes]\n- Learning goals: [paste the goals, or write \"please suggest\"]\n- Language: [English / Dutch]\n\nPlease create:\n1. 2 warm-up / comprehension questions (to check students engaged with the material).\n2. 3 analysis questions (to compare, explain, or unpack ideas).\n3. 2 evaluation or application questions (where students take a position or apply the ideas).\n4. 1 reflective question (linking the material to their own learning or context).\n5. A short note for me on possible directions the discussion can take and how to redirect if it goes off track.\n\nKeep the questions open-ended and respectful. Avoid questions that have only one correct answer.",
+    "nl": "Je bent een ervaren docent die discussievragen ontwerpt.\nMaak discussievragen op basis van het onderstaande materiaal.\n\nMateriaal:\n[plak de tekst of beschrijf de video / het onderwerp met de kernpunten]\n\nContext:\n- Cursus: [naam cursus]\n- Niveau van de student: [bijv. tweedejaarsbachelor]\n- Werkvorm: [bijv. kleine groep van 8, hele klas, online forum]\n- Beschikbare tijd: [bijv. 45 minuten]\n- Leerdoelen: [plak de doelen, of schrijf \"stel zelf voor\"]\n- Taal: [Nederlands / Engels]\n\nMaak:\n1. 2 opwarm-/begripsvragen (om te checken of studenten met het materiaal aan de slag zijn geweest).\n2. 3 analysevragen (vergelijken, uitleggen, ontleden).\n3. 2 evaluatie- of toepassingsvragen (studenten kiezen positie of passen ideeën toe).\n4. 1 reflectievraag (verbindt het materiaal met het eigen leren of de context van de student).\n5. Korte notitie voor mij over richtingen die de discussie kan opgaan en hoe ik kan bijsturen als hij afdwaalt.\n\nHoud de vragen open en respectvol. Vermijd vragen met maar één juist antwoord."
+  },
+  "tips": {
+    "en": "More questions are not always better. Pick the few questions that fit your time and group; keep the rest in reserve in case the discussion stalls.",
+    "nl": "Meer vragen is niet altijd beter. Kies de paar vragen die passen bij je tijd en groep en houd de rest in reserve voor het geval de discussie stilvalt."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "adjust-difficulty",
+  "category": "assessment",
+  "title": {
+    "en": "Increase or decrease question difficulty",
+    "nl": "Een vraag moeilijker of makkelijker maken"
+  },
+  "preview": {
+    "en": "Adapt a question to be harder or easier for a specific learner level while keeping its core learning objective.",
+    "nl": "Maak een vraag moeilijker of makkelijker voor een specifiek studentniveau, met behoud van het kernleerdoel."
+  },
+  "explanation": {
+    "en": "This prompt helps you adapt a question to a target learner level or cognitive level, preserving the core learning objective and explaining exactly what was changed and why.",
+    "nl": "Deze prompt helpt je een vraag aan te passen aan een beoogd studentniveau of cognitief niveau, met behoud van het kernleerdoel en met uitleg over wat er is aangepast en waarom."
+  },
+  "fillIn": {
+    "en": "Provide the original question and correct answer, choose whether to make it more or less difficult, specify the target cognitive level and learner level, and add the core learning objective the question must still test.",
+    "nl": "Geef de oorspronkelijke vraag met juist antwoord, kies of de vraag moeilijker of makkelijker moet worden, geef het beoogde cognitieve niveau en het niveau van de student, en voeg het kernleerdoel toe dat de vraag moet blijven toetsen."
+  },
+  "prompt": {
+    "en": "You are an experienced item-writer for higher education.\nAdapt the question below so it becomes [more difficult / less difficult] for [learner level].\n\nOriginal question:\n[paste your full question including the correct answer]\n\nAdjustment specifications:\n- Direction: [more difficult / less difficult]\n- Target cognitive level: [knowledge / application / analysis / evaluation]\n- Target learner level: [e.g. first-year undergraduate, advanced undergraduate, postgraduate trainee]\n- Core learning objective to preserve: [paste the learning objective, or describe what the question must still test]\n\nPlease:\n1. Keep the same topic and the same core learning objective.\n2. Adapt the stem, context, and distractors to the target level.\n3. Keep the question realistic and free of trick wording.\n4. Briefly explain what you changed and why this raises or lowers the difficulty.\n\nReturn:\n- Adapted question with all options\n- Correct answer\n- Rationale per option\n- Short summary of changes and how they shift the difficulty\n\nFlag any factual content I should verify.",
+    "nl": "Je bent een ervaren itemontwikkelaar voor het hoger onderwijs.\nPas de onderstaande vraag aan zodat deze [moeilijker / makkelijker] wordt voor [niveau van de student].\n\nOorspronkelijke vraag:\n[plak hier de volledige vraag inclusief het juiste antwoord]\n\nAanpassingsspecificaties:\n- Richting: [moeilijker / makkelijker]\n- Beoogd cognitief niveau: [kennis / toepassing / analyse / evaluatie]\n- Beoogd niveau van de student: [bijv. eerstejaarsstudent, gevorderde student, masterstudent]\n- Kernleerdoel dat behouden moet blijven: [plak het leerdoel of beschrijf wat de vraag moet blijven toetsen]\n\nDoe het volgende:\n1. Houd hetzelfde onderwerp en het kernleerdoel aan.\n2. Pas stam, context en afleiders aan op het beoogde niveau.\n3. Zorg dat de vraag realistisch blijft, zonder strikvragen.\n4. Leg kort uit wat je hebt aangepast en waarom dit de moeilijkheid verhoogt of verlaagt.\n\nGeef terug:\n- Aangepaste vraag met alle opties\n- Juist antwoord\n- Onderbouwing per optie\n- Korte samenvatting van de aanpassingen en het effect op de moeilijkheid\n\nMarkeer inhoud die ik moet verifiëren."
+  },
+  "tips": {
+    "en": "Pilot the adapted question with a small group first. The difficulty estimated by AI may differ from how students actually experience the question in practice.",
+    "nl": "Probeer de aangepaste vraag eerst uit bij een kleine groep. De moeilijkheid die AI inschat kan afwijken van wat studenten in de praktijk ervaren."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "coaching-questions",
+  "category": "feedback",
+  "title": {
+    "en": "Generate coaching questions for a student",
+    "nl": "Coachvragen voor een student maken"
+  },
+  "preview": {
+    "en": "Get a set of open coaching questions that help a student think through a learning situation themselves.",
+    "nl": "Krijg een set open coachvragen waarmee een student zelf nadenkt over een leersituatie."
+  },
+  "explanation": {
+    "en": "This prompt helps you generate open coaching questions that invite the student to reflect, take ownership, and find their own next steps, rather than receiving advice directly.",
+    "nl": "Deze prompt helpt je open coachvragen te maken die de student uitnodigen om te reflecteren, regie te nemen en zelf vervolgstappen te bedenken, in plaats van direct advies te krijgen."
+  },
+  "fillIn": {
+    "en": "Describe the situation the student is in, what you'd like them to reflect on, and the language.",
+    "nl": "Beschrijf de situatie waarin de student zit, waarover je hem of haar wilt laten reflecteren en de taal."
+  },
+  "prompt": {
+    "en": "You are an experienced teacher who uses coaching conversations to help students grow.\nGenerate a set of coaching questions for the situation below.\n\nSituation:\n[describe the situation: what is the student stuck on, what just happened, what is the bigger goal]\n\nWhat I want the student to reflect on:\n[e.g. study strategy, motivation, group dynamics, learning goals, recent feedback]\n\nContext:\n- Learner level: [e.g. second-year undergraduate]\n- Setting: [e.g. office hour, written self-reflection, mentoring meeting]\n- Available time / length: [e.g. 15 minutes / one page]\n- Language: [English / Dutch]\n\nPlease return:\n1. Three or four warm-up questions that open the conversation.\n2. Four to six core questions that invite reflection without leading the answer.\n3. One or two future-focused questions about next steps and accountability.\n4. A short note for me on how to listen (what to attend to, what to avoid saying).\n\nRules:\n- Use open questions (avoid yes/no questions and disguised advice).\n- Keep the questions short and respectful.\n- Do not make assumptions about the student beyond what I described.",
+    "nl": "Je bent een ervaren docent die coachgesprekken gebruikt om studenten te laten groeien.\nMaak een set coachvragen voor de onderstaande situatie.\n\nSituatie:\n[beschrijf de situatie: waar loopt de student tegenaan, wat gebeurde er, wat is het grotere doel]\n\nWaar ik de student over wil laten reflecteren:\n[bijv. studieaanpak, motivatie, groepsdynamiek, leerdoelen, recente feedback]\n\nContext:\n- Niveau van de student: [bijv. tweedejaarsbachelor]\n- Setting: [bijv. spreekuur, schriftelijke zelfreflectie, mentorgesprek]\n- Beschikbare tijd / lengte: [bijv. 15 minuten / één pagina]\n- Taal: [Nederlands / Engels]\n\nGeef terug:\n1. Drie of vier opwarmvragen waarmee het gesprek opent.\n2. Vier tot zes kernvragen die uitnodigen tot reflectie zonder het antwoord te sturen.\n3. Eén of twee toekomstgerichte vragen over vervolgstappen en eigen verantwoordelijkheid.\n4. Korte notitie voor mij over hoe ik luister (waar ik op let, wat ik beter niet zeg).\n\nRegels:\n- Gebruik open vragen (geen ja/nee-vragen of verkapt advies).\n- Houd de vragen kort en respectvol.\n- Doe geen aannames over de student buiten wat ik beschreven heb."
+  },
+  "tips": {
+    "en": "If the student is in distress or talks about wellbeing or safety, leave the coaching frame and refer to the appropriate student support service in your institution.",
+    "nl": "Als de student in nood is of het over welzijn of veiligheid gaat, verlaat dan het coachformat en verwijs door naar de juiste studentondersteuning binnen je instelling."
+  }
+}

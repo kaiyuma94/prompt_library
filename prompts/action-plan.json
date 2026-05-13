@@ -1,0 +1,28 @@
+{
+  "id": "action-plan",
+  "category": "evaluation",
+  "title": {
+    "en": "Create an action plan from evaluation results",
+    "nl": "Een actieplan opstellen uit evaluatieresultaten"
+  },
+  "preview": {
+    "en": "Turn a set of evaluation findings into a small, realistic action plan with priorities, owners, and a timeline.",
+    "nl": "Zet evaluatiebevindingen om in een klein, realistisch actieplan met prioriteiten, eigenaren en een tijdpad."
+  },
+  "explanation": {
+    "en": "This prompt helps you turn the findings from a course evaluation, peer review, or quality cycle into a small, realistic action plan, with priorities, owners, and a clear timeline.",
+    "nl": "Deze prompt helpt je bevindingen uit een evaluatie, collegiale review of kwaliteitscyclus om te zetten in een klein, realistisch actieplan met prioriteiten, eigenaren en een tijdpad."
+  },
+  "fillIn": {
+    "en": "Paste your findings or summary, name the course or programme, list the people involved, specify the time horizon, and the language.",
+    "nl": "Plak je bevindingen of samenvatting, geef de cursus of opleiding, de betrokken personen, het tijdspad en de taal."
+  },
+  "prompt": {
+    "en": "You are an experienced teacher who runs realistic quality-improvement cycles.\nTurn the findings below into an action plan.\n\nFindings / summary:\n[paste your findings, themes, or quotes — no names of individual students]\n\nContext:\n- Course or programme: [name]\n- Time horizon: [e.g. before next semester]\n- People involved: [teacher(s), coordinator, support staff]\n- Existing constraints: [e.g. fixed exam format, fixed schedule]\n- Language: [English / Dutch]\n\nPlease return:\n1. A short summary of the main themes from the findings.\n2. A prioritised action list (high / medium / low impact and effort). For each action:\n   - What we will do.\n   - Why it addresses the finding.\n   - Who is responsible.\n   - A realistic deadline.\n   - How we will check it actually helped.\n3. A list of \"will not do (yet)\" items, with a short reason for each.\n4. A short plan for sharing the action plan with students.\n5. A note on anything I should verify before committing (e.g. with the programme committee).\n\nKeep the plan small. Three or four well-chosen actions are better than ten ambitious ones.",
+    "nl": "Je bent een ervaren docent die realistische kwaliteitscycli draait.\nZet de onderstaande bevindingen om in een actieplan.\n\nBevindingen / samenvatting:\n[plak je bevindingen, thema's of citaten — geen namen van individuele studenten]\n\nContext:\n- Cursus of opleiding: [naam]\n- Tijdspad: [bijv. vóór het volgende semester]\n- Betrokken personen: [docent(en), coördinator, ondersteuning]\n- Bestaande beperkingen: [bijv. vaststaande tentamenvorm, vast rooster]\n- Taal: [Nederlands / Engels]\n\nGeef terug:\n1. Korte samenvatting van de hoofdthema's.\n2. Geprioriteerde actielijst (hoog / midden / laag in impact en inspanning). Per actie:\n   - Wat we doen.\n   - Waarom het de bevinding adresseert.\n   - Wie verantwoordelijk is.\n   - Een realistische deadline.\n   - Hoe we controleren of het echt geholpen heeft.\n3. Lijst \"nu nog niet doen\", met korte motivatie.\n4. Kort plan om het actieplan met studenten te delen.\n5. Notitie over wat ik moet verifiëren voordat ik me ergens aan committeer (bijv. met de opleidingscommissie).\n\nHoud het plan klein. Drie of vier goed gekozen acties zijn beter dan tien ambitieuze."
+  },
+  "tips": {
+    "en": "Schedule a check-in to revisit the plan. Action plans without follow-up dates tend to live in folders, not in courses.",
+    "nl": "Plan een terugkomend moment om het plan te bekijken. Actieplannen zonder vervolgafspraken belanden in mappen, niet in cursussen."
+  }
+}

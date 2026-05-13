@@ -1,0 +1,574 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "description": "A bilingual (English / Dutch) prompt library for higher education teachers."
+  },
+  "categories": {
+    "assessment": {
+      "en": "Assessment",
+      "nl": "Toetsing"
+    },
+    "feedback": {
+      "en": "Feedback",
+      "nl": "Feedback"
+    },
+    "materials": {
+      "en": "Teaching materials",
+      "nl": "Lesmateriaal"
+    },
+    "curriculum": {
+      "en": "Curriculum and lesson design",
+      "nl": "Curriculum- en lesontwerp"
+    },
+    "learning": {
+      "en": "Student learning",
+      "nl": "Studentleren"
+    },
+    "evaluation": {
+      "en": "Evaluation and quality improvement",
+      "nl": "Evaluatie en kwaliteitsverbetering"
+    }
+  },
+  "prompts": [
+    {
+      "id": "improve-mcq",
+      "category": "assessment",
+      "file": "improve-mcq.json",
+      "title": {
+        "en": "Improve an existing multiple-choice question",
+        "nl": "Verbeter een bestaande meerkeuzevraag"
+      }
+    },
+    {
+      "id": "adjust-difficulty",
+      "category": "assessment",
+      "file": "adjust-difficulty.json",
+      "title": {
+        "en": "Increase or decrease question difficulty",
+        "nl": "Een vraag moeilijker of makkelijker maken"
+      }
+    },
+    {
+      "id": "generate-mcqs",
+      "category": "assessment",
+      "file": "generate-mcqs.json",
+      "title": {
+        "en": "Generate MCQs from learning objectives",
+        "nl": "Meerkeuzevragen maken op basis van leerdoelen"
+      }
+    },
+    {
+      "id": "clinical-case",
+      "category": "materials",
+      "file": "clinical-case.json",
+      "title": {
+        "en": "Create a clinical case",
+        "nl": "Maak een klinische casus"
+      }
+    },
+    {
+      "id": "rewrite-feedback",
+      "category": "feedback",
+      "file": "rewrite-feedback.json",
+      "title": {
+        "en": "Rewrite feedback constructively",
+        "nl": "Feedback constructief herschrijven"
+      }
+    },
+    {
+      "id": "notes-to-feedback",
+      "category": "feedback",
+      "file": "notes-to-feedback.json",
+      "title": {
+        "en": "Turn notes into student feedback",
+        "nl": "Notities omzetten in feedback voor de student"
+      }
+    },
+    {
+      "id": "rewrite-clarity",
+      "category": "materials",
+      "file": "rewrite-clarity.json",
+      "title": {
+        "en": "Rewrite text for clarity",
+        "nl": "Tekst herschrijven voor meer helderheid"
+      }
+    },
+    {
+      "id": "simplify-content",
+      "category": "materials",
+      "file": "simplify-content.json",
+      "title": {
+        "en": "Simplify content for students",
+        "nl": "Inhoud vereenvoudigen voor studenten"
+      }
+    },
+    {
+      "id": "learning-objectives",
+      "category": "curriculum",
+      "file": "learning-objectives.json",
+      "title": {
+        "en": "Create learning objectives",
+        "nl": "Leerdoelen formuleren"
+      }
+    },
+    {
+      "id": "teaching-session",
+      "category": "curriculum",
+      "file": "teaching-session.json",
+      "title": {
+        "en": "Design a teaching session",
+        "nl": "Een onderwijssessie ontwerpen"
+      }
+    },
+    {
+      "id": "create-rubric",
+      "category": "assessment",
+      "file": "create-rubric.json",
+      "title": {
+        "en": "Create a rubric",
+        "nl": "Een rubric maken"
+      }
+    },
+    {
+      "id": "review-material",
+      "category": "evaluation",
+      "file": "review-material.json",
+      "title": {
+        "en": "Review teaching material",
+        "nl": "Lesmateriaal beoordelen"
+      }
+    },
+    {
+      "id": "summarize-evaluations",
+      "category": "evaluation",
+      "file": "summarize-evaluations.json",
+      "title": {
+        "en": "Summarize student evaluations",
+        "nl": "Studentenevaluaties samenvatten"
+      }
+    },
+    {
+      "id": "student-instructions",
+      "category": "learning",
+      "file": "student-instructions.json",
+      "title": {
+        "en": "Write student instructions",
+        "nl": "Studentinstructies schrijven"
+      }
+    },
+    {
+      "id": "self-study-questions",
+      "category": "learning",
+      "file": "self-study-questions.json",
+      "title": {
+        "en": "Create self-study questions",
+        "nl": "Zelfstudievragen maken"
+      }
+    },
+    {
+      "id": "open-ended-questions",
+      "category": "assessment",
+      "file": "open-ended-questions.json",
+      "title": {
+        "en": "Generate open-ended exam questions",
+        "nl": "Open vragen voor een tentamen maken"
+      }
+    },
+    {
+      "id": "answer-key",
+      "category": "assessment",
+      "file": "answer-key.json",
+      "title": {
+        "en": "Write an answer key with explanations",
+        "nl": "Een nakijksleutel met toelichting schrijven"
+      }
+    },
+    {
+      "id": "formative-assessment",
+      "category": "assessment",
+      "file": "formative-assessment.json",
+      "title": {
+        "en": "Design a formative assessment activity",
+        "nl": "Een formatieve toets of check ontwerpen"
+      }
+    },
+    {
+      "id": "peer-assessment-form",
+      "category": "assessment",
+      "file": "peer-assessment-form.json",
+      "title": {
+        "en": "Create a peer-assessment form",
+        "nl": "Een peer-assessmentformulier maken"
+      }
+    },
+    {
+      "id": "review-exam",
+      "category": "assessment",
+      "file": "review-exam.json",
+      "title": {
+        "en": "Review an exam paper for quality",
+        "nl": "Een tentamen beoordelen op kwaliteit"
+      }
+    },
+    {
+      "id": "case-based-questions",
+      "category": "assessment",
+      "file": "case-based-questions.json",
+      "title": {
+        "en": "Create case-based assessment questions",
+        "nl": "Casusgebaseerde toetsvragen maken"
+      }
+    },
+    {
+      "id": "feedback-written-assignment",
+      "category": "feedback",
+      "file": "feedback-written-assignment.json",
+      "title": {
+        "en": "Give feedback on a written assignment",
+        "nl": "Feedback geven op een schriftelijke opdracht"
+      }
+    },
+    {
+      "id": "feedback-presentation",
+      "category": "feedback",
+      "file": "feedback-presentation.json",
+      "title": {
+        "en": "Give feedback on a student presentation",
+        "nl": "Feedback geven op een studentpresentatie"
+      }
+    },
+    {
+      "id": "feedback-group-work",
+      "category": "feedback",
+      "file": "feedback-group-work.json",
+      "title": {
+        "en": "Give feedback on group work",
+        "nl": "Feedback geven op groepswerk"
+      }
+    },
+    {
+      "id": "feedforward",
+      "category": "feedback",
+      "file": "feedforward.json",
+      "title": {
+        "en": "Turn feedback into feedforward",
+        "nl": "Feedback omzetten in feedforward"
+      }
+    },
+    {
+      "id": "feedback-conversation",
+      "category": "feedback",
+      "file": "feedback-conversation.json",
+      "title": {
+        "en": "Prepare a feedback conversation",
+        "nl": "Een feedbackgesprek voorbereiden"
+      }
+    },
+    {
+      "id": "cohort-feedback",
+      "category": "feedback",
+      "file": "cohort-feedback.json",
+      "title": {
+        "en": "Write cohort-level feedback after an assignment",
+        "nl": "Klassikale feedback schrijven na een opdracht"
+      }
+    },
+    {
+      "id": "coaching-questions",
+      "category": "feedback",
+      "file": "coaching-questions.json",
+      "title": {
+        "en": "Generate coaching questions for a student",
+        "nl": "Coachvragen voor een student maken"
+      }
+    },
+    {
+      "id": "feedback-research-draft",
+      "category": "feedback",
+      "file": "feedback-research-draft.json",
+      "title": {
+        "en": "Give feedback on a research proposal or thesis draft",
+        "nl": "Feedback geven op een onderzoeksvoorstel of scriptieconcept"
+      }
+    },
+    {
+      "id": "case-study",
+      "category": "materials",
+      "file": "case-study.json",
+      "title": {
+        "en": "Create a case study",
+        "nl": "Een casus / case study maken"
+      }
+    },
+    {
+      "id": "examples-analogies",
+      "category": "materials",
+      "file": "examples-analogies.json",
+      "title": {
+        "en": "Generate examples and analogies for a concept",
+        "nl": "Voorbeelden en analogieën bij een begrip maken"
+      }
+    },
+    {
+      "id": "worked-example",
+      "category": "materials",
+      "file": "worked-example.json",
+      "title": {
+        "en": "Create a worked example",
+        "nl": "Een uitgewerkt voorbeeld maken"
+      }
+    },
+    {
+      "id": "glossary",
+      "category": "materials",
+      "file": "glossary.json",
+      "title": {
+        "en": "Create a glossary of key terms",
+        "nl": "Een verklarende woordenlijst maken"
+      }
+    },
+    {
+      "id": "discussion-questions",
+      "category": "materials",
+      "file": "discussion-questions.json",
+      "title": {
+        "en": "Generate discussion questions",
+        "nl": "Discussievragen maken"
+      }
+    },
+    {
+      "id": "handout",
+      "category": "materials",
+      "file": "handout.json",
+      "title": {
+        "en": "Create a one-page student handout",
+        "nl": "Een one-page handout voor studenten maken"
+      }
+    },
+    {
+      "id": "common-misconceptions",
+      "category": "materials",
+      "file": "common-misconceptions.json",
+      "title": {
+        "en": "Identify common misconceptions",
+        "nl": "Veelvoorkomende misvattingen in kaart brengen"
+      }
+    },
+    {
+      "id": "active-learning-activity",
+      "category": "curriculum",
+      "file": "active-learning-activity.json",
+      "title": {
+        "en": "Design an active-learning activity",
+        "nl": "Een actieve werkvorm ontwerpen"
+      }
+    },
+    {
+      "id": "module-overview",
+      "category": "curriculum",
+      "file": "module-overview.json",
+      "title": {
+        "en": "Plan a module or course overview",
+        "nl": "Een module- of cursusoverzicht plannen"
+      }
+    },
+    {
+      "id": "constructive-alignment",
+      "category": "curriculum",
+      "file": "constructive-alignment.json",
+      "title": {
+        "en": "Check constructive alignment",
+        "nl": "Constructieve afstemming controleren"
+      }
+    },
+    {
+      "id": "flipped-classroom",
+      "category": "curriculum",
+      "file": "flipped-classroom.json",
+      "title": {
+        "en": "Design a flipped-classroom unit",
+        "nl": "Een flipped-classroom-unit ontwerpen"
+      }
+    },
+    {
+      "id": "pre-class-tasks",
+      "category": "curriculum",
+      "file": "pre-class-tasks.json",
+      "title": {
+        "en": "Design pre-class preparation tasks",
+        "nl": "Voorbereidingsopdrachten ontwerpen"
+      }
+    },
+    {
+      "id": "workshop-plan",
+      "category": "curriculum",
+      "file": "workshop-plan.json",
+      "title": {
+        "en": "Plan a workshop",
+        "nl": "Een workshop plannen"
+      }
+    },
+    {
+      "id": "course-introduction",
+      "category": "curriculum",
+      "file": "course-introduction.json",
+      "title": {
+        "en": "Create a course introduction for students",
+        "nl": "Een cursusintroductie voor studenten maken"
+      }
+    },
+    {
+      "id": "instructional-method",
+      "category": "curriculum",
+      "file": "instructional-method.json",
+      "title": {
+        "en": "Suggest an instructional method for a topic",
+        "nl": "Een werkvorm voorstellen bij een onderwerp"
+      }
+    },
+    {
+      "id": "study-guide",
+      "category": "learning",
+      "file": "study-guide.json",
+      "title": {
+        "en": "Create a study guide for a topic",
+        "nl": "Een studiegids voor een onderwerp maken"
+      }
+    },
+    {
+      "id": "flashcards",
+      "category": "learning",
+      "file": "flashcards.json",
+      "title": {
+        "en": "Generate flashcards (Q&A pairs)",
+        "nl": "Flashcards (vraag-antwoord) maken"
+      }
+    },
+    {
+      "id": "self-reflection",
+      "category": "learning",
+      "file": "self-reflection.json",
+      "title": {
+        "en": "Create reflection prompts for students",
+        "nl": "Reflectievragen voor studenten maken"
+      }
+    },
+    {
+      "id": "active-recall-exercise",
+      "category": "learning",
+      "file": "active-recall-exercise.json",
+      "title": {
+        "en": "Design an active-recall exercise",
+        "nl": "Een actief-ophalen-oefening ontwerpen"
+      }
+    },
+    {
+      "id": "project-brief",
+      "category": "learning",
+      "file": "project-brief.json",
+      "title": {
+        "en": "Create a project-based learning brief",
+        "nl": "Een project-brief voor projectonderwijs maken"
+      }
+    },
+    {
+      "id": "learning-strategy",
+      "category": "learning",
+      "file": "learning-strategy.json",
+      "title": {
+        "en": "Suggest a learning strategy for students",
+        "nl": "Een leerstrategie voor studenten voorstellen"
+      }
+    },
+    {
+      "id": "guided-notes",
+      "category": "learning",
+      "file": "guided-notes.json",
+      "title": {
+        "en": "Create guided notes (partial outline)",
+        "nl": "Geleide aantekeningen (deelschema) maken"
+      }
+    },
+    {
+      "id": "exam-preparation",
+      "category": "learning",
+      "file": "exam-preparation.json",
+      "title": {
+        "en": "Create exam-preparation guidance",
+        "nl": "Tentamenvoorbereiding voor studenten maken"
+      }
+    },
+    {
+      "id": "custom-evaluation-form",
+      "category": "evaluation",
+      "file": "custom-evaluation-form.json",
+      "title": {
+        "en": "Draft a custom student evaluation form",
+        "nl": "Een aangepast evaluatieformulier voor studenten maken"
+      }
+    },
+    {
+      "id": "midcourse-survey",
+      "category": "evaluation",
+      "file": "midcourse-survey.json",
+      "title": {
+        "en": "Design a mid-course feedback survey",
+        "nl": "Een tussentijdse evaluatie ontwerpen"
+      }
+    },
+    {
+      "id": "peer-observation",
+      "category": "evaluation",
+      "file": "peer-observation.json",
+      "title": {
+        "en": "Plan a peer-teaching observation",
+        "nl": "Een collegiale lesobservatie plannen"
+      }
+    },
+    {
+      "id": "action-plan",
+      "category": "evaluation",
+      "file": "action-plan.json",
+      "title": {
+        "en": "Create an action plan from evaluation results",
+        "nl": "Een actieplan opstellen uit evaluatieresultaten"
+      }
+    },
+    {
+      "id": "alignment-check",
+      "category": "evaluation",
+      "file": "alignment-check.json",
+      "title": {
+        "en": "Check alignment of objectives, activities, and assessment",
+        "nl": "Afstemming van leerdoelen, activiteiten en toetsing controleren"
+      }
+    },
+    {
+      "id": "teaching-reflection",
+      "category": "evaluation",
+      "file": "teaching-reflection.json",
+      "title": {
+        "en": "Write a post-session teaching reflection",
+        "nl": "Een onderwijsreflectie na een les schrijven"
+      }
+    },
+    {
+      "id": "inclusivity-check",
+      "category": "evaluation",
+      "file": "inclusivity-check.json",
+      "title": {
+        "en": "Check a course for inclusivity and accessibility",
+        "nl": "Een cursus checken op inclusiviteit en toegankelijkheid"
+      }
+    },
+    {
+      "id": "improvement-proposal",
+      "category": "evaluation",
+      "file": "improvement-proposal.json",
+      "title": {
+        "en": "Draft a course improvement proposal",
+        "nl": "Een verbetervoorstel voor een cursus schrijven"
+      }
+    }
+  ]
+}

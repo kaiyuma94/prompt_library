@@ -1,0 +1,28 @@
+{
+  "id": "guided-notes",
+  "category": "learning",
+  "title": {
+    "en": "Create guided notes (partial outline)",
+    "nl": "Geleide aantekeningen (deelschema) maken"
+  },
+  "preview": {
+    "en": "Create a partial outline students fill in during a lecture or while watching a video, so they stay engaged.",
+    "nl": "Maak een deelschema dat studenten tijdens een college of video invullen, zodat ze betrokken blijven."
+  },
+  "explanation": {
+    "en": "This prompt helps you create guided notes for a lecture or video: a partial outline with key headings and small gaps that students complete as they listen, which helps them stay engaged and reflect.",
+    "nl": "Deze prompt helpt je geleide aantekeningen te maken bij een college of video: een deelschema met kernkopjes en kleine open velden die studenten tijdens het luisteren invullen, waardoor ze betrokken blijven en reflecteren."
+  },
+  "fillIn": {
+    "en": "Paste your lecture outline or describe the video, specify topic, learner level, length of the session, and language.",
+    "nl": "Plak je collegeplanning of beschrijf de video, geef het onderwerp, het niveau van de student, de lengte van de les en de taal aan."
+  },
+  "prompt": {
+    "en": "You are an experienced teacher who designs guided notes.\nCreate guided notes for the lecture or video below.\n\nLecture / video outline:\n[paste your outline or describe the content]\n\nContext:\n- Topic: [topic]\n- Course: [course name]\n- Learner level: [e.g. second-year undergraduates]\n- Length of session: [e.g. 45 minutes]\n- Language: [English / Dutch]\n\nPlease produce a printable / digital handout for students with:\n1. Title, date, and a one-line learning objective.\n2. Section headings that match the lecture structure.\n3. Short prompts under each heading where students write their own short answers (key idea, example, question, prediction).\n4. A few \"check yourself\" boxes spread across the session.\n5. A final reflection prompt (\"the most important thing I learned today is...\").\n\nRules:\n- Keep prompts short and concrete.\n- Do not give away the answers in the notes; leave space for the student to write.\n- Match the cognitive level to my outline; do not invent new content.",
+    "nl": "Je bent een ervaren docent die geleide aantekeningen ontwerpt.\nMaak geleide aantekeningen bij het onderstaande college of de video.\n\nCollege- of videoplanning:\n[plak je planning of beschrijf de inhoud]\n\nContext:\n- Onderwerp: [onderwerp]\n- Cursus: [naam cursus]\n- Niveau van de student: [bijv. tweedejaarsbachelor]\n- Lengte van de les: [bijv. 45 minuten]\n- Taal: [Nederlands / Engels]\n\nMaak een handout voor studenten (afdrukbaar of digitaal) met:\n1. Titel, datum en één leerdoel.\n2. Sectiekopjes die de opbouw van het college volgen.\n3. Korte prompts onder elk kopje waar studenten zelf iets schrijven (kernidee, voorbeeld, vraag, voorspelling).\n4. Een paar \"check jezelf\"-vakjes verspreid over de les.\n5. Een afsluitende reflectievraag (\"het belangrijkste wat ik vandaag leerde is...\").\n\nRegels:\n- Houd de prompts kort en concreet.\n- Geef geen antwoorden weg in het schema; laat ruimte voor de student.\n- Volg het cognitieve niveau van mijn planning; verzin geen extra inhoud."
+  },
+  "tips": {
+    "en": "Tell students at the start how you expect them to use the notes. Without that, they will either copy slides or stop filling them in halfway.",
+    "nl": "Vertel studenten aan het begin hoe je verwacht dat ze de aantekeningen gebruiken. Anders kopiëren ze de slides of stoppen ze halverwege."
+  }
+}

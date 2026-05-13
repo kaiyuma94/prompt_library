@@ -1,0 +1,28 @@
+{
+  "id": "peer-observation",
+  "category": "evaluation",
+  "title": {
+    "en": "Plan a peer-teaching observation",
+    "nl": "Een collegiale lesobservatie plannen"
+  },
+  "preview": {
+    "en": "Plan a peer observation of teaching: focus, observation guide, conversation questions, and a follow-up plan.",
+    "nl": "Plan een collegiale lesobservatie: focus, observatieformulier, gespreksvragen en een vervolgplan."
+  },
+  "explanation": {
+    "en": "This prompt helps you plan a peer-teaching observation with a colleague: a shared focus, an observation guide, questions for the conversation afterwards, and a follow-up plan.",
+    "nl": "Deze prompt helpt je een collegiale lesobservatie te plannen: een gedeelde focus, een observatieformulier, vragen voor het gesprek erna en een vervolgplan."
+  },
+  "fillIn": {
+    "en": "Describe the session being observed, who is observing whom, the agreed focus, time available for the debrief, and the language.",
+    "nl": "Beschrijf de les die wordt geobserveerd, wie wie observeert, de afgesproken focus, de beschikbare tijd voor het nagesprek en de taal."
+  },
+  "prompt": {
+    "en": "You are an experienced teacher who supports collegial peer observation.\nPlan a peer-teaching observation based on the input below.\n\nInput:\n- Session being observed: [topic, format, length]\n- Observed teacher: [me / a colleague]\n- Observer: [me / a colleague]\n- Agreed focus: [e.g. clarity of explanation, student engagement, use of questions, group work, inclusivity]\n- Stage of teaching career of the observed teacher: [early / mid / experienced]\n- Time available for the debrief: [e.g. 30 minutes]\n- Language: [English / Dutch]\n\nPlease return:\n1. A short pre-observation agreement: what we look at, what we don't, how feedback is shared.\n2. An observation guide with prompts under each focus area; concrete behaviours to look for, not just impressions.\n3. A way to capture noticings (e.g. timeline notes, two-column \"what I saw / what I wondered\").\n4. Five to seven questions for the debrief, ordered from open to specific.\n5. A short follow-up plan: what the observed teacher might try next and how we close the loop.\n6. A short note on tone: feedback is about the teaching, not the person.\n\nRespect that peer observation is not formal evaluation.",
+    "nl": "Je bent een ervaren docent die collegiale lesobservatie ondersteunt.\nPlan een collegiale observatie op basis van de onderstaande input.\n\nInput:\n- Les die wordt geobserveerd: [onderwerp, vorm, lengte]\n- Geobserveerde docent: [ik / een collega]\n- Observator: [ik / een collega]\n- Afgesproken focus: [bijv. helderheid van uitleg, betrokkenheid van studenten, gebruik van vragen, groepswerk, inclusiviteit]\n- Onderwijsfase van de geobserveerde docent: [beginnend / midden / ervaren]\n- Beschikbare tijd voor het nagesprek: [bijv. 30 minuten]\n- Taal: [Nederlands / Engels]\n\nGeef terug:\n1. Korte vooraf-afspraak: waar we naar kijken, waar niet, hoe feedback gedeeld wordt.\n2. Observatieformulier met prompts per focusgebied; concreet gedrag om op te letten, niet alleen indrukken.\n3. Een manier om waarnemingen vast te leggen (bijv. tijdlijnnotities, twee kolommen \"wat zag ik / wat vroeg ik me af\").\n4. Vijf tot zeven vragen voor het nagesprek, van open naar specifiek.\n5. Kort vervolgplan: wat de geobserveerde docent als volgende kan proberen en hoe we de cirkel rond maken.\n6. Korte notitie over de toon: feedback gaat over het onderwijs, niet over de persoon.\n\nRespecteer dat collegiale observatie geen formele beoordeling is."
+  },
+  "tips": {
+    "en": "Agree on the focus and the boundaries with your colleague before the session. Peer observation only works if both teachers know it is developmental, not evaluative.",
+    "nl": "Bespreek de focus en de grenzen vooraf met je collega. Collegiale observatie werkt alleen als beide docenten weten dat het ontwikkelingsgericht is en niet beoordelend."
+  }
+}

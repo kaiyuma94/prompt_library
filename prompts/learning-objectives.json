@@ -1,0 +1,28 @@
+{
+  "id": "learning-objectives",
+  "category": "curriculum",
+  "title": {
+    "en": "Create learning objectives",
+    "nl": "Leerdoelen formuleren"
+  },
+  "preview": {
+    "en": "Create clear, measurable learning objectives from a topic, course text, or session description.",
+    "nl": "Maak heldere, meetbare leerdoelen op basis van een onderwerp, cursustekst of lesbeschrijving."
+  },
+  "explanation": {
+    "en": "This prompt helps you create clear, measurable learning objectives from a topic, session description, or course text, using concrete action verbs and avoiding vague verbs such as \"understand\".",
+    "nl": "Deze prompt helpt je heldere, meetbare leerdoelen te maken op basis van een onderwerp, lesbeschrijving of cursustekst, met concrete actiewerkwoorden en zonder vage werkwoorden zoals \"begrijpen\"."
+  },
+  "fillIn": {
+    "en": "Provide your topic, session description, course text or content points, the course/session name, learner level, number of objectives, desired cognitive levels, and language.",
+    "nl": "Geef je onderwerp, lesbeschrijving, cursustekst of inhoudspunten, de naam van de cursus/les, het niveau van de student, het aantal leerdoelen, de gewenste cognitieve niveaus en de taal."
+  },
+  "prompt": {
+    "en": "You are an experienced curriculum designer for higher education.\nCreate clear, measurable learning objectives based on the input below.\n\nInput:\n[paste your topic, session description, course text, or list of content points]\n\nContext:\n- Course or session: [course name or session title]\n- Learner level: [e.g. first-year undergraduates, postgraduate students]\n- Number of objectives: [e.g. 4–6]\n- Cognitive levels wanted: [e.g. knowledge, application, analysis, evaluation]\n- Language: [English / Dutch]\n\nPlease:\n1. Write each objective in the form \"By the end of this [session/course], the learner will be able to ...\".\n2. Start each objective with a concrete action verb (e.g. describe, explain, apply, analyse, perform, evaluate). Avoid vague verbs such as \"understand\", \"know\", or \"be aware of\".\n3. Make each objective specific, measurable, and assessable.\n4. Cover different cognitive levels where appropriate.\n5. Keep the objectives realistic for the time and level available.\n\nReturn:\n- The numbered list of learning objectives\n- The cognitive level of each objective\n- A short suggestion of how each objective could be assessed (one sentence per objective)\n\nAsk for clarification if anything is unclear.",
+    "nl": "Je bent een ervaren curriculumontwerper voor het hoger onderwijs.\nMaak heldere, meetbare leerdoelen op basis van de onderstaande input.\n\nInput:\n[plak hier het onderwerp, de lesbeschrijving, cursustekst of een lijst met inhoudspunten]\n\nContext:\n- Cursus of les: [naam cursus of les]\n- Niveau van de student: [bijv. eerstejaars bachelor, masterstudent]\n- Aantal leerdoelen: [bijv. 4–6]\n- Gewenste cognitieve niveaus: [bijv. kennis, toepassing, analyse, evaluatie]\n- Taal: [Nederlands / Engels]\n\nDoe het volgende:\n1. Formuleer elk leerdoel als \"Aan het einde van [deze les/cursus] kan de student ...\".\n2. Begin elk leerdoel met een concreet actiewerkwoord (bijv. beschrijven, uitleggen, toepassen, analyseren, uitvoeren, beoordelen). Vermijd vage werkwoorden zoals \"begrijpen\", \"weten\" of \"bewust zijn van\".\n3. Maak elk leerdoel specifiek, meetbaar en toetsbaar.\n4. Dek waar passend verschillende cognitieve niveaus af.\n5. Houd de leerdoelen realistisch binnen de beschikbare tijd en het niveau.\n\nGeef terug:\n- Genummerde lijst met leerdoelen\n- Cognitief niveau per leerdoel\n- Korte suggestie voor toetsing per leerdoel (één zin)\n\nVraag het mij als iets onduidelijk is voordat je leerdoelen schrijft."
+  },
+  "tips": {
+    "en": "Check that the objectives match the time, level, and assessment opportunities available in your course. Drop objectives that are unrealistic in practice.",
+    "nl": "Controleer of de leerdoelen passen bij de beschikbare tijd, het niveau en de toetsmogelijkheden in je cursus. Schrap leerdoelen die in de praktijk niet haalbaar zijn."
+  }
+}

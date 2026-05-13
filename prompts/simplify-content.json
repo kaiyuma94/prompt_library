@@ -1,0 +1,28 @@
+{
+  "id": "simplify-content",
+  "category": "materials",
+  "title": {
+    "en": "Simplify content for students",
+    "nl": "Inhoud vereenvoudigen voor studenten"
+  },
+  "preview": {
+    "en": "Make complex factual content easier to understand for a specific learner level, while keeping it accurate.",
+    "nl": "Maak complexe feitelijke inhoud begrijpelijker voor een specifiek studentniveau, met behoud van de nauwkeurigheid."
+  },
+  "explanation": {
+    "en": "This prompt helps you simplify complex content for a specified learner level, while preserving accuracy and the essential technical terminology.",
+    "nl": "Deze prompt helpt je complexe inhoud te vereenvoudigen voor een specifiek studentniveau, met behoud van de nauwkeurigheid en de essentiële vakterminologie."
+  },
+  "fillIn": {
+    "en": "Paste your text and specify the learner level, topic, any terminology that must be preserved, and the language.",
+    "nl": "Plak je tekst en geef het niveau van de student, het onderwerp, eventuele termen die behouden moeten blijven en de taal aan."
+  },
+  "prompt": {
+    "en": "You are an experienced teacher who can explain complex topics in clear language.\nSimplify the text below for [learner level], without losing accuracy.\n\nText:\n[paste your text here]\n\nContext:\n- Learner level: [e.g. first-year undergraduate, student from another programme, general audience]\n- Topic: [topic]\n- Keep key terminology: [list terms that must be preserved, or write \"use standard technical terms only\"]\n- Language: [English / Dutch]\n\nPlease:\n1. Keep all factual content accurate.\n2. Use shorter sentences and plainer language.\n3. Replace jargon where possible, but keep essential technical terms and briefly explain them.\n4. Add simple examples or analogies where they help understanding.\n5. Use a clear structure with short paragraphs and bullets if useful.\n\nReturn:\n- The simplified text\n- A short list of terms you simplified or briefly explained\n- A note on any content I should double-check for factual accuracy\n\nDo not add new facts. Flag anything you are unsure about.",
+    "nl": "Je bent een ervaren docent die ingewikkelde onderwerpen in heldere taal kan uitleggen.\nVereenvoudig de onderstaande tekst voor [niveau van de student], zonder verlies van nauwkeurigheid.\n\nTekst:\n[plak hier de tekst]\n\nContext:\n- Niveau: [bijv. eerstejaarsstudent, student uit een andere opleiding, algemeen publiek]\n- Onderwerp: [onderwerp]\n- Behoud belangrijke termen: [noem termen die behouden moeten blijven, of schrijf \"gebruik alleen standaard vaktermen\"]\n- Taal: [Nederlands / Engels]\n\nDoe het volgende:\n1. Houd alle feitelijke inhoud accuraat.\n2. Gebruik kortere zinnen en eenvoudigere taal.\n3. Vervang vakjargon waar mogelijk, maar behoud essentiële vaktermen en leg ze kort uit.\n4. Voeg eenvoudige voorbeelden of vergelijkingen toe als dat helpt.\n5. Gebruik een heldere structuur met korte alinea's en eventueel bullets.\n\nGeef terug:\n- De vereenvoudigde tekst\n- Korte lijst van termen die je hebt vereenvoudigd of toegelicht\n- Een opmerking over inhoud die ik feitelijk moet controleren\n\nVoeg geen nieuwe feiten toe. Markeer waar je twijfelt."
+  },
+  "tips": {
+    "en": "Re-check that factual accuracy and nuance are kept. Simplification must never lead to incorrect or misleading content for students.",
+    "nl": "Controleer of de feitelijke juistheid en nuances behouden zijn. Vereenvoudiging mag nooit leiden tot onjuiste of misleidende inhoud voor studenten."
+  }
+}

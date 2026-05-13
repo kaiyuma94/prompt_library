@@ -1,0 +1,28 @@
+{
+  "id": "review-material",
+  "category": "evaluation",
+  "title": {
+    "en": "Review teaching material",
+    "nl": "Lesmateriaal beoordelen"
+  },
+  "preview": {
+    "en": "Get a structured review of your teaching material on clarity, alignment, cognitive load, inclusivity, and feasibility.",
+    "nl": "Krijg een gestructureerde beoordeling van je lesmateriaal op helderheid, aansluiting, cognitieve belasting, inclusiviteit en haalbaarheid."
+  },
+  "explanation": {
+    "en": "This prompt helps you get a structured review of teaching material on clarity, alignment with objectives, cognitive load, inclusivity, feasibility, and possible misconceptions, including concrete improvement suggestions.",
+    "nl": "Deze prompt helpt je lesmateriaal gestructureerd te laten beoordelen op helderheid, aansluiting bij leerdoelen, cognitieve belasting, inclusiviteit, haalbaarheid en mogelijke misvattingen, met concrete verbetersuggesties."
+  },
+  "fillIn": {
+    "en": "Paste your teaching material and specify the course, learner level, learning objectives, format, available study time, and language.",
+    "nl": "Plak je lesmateriaal en geef de cursus, het niveau van de student, de leerdoelen, de vorm, de beschikbare studietijd en de taal aan."
+  },
+  "prompt": {
+    "en": "You are an experienced teacher who reviews teaching materials.\nReview the material below and give me practical, prioritised feedback I can act on.\n\nMaterial:\n[paste your teaching material here]\n\nContext:\n- Course: [course name]\n- Learner level: [e.g. first-year undergraduates]\n- Learning objectives: [paste objectives]\n- Format: [e.g. slides, handout, e-learning, video script, syllabus chapter]\n- Time available for students: [e.g. 60 minutes self-study]\n- Language: [English / Dutch]\n\nPlease review the material on:\n1. Clarity and structure.\n2. Alignment with the stated learning objectives.\n3. Cognitive load (is the amount and complexity appropriate?).\n4. Inclusivity and accessibility (language, examples, images, assumptions about prior knowledge).\n5. Feasibility within the available time.\n6. Possible misconceptions or unclear sections.\n7. Concrete, prioritised improvement suggestions.\n\nReturn:\n- A short overall summary\n- Findings per review point\n- A prioritised list of concrete improvements\n- A note on any content I should verify with a trusted source",
+    "nl": "Je bent een ervaren docent die lesmateriaal beoordeelt.\nBeoordeel het onderstaande materiaal en geef mij praktische, geprioriteerde feedback waar ik direct mee aan de slag kan.\n\nMateriaal:\n[plak hier het lesmateriaal]\n\nContext:\n- Cursus: [naam cursus]\n- Niveau van de student: [bijv. eerstejaars bachelor]\n- Leerdoelen: [plak de leerdoelen]\n- Vorm: [bijv. slides, handout, e-learning, videoscript, syllabushoofdstuk]\n- Beschikbare studietijd: [bijv. 60 minuten zelfstudie]\n- Taal: [Nederlands / Engels]\n\nBeoordeel het materiaal op:\n1. Helderheid en structuur.\n2. Aansluiting bij de leerdoelen.\n3. Cognitieve belasting (passend in hoeveelheid en complexiteit?).\n4. Inclusiviteit en toegankelijkheid (taal, voorbeelden, beelden, aannames over voorkennis).\n5. Haalbaarheid binnen de beschikbare tijd.\n6. Mogelijke misvattingen of onduidelijke passages.\n7. Concrete, geprioriteerde verbetersuggesties.\n\nGeef terug:\n- Korte algemene samenvatting\n- Bevindingen per beoordelingspunt\n- Geprioriteerde lijst met concrete verbeteringen\n- Opmerking over inhoud die ik bij een betrouwbare bron moet verifiëren"
+  },
+  "tips": {
+    "en": "The review is only as good as the material and objectives you paste in. Read the suggestions critically and decide what fits your course and your students.",
+    "nl": "De beoordeling is alleen zo goed als het materiaal en de leerdoelen die je aanlevert. Lees de suggesties kritisch en beslis zelf wat past bij je cursus en je studenten."
+  }
+}

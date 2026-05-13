@@ -1,0 +1,28 @@
+{
+  "id": "feedback-group-work",
+  "category": "feedback",
+  "title": {
+    "en": "Give feedback on group work",
+    "nl": "Feedback geven op groepswerk"
+  },
+  "preview": {
+    "en": "Write feedback on a group's collaboration and product, distinguishing process, product, and individual contributions where appropriate.",
+    "nl": "Schrijf feedback op de samenwerking en het eindproduct van een groep, met onderscheid tussen proces, product en individuele bijdrage waar passend."
+  },
+  "explanation": {
+    "en": "This prompt helps you write feedback on a group assignment, with separate attention for the product, the collaboration process, and (optionally) individual contributions, so the group can act on it together.",
+    "nl": "Deze prompt helpt je feedback te schrijven op een groepsopdracht, met aparte aandacht voor het product, het samenwerkingsproces en (optioneel) de individuele bijdrage, zodat de groep ermee verder kan."
+  },
+  "fillIn": {
+    "en": "Paste your observations about the product and the process, list group members (numbered, not by name), and specify learner level, tone, and language.",
+    "nl": "Plak je waarnemingen over het product en het proces, benoem de groepsleden (genummerd, niet bij naam) en geef het niveau van de student, de toon en de taal aan."
+  },
+  "prompt": {
+    "en": "You are an experienced teacher who writes feedback on group work.\nUse the notes below to write feedback for the group.\n\nProduct observations / criteria notes:\n[paste your observations about the product]\n\nProcess observations:\n[paste your observations about the collaboration, e.g. meetings, roles, conflicts, communication]\n\nGroup members (anonymised):\n[list as \"Student 1, Student 2, ...\" — do not paste real names]\n\nContext:\n- Course: [course name]\n- Learner level: [e.g. second-year undergraduates]\n- Type of task: [e.g. report, project, design, code]\n- Should individual contributions be addressed: [yes / no]\n- Tone: [supportive / professional / neutral]\n- Language: [English / Dutch]\n\nReturn feedback in three sections:\n1. Product: strengths, areas to improve, and concrete next steps.\n2. Process / collaboration: strengths and tensions, with specific behaviours, and ideas for how the group can work together better.\n3. Optional: brief individual notes (only if I asked for them) using \"Student 1\", \"Student 2\", etc.\n\nRules:\n- Use only the notes I provided. Do not invent events.\n- Be specific and respectful. Avoid blaming language.\n- Flag anything in my notes that suggests a safety, fairness, or wellbeing concern, without quoting it in full.",
+    "nl": "Je bent een ervaren docent die feedback schrijft op groepswerk.\nGebruik de onderstaande notities om feedback te schrijven voor de groep.\n\nNotities over het product / aan de criteria:\n[plak je waarnemingen over het product]\n\nNotities over het proces:\n[plak je waarnemingen over de samenwerking, bijv. overleggen, rollen, conflicten, communicatie]\n\nGroepsleden (anoniem):\n[noem ze als \"Student 1, Student 2, ...\" — plak geen echte namen]\n\nContext:\n- Cursus: [naam cursus]\n- Niveau van de student: [bijv. tweedejaarsbachelor]\n- Type taak: [bijv. verslag, project, ontwerp, code]\n- Individuele bijdrage benoemen: [ja / nee]\n- Toon: [ondersteunend / professioneel / neutraal]\n- Taal: [Nederlands / Engels]\n\nGeef de feedback in drie delen:\n1. Product: sterke punten, verbeterpunten en concrete vervolgstappen.\n2. Proces / samenwerking: sterke punten en spanningen met concrete gedragsbeschrijvingen, en suggesties hoe de groep beter kan samenwerken.\n3. Optioneel: korte individuele opmerkingen (alleen als ik daarom vroeg) met \"Student 1\", \"Student 2\" enz.\n\nRegels:\n- Gebruik alleen de notities die ik aanlever. Verzin geen gebeurtenissen.\n- Wees specifiek en respectvol. Vermijd verwijtende formuleringen.\n- Markeer wat in mijn notities zou kunnen wijzen op veiligheid, eerlijkheid of welzijn, zonder het volledig te citeren."
+  },
+  "tips": {
+    "en": "If something in your notes hints at conflict, bullying, or exclusion, follow up with the students directly rather than only through written feedback.",
+    "nl": "Als iets in je notities wijst op conflict, pesten of uitsluiting, volg dat dan persoonlijk op met de studenten, niet alleen via schriftelijke feedback."
+  }
+}

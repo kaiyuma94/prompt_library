@@ -1,0 +1,28 @@
+{
+  "id": "examples-analogies",
+  "category": "materials",
+  "title": {
+    "en": "Generate examples and analogies for a concept",
+    "nl": "Voorbeelden en analogieën bij een begrip maken"
+  },
+  "preview": {
+    "en": "Get concrete examples, analogies, and counter-examples to make a difficult concept clearer for students.",
+    "nl": "Krijg concrete voorbeelden, analogieën en tegenvoorbeelden om een lastig begrip helderder te maken voor studenten."
+  },
+  "explanation": {
+    "en": "This prompt helps you generate concrete examples, analogies, and counter-examples that make a difficult concept easier to understand for students at a specific level.",
+    "nl": "Deze prompt helpt je concrete voorbeelden, analogieën en tegenvoorbeelden te maken die een lastig begrip beter begrijpelijk maken voor studenten op een bepaald niveau."
+  },
+  "fillIn": {
+    "en": "Specify the concept, discipline, learner level, what makes it hard for students, and the language.",
+    "nl": "Geef het begrip, het vakgebied, het niveau van de student, wat het lastig maakt voor studenten en de taal aan."
+  },
+  "prompt": {
+    "en": "You are an experienced teacher who is good at explaining hard concepts.\nGenerate examples and analogies for the concept below.\n\nConcept: [the concept or principle]\nDiscipline: [e.g. statistics, philosophy, biology, programming, history]\nLearner level: [e.g. first-year undergraduates]\nWhat makes this concept hard for students:\n[paste your observations, or write \"not sure yet\"]\n\nPlease return:\n1. Two or three concrete examples that illustrate the concept (everyday or discipline-specific).\n2. Two analogies from outside the discipline, with a short note on where each analogy breaks down.\n3. One counter-example: something that looks like the concept but is not.\n4. A short \"explain it to me\" version in 3–4 sentences, in plain language.\n5. One question I can ask students to check whether they really understood it (not just memorised it).\n\nLanguage: [English / Dutch]\n\nKeep the examples respectful and inclusive. Flag any example I should double-check for accuracy.",
+    "nl": "Je bent een ervaren docent die lastige begrippen goed kan uitleggen.\nMaak voorbeelden en analogieën voor het onderstaande begrip.\n\nBegrip: [het begrip of principe]\nVakgebied: [bijv. statistiek, filosofie, biologie, programmeren, geschiedenis]\nNiveau van de student: [bijv. eerstejaarsbachelor]\nWat dit begrip lastig maakt voor studenten:\n[plak je waarnemingen, of schrijf \"weet ik nog niet\"]\n\nGeef terug:\n1. Twee of drie concrete voorbeelden die het begrip illustreren (alledaags of vakgericht).\n2. Twee analogieën uit een ander vakgebied, met een korte opmerking waar elke analogie tekortschiet.\n3. Eén tegenvoorbeeld: iets wat op het begrip lijkt maar het niet is.\n4. Een korte \"leg het mij uit\"-versie in 3–4 zinnen, in eenvoudige taal.\n5. Eén vraag waarmee ik kan checken of studenten het echt begrepen hebben (niet alleen onthouden).\n\nTaal: [Nederlands / Engels]\n\nHoud de voorbeelden respectvol en inclusief. Markeer welk voorbeeld ik op juistheid moet controleren."
+  },
+  "tips": {
+    "en": "Analogies are great for an aha-moment but can mislead if pushed too far. Always tell students explicitly where the analogy stops working.",
+    "nl": "Analogieën zijn geweldig voor een aha-moment, maar kunnen misleiden als je ze te ver doortrekt. Vertel studenten altijd expliciet waar de analogie tekortschiet."
+  }
+}

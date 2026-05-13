@@ -1,0 +1,28 @@
+{
+  "id": "alignment-check",
+  "category": "evaluation",
+  "title": {
+    "en": "Check alignment of objectives, activities, and assessment",
+    "nl": "Afstemming van leerdoelen, activiteiten en toetsing controleren"
+  },
+  "preview": {
+    "en": "Quickly check whether your stated learning outcomes, what students do, and what you assess all point in the same direction.",
+    "nl": "Controleer snel of je leerdoelen, wat studenten doen en wat je toetst dezelfde kant op wijzen."
+  },
+  "explanation": {
+    "en": "This prompt helps you check whether the stated learning outcomes, the activities students do, and the assessment all align, and where the gaps are. It complements a fuller curriculum design review.",
+    "nl": "Deze prompt helpt je te controleren of de leerdoelen, de activiteiten die studenten doen en de toetsing op elkaar aansluiten, en waar de gaten zitten. Het is een aanvulling op een uitgebreidere curriculumreview."
+  },
+  "fillIn": {
+    "en": "Paste your outcomes, your main activities, and your assessment plan. Specify learner level and language.",
+    "nl": "Plak je leerdoelen, je belangrijkste activiteiten en je toetsplan. Geef het niveau van de student en de taal aan."
+  },
+  "prompt": {
+    "en": "You are an experienced teacher who checks alignment in courses.\nReview the alignment of the course below and flag the main issues.\n\nLearning outcomes:\n[paste]\n\nMain activities:\n[paste]\n\nAssessment:\n[paste]\n\nContext:\n- Course: [course name]\n- Learner level: [e.g. second-year undergraduates]\n- Language: [English / Dutch]\n\nPlease return:\n1. A compact table: outcome | activities supporting it | assessment measuring it.\n2. A short \"top 3 alignment issues\" list (highest impact first), each with a concrete fix.\n3. A note on cognitive level mismatch (e.g. \"evaluate\" outcomes assessed only with recall).\n4. A short reminder of any outcome that the assessment over-weights or under-weights.\n5. A question I should bring to my course team before changing anything.\n\nUse cautious language if my input is incomplete.",
+    "nl": "Je bent een ervaren docent die afstemming in cursussen controleert.\nBeoordeel de afstemming van de onderstaande cursus en markeer de belangrijkste knelpunten.\n\nLeerdoelen:\n[plak]\n\nBelangrijkste activiteiten:\n[plak]\n\nToetsing:\n[plak]\n\nContext:\n- Cursus: [naam cursus]\n- Niveau van de student: [bijv. tweedejaarsbachelor]\n- Taal: [Nederlands / Engels]\n\nGeef terug:\n1. Beknopte tabel: leerdoel | ondersteunende activiteiten | toetsing.\n2. Korte lijst \"top 3 knelpunten in afstemming\" (grootste impact eerst), met per knelpunt een concrete oplossing.\n3. Opmerking over verschil in cognitief niveau (bijv. \"evaluatie\"-doelen die alleen via reproductie worden getoetst).\n4. Korte herinnering aan leerdoelen die in de toetsing te zwaar of te licht wegen.\n5. Eén vraag die ik moet voorleggen aan mijn cursusteam voordat ik iets aanpas.\n\nGebruik voorzichtige formuleringen als mijn input onvolledig is."
+  },
+  "tips": {
+    "en": "If your assessment cannot actually distinguish students who reached an outcome from those who didn't, the outcome is not assessed, no matter how the rubric is labelled.",
+    "nl": "Als je toets niet echt onderscheid maakt tussen studenten die een leerdoel halen en studenten die dat niet halen, wordt dat leerdoel niet getoetst, hoe je de rubric ook noemt."
+  }
+}

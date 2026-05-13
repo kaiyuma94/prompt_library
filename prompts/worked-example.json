@@ -1,0 +1,28 @@
+{
+  "id": "worked-example",
+  "category": "materials",
+  "title": {
+    "en": "Create a worked example",
+    "nl": "Een uitgewerkt voorbeeld maken"
+  },
+  "preview": {
+    "en": "Generate a step-by-step worked example that shows students how to approach a typical problem in your course.",
+    "nl": "Maak een stapsgewijs uitgewerkt voorbeeld dat studenten laat zien hoe ze een typische opgave in jouw vak aanpakken."
+  },
+  "explanation": {
+    "en": "This prompt helps you generate a clear, step-by-step worked example for a typical problem in your course, showing how an expert would think through it and what students should notice.",
+    "nl": "Deze prompt helpt je een helder, stapsgewijs uitgewerkt voorbeeld te maken voor een typische opgave in jouw vak, met de denkstappen van een expert en wat studenten moeten opvallen."
+  },
+  "fillIn": {
+    "en": "Provide the problem or task, the discipline, learner level, the concepts the example should highlight, and the language.",
+    "nl": "Geef de opgave of taak, het vakgebied, het niveau van de student, de concepten die het voorbeeld moet laten zien en de taal aan."
+  },
+  "prompt": {
+    "en": "You are an experienced teacher who designs worked examples.\nCreate a step-by-step worked example for the problem below.\n\nProblem / task:\n[paste your problem, or describe it]\n\nContext:\n- Discipline: [e.g. mathematics, programming, law, economics, chemistry]\n- Learner level: [e.g. first-year undergraduates]\n- Concepts the example should highlight: [list 2–4]\n- Style: [purely worked / partially worked with prompts for students]\n- Length: [e.g. one page]\n- Language: [English / Dutch]\n\nPlease return:\n1. The problem statement, restated clearly.\n2. A short \"how an expert thinks about this\" paragraph.\n3. The solution in numbered steps. For each step, show:\n   - What you do.\n   - Why you do it (the principle or rule).\n   - A common mistake to avoid.\n4. The final answer or product, clearly marked.\n5. A short reflection prompt for the student (\"if the problem changed in this way, what would you do differently?\").\n6. One similar practice problem the student can try on their own (without the solution).\n\nKeep the explanation accurate and pitched at the learner level. Flag anything I should verify against my own course materials.",
+    "nl": "Je bent een ervaren docent die uitgewerkte voorbeelden ontwerpt.\nMaak een stapsgewijs uitgewerkt voorbeeld voor de onderstaande opgave.\n\nOpgave / taak:\n[plak de opgave of beschrijf hem]\n\nContext:\n- Vakgebied: [bijv. wiskunde, programmeren, recht, economie, scheikunde]\n- Niveau van de student: [bijv. eerstejaarsbachelor]\n- Concepten die in het voorbeeld moeten terugkomen: [noem er 2–4]\n- Stijl: [volledig uitgewerkt / deels uitgewerkt met vragen voor de student]\n- Lengte: [bijv. één pagina]\n- Taal: [Nederlands / Engels]\n\nGeef terug:\n1. De opgave, helder geherformuleerd.\n2. Korte alinea \"hoe een expert hier naar kijkt\".\n3. De uitwerking in genummerde stappen. Per stap:\n   - Wat je doet.\n   - Waarom je dat doet (het principe of de regel).\n   - Een veelgemaakte fout om te vermijden.\n4. Eindantwoord of -product, duidelijk gemarkeerd.\n5. Een korte reflectievraag voor de student (\"als de opgave op deze manier zou veranderen, wat zou je dan anders doen?\").\n6. Eén vergelijkbare oefenopgave die de student zelf kan proberen (zonder uitwerking).\n\nHoud de uitleg correct en op het niveau van de student. Markeer wat ik moet verifiëren aan de hand van mijn cursusmateriaal."
+  },
+  "tips": {
+    "en": "AI is fluent but can make small computational or logical errors. Solve the example yourself once before using it in class.",
+    "nl": "AI is welbespraakt maar kan kleine reken- of redeneerfouten maken. Werk het voorbeeld minstens één keer zelf uit voordat je het in de les gebruikt."
+  }
+}

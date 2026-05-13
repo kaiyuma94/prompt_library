@@ -1,0 +1,28 @@
+{
+  "id": "case-based-questions",
+  "category": "assessment",
+  "title": {
+    "en": "Create case-based assessment questions",
+    "nl": "Casusgebaseerde toetsvragen maken"
+  },
+  "preview": {
+    "en": "Generate scenario-based questions that ask students to apply knowledge to a realistic case in your field.",
+    "nl": "Maak op casuïstiek gebaseerde vragen waarbij studenten kennis toepassen op een realistische situatie uit jouw vakgebied."
+  },
+  "explanation": {
+    "en": "This prompt helps you generate scenario-based assessment items where students apply concepts to a realistic case in your discipline, complete with model answers and assessment notes.",
+    "nl": "Deze prompt helpt je toetsvragen te maken waarbij studenten concepten toepassen op een realistische casus uit jouw vakgebied, met modelantwoorden en beoordelingsinstructies."
+  },
+  "fillIn": {
+    "en": "Provide your discipline, topic, learner level, the kind of scenario (or paste one), learning objectives, number and type of questions per case, and the language.",
+    "nl": "Geef je vakgebied, het onderwerp, het niveau van de student, het type scenario (of plak er een), de leerdoelen, het aantal en type vragen per casus en de taal."
+  },
+  "prompt": {
+    "en": "You are an experienced item-writer for higher education.\nCreate [number of cases] case-based assessment item(s) for [learner level] in [course name].\n\nDiscipline: [e.g. economics, history, computer science, law, biology, education, ...]\nTopic: [topic]\nLearner level: [e.g. third-year undergraduates]\nLearning objectives to test:\n[paste your learning objectives]\n\nCase input:\n- Provided scenario: [paste a scenario, or write \"please draft one\"]\n- Scenario style: [e.g. real-world workplace task, dataset interpretation, ethical dilemma, document analysis, design brief]\n- Complexity: [introductory / intermediate / advanced]\n- Language: [English / Dutch]\n\nPer case, design:\n- A short, realistic scenario (1–2 paragraphs) free of stereotypes.\n- 3–5 questions of mixed type (e.g. short answer, reasoning, choose-and-justify).\n- A model answer or key points per question.\n- A short scoring guide per question.\n- The learning objective tested per question.\n\nRules:\n- Keep the scenario plausible and relevant to the discipline.\n- Avoid trick wording.\n- Make the answers depend on reasoning with the scenario, not just recall.\n\nFlag any content I should verify against my course materials before use.",
+    "nl": "Je bent een ervaren itemontwikkelaar voor het hoger onderwijs.\nMaak [aantal casussen] casusgebaseerde toetsvraag/vragen voor [niveau van de student] in [vaknaam].\n\nVakgebied: [bijv. economie, geschiedenis, informatica, rechten, biologie, onderwijs, ...]\nOnderwerp: [onderwerp]\nNiveau: [bijv. derdejaarsbachelor]\nLeerdoelen om te toetsen:\n[plak de leerdoelen]\n\nCasus-input:\n- Aangeleverd scenario: [plak een scenario, of schrijf \"maak er een\"]\n- Stijl van het scenario: [bijv. praktijktaak, data-interpretatie, ethisch dilemma, documentanalyse, ontwerpopdracht]\n- Complexiteit: [introductie / gemiddeld / gevorderd]\n- Taal: [Nederlands / Engels]\n\nMaak per casus:\n- Een kort, realistisch scenario (1–2 alinea's) zonder stereotypen.\n- 3–5 vragen van wisselend type (bijv. kort antwoord, redeneervraag, keuze met onderbouwing).\n- Een modelantwoord of kernpunten per vraag.\n- Een korte scoringsinstructie per vraag.\n- Het leerdoel dat per vraag wordt getoetst.\n\nRegels:\n- Houd het scenario plausibel en relevant voor het vakgebied.\n- Vermijd strikvragen.\n- Zorg dat antwoorden afhangen van redeneren met de casus, niet alleen van kennis ophalen.\n\nMarkeer inhoud die ik moet verifiëren aan de hand van mijn cursusmateriaal voordat ik de vragen gebruik."
+  },
+  "tips": {
+    "en": "Test the case by answering it yourself or asking a colleague. If a student can answer the questions without engaging with the scenario, it isn't really case-based.",
+    "nl": "Test de casus door deze zelf te beantwoorden of door een collega. Als een student de vragen kan beantwoorden zonder met het scenario te werken, is het geen echte casusvraag."
+  }
+}

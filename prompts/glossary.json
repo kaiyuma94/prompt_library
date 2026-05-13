@@ -1,0 +1,28 @@
+{
+  "id": "glossary",
+  "category": "materials",
+  "title": {
+    "en": "Create a glossary of key terms",
+    "nl": "Een verklarende woordenlijst maken"
+  },
+  "preview": {
+    "en": "Generate a clear, level-appropriate glossary for a topic, with short definitions and example uses.",
+    "nl": "Maak een heldere, niveaupassende woordenlijst voor een onderwerp, met korte definities en voorbeelden van gebruik."
+  },
+  "explanation": {
+    "en": "This prompt helps you generate a glossary for a topic, with short, level-appropriate definitions, example uses, and notes on common confusions, so students can use it as a reference.",
+    "nl": "Deze prompt helpt je een woordenlijst te maken voor een onderwerp, met korte, niveaupassende definities, voorbeelden van gebruik en opmerkingen over veelvoorkomende verwarringen, zodat studenten deze als naslagwerk kunnen gebruiken."
+  },
+  "fillIn": {
+    "en": "Provide the topic or paste the term list, learner level, discipline, desired level of detail, and language.",
+    "nl": "Geef het onderwerp of plak de termenlijst, het niveau van de student, het vakgebied, de gewenste mate van detail en de taal."
+  },
+  "prompt": {
+    "en": "You are an experienced teacher who writes clear glossaries.\nCreate a glossary based on the input below.\n\nInput:\n- Topic: [topic]\n- Term list: [paste your terms, or write \"please suggest based on the topic\"]\n- Discipline: [e.g. linguistics, engineering, public health, history]\n- Learner level: [e.g. first-year undergraduates]\n- Level of detail: [short / medium]\n- Language: [English / Dutch]\n\nFor each term, return:\n1. The term.\n2. A short definition in plain language (1–2 sentences).\n3. A typical example of how the term is used in context.\n4. Where relevant: a related term and how it differs.\n5. A short note for me on terms that are often confused or misused.\n\nAlphabetise the entries. Keep definitions accurate. Mark any term I should double-check against my course materials.",
+    "nl": "Je bent een ervaren docent die heldere woordenlijsten schrijft.\nMaak een woordenlijst op basis van de onderstaande input.\n\nInput:\n- Onderwerp: [onderwerp]\n- Termenlijst: [plak de termen, of schrijf \"stel zelf voor op basis van het onderwerp\"]\n- Vakgebied: [bijv. taalkunde, techniek, public health, geschiedenis]\n- Niveau van de student: [bijv. eerstejaarsbachelor]\n- Mate van detail: [kort / middel]\n- Taal: [Nederlands / Engels]\n\nGeef per term:\n1. De term.\n2. Korte definitie in eenvoudige taal (1–2 zinnen).\n3. Typisch voorbeeld van gebruik in context.\n4. Indien relevant: een verwante term en het verschil.\n5. Korte notitie voor mij over termen die vaak worden verward of verkeerd gebruikt.\n\nZet de termen op alfabetische volgorde. Houd definities correct. Markeer welke term ik moet controleren aan de hand van mijn cursusmateriaal."
+  },
+  "tips": {
+    "en": "AI definitions can drift from the specific meaning used in your course. Always check that the definitions match the way the terms are used in your own lectures and readings.",
+    "nl": "AI-definities kunnen afwijken van de betekenis die je in je cursus gebruikt. Controleer dat de definities overeenkomen met hoe de termen voorkomen in je colleges en literatuur."
+  }
+}

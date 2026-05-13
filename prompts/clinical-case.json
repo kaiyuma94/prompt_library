@@ -1,0 +1,28 @@
+{
+  "id": "clinical-case",
+  "category": "materials",
+  "title": {
+    "en": "Create a clinical case",
+    "nl": "Maak een klinische casus"
+  },
+  "preview": {
+    "en": "Generate a realistic teaching case with history, examination, investigations, and discussion questions.",
+    "nl": "Maak een realistische onderwijscasus met anamnese, onderzoek, aanvullend onderzoek en discussievragen."
+  },
+  "explanation": {
+    "en": "This prompt helps you generate a realistic clinical case for teaching, tailored to a discipline, topic, learner level, setting, complexity, and intended use that you specify.",
+    "nl": "Deze prompt helpt je een realistische klinische onderwijscasus te maken, afgestemd op een discipline, onderwerp, studentniveau, setting, complexiteit en beoogd gebruik dat jij aangeeft."
+  },
+  "fillIn": {
+    "en": "Specify the discipline, topic or condition, learner level, clinical setting, complexity level, and intended use of the case. Optionally add patient details you want to include or avoid.",
+    "nl": "Geef de discipline, het onderwerp of de aandoening, het niveau van de student, de setting, de complexiteit en het beoogde gebruik. Voeg optioneel patiëntkenmerken toe die je wel of juist niet wilt opnemen."
+  },
+  "prompt": {
+    "en": "You are an experienced clinician and medical educator.\nCreate a realistic clinical teaching case for [learner level] in [course name].\n\nSpecifications:\n- Discipline / specialty: [e.g. internal medicine, paediatrics]\n- Topic or condition: [e.g. acute chest pain, paediatric fever]\n- Clinical setting: [e.g. GP surgery, emergency department, outpatient clinic]\n- Complexity: [introductory / intermediate / advanced]\n- Intended use: [e.g. small-group discussion, self-study, OSCE, written assignment]\n- Patient details to include or avoid: [optional]\n- Language: [English / Dutch]\n\nPlease build the case with:\n1. A short patient presentation (age, gender if relevant, setting, presenting complaint).\n2. History of present illness, relevant past medical history, medication, and social history.\n3. Physical examination findings.\n4. Initial investigations and results.\n5. 3–6 discussion or reasoning questions appropriate for the learner level.\n6. A short teaching note for me: key learning points, common pitfalls, and what I should verify clinically.\n7. Optional follow-up information that can be revealed in stages, if useful.\n\nKeep the case realistic, plausible, and free of unnecessary detail.\nUse neutral, respectful language and avoid stereotypes.\nFlag any clinical detail you are not confident about so I can verify it.",
+    "nl": "Je bent een ervaren clinicus en docent geneeskunde.\nMaak een realistische klinische onderwijscasus voor [niveau van de student] in [vaknaam].\n\nSpecificaties:\n- Discipline / specialisme: [bijv. interne geneeskunde, kindergeneeskunde]\n- Onderwerp of aandoening: [bijv. acute pijn op de borst, koorts bij kind]\n- Setting: [bijv. huisartspraktijk, SEH, polikliniek]\n- Complexiteit: [introductie / gemiddeld / gevorderd]\n- Beoogd gebruik: [bijv. werkgroep, zelfstudie, OSCE, schriftelijke opdracht]\n- Patiëntkenmerken om wel of niet op te nemen: [optioneel]\n- Taal: [Nederlands / Engels]\n\nBouw de casus op met:\n1. Korte presentatie van de patiënt (leeftijd, geslacht indien relevant, setting, hoofdklacht).\n2. Anamnese, relevante voorgeschiedenis, medicatie en sociale anamnese.\n3. Bevindingen van het lichamelijk onderzoek.\n4. Initiële aanvullende onderzoeken en uitslagen.\n5. 3–6 discussie- of redeneervragen, passend bij het niveau.\n6. Korte docentennotitie: kernleerpunten, valkuilen en welke klinische inhoud ik moet verifiëren.\n7. Optionele vervolginformatie die in stappen vrijgegeven kan worden, indien nuttig.\n\nHoud de casus realistisch en plausibel, zonder overbodige details.\nGebruik neutrale, respectvolle taal en vermijd stereotypen.\nMarkeer klinische details waarover je twijfelt, zodat ik die kan controleren."
+  },
+  "tips": {
+    "en": "Check that the case is medically realistic and free of stereotypes. Never use real patient data. Make sure red flags, differentials, and management steps match current clinical practice.",
+    "nl": "Controleer of de casus medisch realistisch is en geen stereotypen bevat. Gebruik nooit echte patiëntgegevens. Zorg dat alarmsignalen, differentiaaldiagnoses en beleid passen bij de actuele klinische praktijk."
+  }
+}

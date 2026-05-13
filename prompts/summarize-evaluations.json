@@ -1,0 +1,28 @@
+{
+  "id": "summarize-evaluations",
+  "category": "evaluation",
+  "title": {
+    "en": "Summarize student evaluations",
+    "nl": "Studentenevaluaties samenvatten"
+  },
+  "preview": {
+    "en": "Summarize student evaluation comments into themes, strengths, concerns, and concrete improvement actions.",
+    "nl": "Vat studentenevaluaties samen in thema's, sterke punten, zorgen en concrete verbeteracties."
+  },
+  "explanation": {
+    "en": "This prompt helps you summarize student evaluation comments into themes, strengths, concerns, and actionable improvement suggestions, while staying cautious about overclaiming from small numbers of comments.",
+    "nl": "Deze prompt helpt je studentenevaluatiecommentaren samen te vatten in thema's, sterke punten, zorgen en bruikbare verbetervoorstellen, en daarbij voorzichtig te zijn met conclusies op basis van weinig reacties."
+  },
+  "fillIn": {
+    "en": "Paste the student evaluation comments and specify the course or session, learner level, number of comments, type of evaluation, and language. Remove any names or identifying details before pasting.",
+    "nl": "Plak de evaluatiecommentaren en geef de cursus of les, het niveau van de student, het aantal reacties, het type evaluatie en de taal aan. Verwijder namen en herleidbare gegevens voordat je commentaren plakt."
+  },
+  "prompt": {
+    "en": "You are an experienced teacher who analyses student evaluations.\nSummarize the evaluation comments below into themes and concrete actions.\n\nComments:\n[paste student evaluation comments here]\n\nContext:\n- Course or session: [name]\n- Learner level: [e.g. second-year undergraduates]\n- Number of comments: [e.g. 23]\n- Type of evaluation: [e.g. open comments, mid-course feedback, end-of-course evaluation]\n- Language: [English / Dutch]\n\nPlease:\n1. Identify the main themes.\n2. For each theme, separate strengths and concerns.\n3. Note how often each theme appears (e.g. \"mentioned by several students\").\n4. Be careful not to overclaim from a small number of comments. Use cautious language.\n5. Suggest 3–6 concrete, realistic improvement actions.\n6. Flag any comment that may require special attention (e.g. safety, bullying, mental health) without quoting it in full.\n\nReturn:\n- A short overall summary\n- A themes table (theme, strengths, concerns, frequency)\n- A list of concrete improvement actions\n- A note on the limits of this analysis (sample size, possible bias)",
+    "nl": "Je bent een ervaren docent die studentenevaluaties analyseert.\nVat de onderstaande evaluatiecommentaren samen in thema's en concrete acties.\n\nCommentaren:\n[plak hier de evaluatiecommentaren]\n\nContext:\n- Cursus of les: [naam]\n- Niveau van de student: [bijv. tweedejaars bachelor]\n- Aantal reacties: [bijv. 23]\n- Type evaluatie: [bijv. open commentaren, tussentijdse feedback, eindevaluatie]\n- Taal: [Nederlands / Engels]\n\nDoe het volgende:\n1. Identificeer de belangrijkste thema's.\n2. Splits per thema sterke punten en zorgen.\n3. Geef aan hoe vaak een thema voorkomt (bijv. \"door meerdere studenten genoemd\").\n4. Wees voorzichtig met conclusies op basis van weinig reacties. Gebruik voorzichtige formuleringen.\n5. Stel 3–6 concrete, realistische verbeteracties voor.\n6. Markeer commentaren die mogelijk extra aandacht nodig hebben (bijv. veiligheid, pesten, mentale gezondheid), zonder ze volledig te citeren.\n\nGeef terug:\n- Korte algemene samenvatting\n- Themataabel (thema, sterke punten, zorgen, frequentie)\n- Lijst met concrete verbeteracties\n- Opmerking over de beperkingen van deze analyse (aantal reacties, mogelijke bias)"
+  },
+  "tips": {
+    "en": "Remove all names and identifying details before pasting comments. Be careful with strong conclusions from few responses, and always follow up directly on signals about safety or wellbeing.",
+    "nl": "Verwijder alle namen en herleidbare gegevens voordat je commentaren plakt. Wees voorzichtig met sterke conclusies bij weinig reacties en volg signalen over veiligheid of welzijn altijd persoonlijk op."
+  }
+}

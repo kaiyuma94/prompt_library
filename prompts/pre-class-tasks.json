@@ -1,0 +1,28 @@
+{
+  "id": "pre-class-tasks",
+  "category": "curriculum",
+  "title": {
+    "en": "Design pre-class preparation tasks",
+    "nl": "Voorbereidingsopdrachten ontwerpen"
+  },
+  "preview": {
+    "en": "Design short, useful preparation tasks that help students arrive at class ready to engage.",
+    "nl": "Ontwerp korte, nuttige voorbereidingsopdrachten waarmee studenten goed voorbereid in de les komen."
+  },
+  "explanation": {
+    "en": "This prompt helps you design short, useful preparation tasks for a session, so students arrive ready to engage without overloading them with reading.",
+    "nl": "Deze prompt helpt je korte, nuttige voorbereidingsopdrachten te maken voor een les, zodat studenten goed voorbereid binnenkomen zonder te worden overspoeld met literatuur."
+  },
+  "fillIn": {
+    "en": "Specify topic, learner level, what the session will do, reasonable preparation time, available materials, and language.",
+    "nl": "Geef het onderwerp, het niveau van de student, wat er in de les gaat gebeuren, een redelijke voorbereidingstijd, het beschikbare materiaal en de taal aan."
+  },
+  "prompt": {
+    "en": "You are an experienced teacher who designs effective pre-class preparation.\nDesign preparation tasks for the session below.\n\nInput:\n- Topic of the session: [topic]\n- What the session will do: [short description]\n- Course: [course name]\n- Learner level: [e.g. first-year undergraduates]\n- Reasonable preparation time: [e.g. 45 minutes]\n- Available materials: [paste links / chapters / videos, or write \"please suggest types of material\"]\n- Language: [English / Dutch]\n\nPlease return:\n1. The purpose of the preparation in one sentence.\n2. The specific tasks students should do (read, watch, try, answer), with realistic time estimates.\n3. 3–5 short focus questions students answer while preparing.\n4. A short submission or sharing mechanism (e.g. one note to post, one question to bring).\n5. How I will use their preparation in the session (so it feels worth doing).\n6. A short note on accessibility and equity (what if students cannot access a resource).\n\nKeep the workload realistic and the value visible.",
+    "nl": "Je bent een ervaren docent die effectieve voorbereiding ontwerpt.\nOntwerp voorbereidingsopdrachten voor de onderstaande les.\n\nInput:\n- Onderwerp van de les: [onderwerp]\n- Wat de les gaat doen: [korte beschrijving]\n- Cursus: [naam cursus]\n- Niveau van de student: [bijv. eerstejaarsbachelor]\n- Redelijke voorbereidingstijd: [bijv. 45 minuten]\n- Beschikbaar materiaal: [plak links / hoofdstukken / video's, of schrijf \"stel zelf typen materiaal voor\"]\n- Taal: [Nederlands / Engels]\n\nGeef terug:\n1. Doel van de voorbereiding in één zin.\n2. Concrete taken die studenten moeten doen (lezen, kijken, proberen, beantwoorden) met realistische tijdsinschatting.\n3. 3–5 korte focusvragen die studenten tijdens de voorbereiding beantwoorden.\n4. Korte inlever- of deelvorm (bijv. één notitie posten, één vraag meenemen).\n5. Hoe ik hun voorbereiding in de les gebruik (zodat het de moeite waard voelt).\n6. Korte opmerking over toegankelijkheid en gelijkheid (wat als een student geen toegang heeft tot een bron).\n\nHoud de werklast realistisch en de meerwaarde zichtbaar."
+  },
+  "tips": {
+    "en": "Less is more. Pick the smallest amount of preparation that lets the session work. Students prepare when they see what they gain and how it is used.",
+    "nl": "Minder is meer. Kies de kleinst mogelijke voorbereiding waarmee de les werkt. Studenten bereiden zich voor als ze zien wat het ze oplevert en hoe het gebruikt wordt."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "improve-mcq",
+  "category": "assessment",
+  "title": {
+    "en": "Improve an existing multiple-choice question",
+    "nl": "Verbeter een bestaande meerkeuzevraag"
+  },
+  "preview": {
+    "en": "Polish a multiple-choice question while keeping its correct answer and number of options.",
+    "nl": "Verbeter een meerkeuzevraag met behoud van het juiste antwoord en aantal opties."
+  },
+  "explanation": {
+    "en": "This prompt helps you improve an existing multiple-choice question so the stem is clearer, the distractors are more plausible, and there is one best answer, without changing the correct answer or the number of options.",
+    "nl": "Deze prompt helpt je een bestaande meerkeuzevraag te verbeteren: een helderere stam, plausibelere afleiders en één duidelijk beste antwoord, zonder het juiste antwoord of het aantal opties te veranderen."
+  },
+  "fillIn": {
+    "en": "Replace the placeholders with your course name and learner level, and paste the full multiple-choice question including all options and the correct answer.",
+    "nl": "Vervang de placeholders door je vaknaam en het niveau van de student en plak de volledige meerkeuzevraag inclusief alle opties en het juiste antwoord."
+  },
+  "prompt": {
+    "en": "You are an experienced item-writer for higher education.\nI will give you a multiple-choice question used for [course name] at [learner level, e.g. second-year undergraduates]. Please improve it for use as a teaching or assessment item.\n\nQuestion:\n[paste your MCQ including the stem, all options, and indicate the correct answer]\n\nPlease:\n1. Keep the same number of options.\n2. Keep the existing correct answer unless it is clearly wrong. If it is wrong, correct it and explain why.\n3. Improve the stem so it is clear, focused, and relevant to the course content. Avoid unnecessary information, negative wording, and options like \"all of the above\" or \"none of the above\".\n4. Improve the distractors so they are plausible, homogeneous in length and style, and reflect realistic misconceptions.\n5. Ensure there is one best answer.\n6. Provide a short rationale for the correct answer and for why each distractor is wrong.\n\nReturn the result in this format:\n- Improved stem\n- Options (A, B, C, D, ...)\n- Correct answer\n- Rationale per option\n- Brief summary of the changes you made and why\n\nFlag any factual content you are not fully sure about, so I can verify it before use.",
+    "nl": "Je bent een ervaren itemontwikkelaar voor het hoger onderwijs.\nIk geef je een meerkeuzevraag voor [vaknaam] op [niveau van de student, bijvoorbeeld tweedejaars bachelor]. Verbeter deze vraag voor gebruik als oefen- of toetsvraag.\n\nVraag:\n[plak hier de volledige vraag met alle opties en geef aan welk antwoord juist is]\n\nDoe het volgende:\n1. Houd hetzelfde aantal antwoordopties aan.\n2. Behoud het juiste antwoord, tenzij dat duidelijk fout is. Verbeter het dan en leg uit waarom.\n3. Verbeter de stam (vraagtekst): helder, gericht en relevant voor de cursusinhoud. Vermijd overbodige informatie, negatieve formuleringen en opties zoals \"alle bovenstaande\" of \"geen van bovenstaande\".\n4. Verbeter de afleiders: plausibel, vergelijkbaar in lengte en stijl, en gebaseerd op realistische misvattingen.\n5. Zorg dat er één duidelijk beste antwoord is.\n6. Geef per optie een korte onderbouwing waarom deze juist of onjuist is.\n\nGeef het resultaat in dit format:\n- Verbeterde stam\n- Opties (A, B, C, D, ...)\n- Juiste antwoord\n- Onderbouwing per optie\n- Korte samenvatting van de aanpassingen en waarom\n\nMarkeer feitelijke inhoud waarover je twijfelt, zodat ik die kan controleren voordat ik de vraag gebruik."
+  },
+  "tips": {
+    "en": "Always verify the factual content and the correctness of the answer against your course materials and trusted sources before using the question with students. Ask a colleague to peer-review the item before high-stakes use.",
+    "nl": "Controleer altijd de feitelijke inhoud en het juiste antwoord aan de hand van je cursusmateriaal en betrouwbare bronnen voordat je de vraag gebruikt. Laat de vraag bij voorkeur door een collega meelezen voordat je hem inzet voor een toetsmoment met gevolgen."
+  }
+}

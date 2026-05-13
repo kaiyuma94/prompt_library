@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Prompt Library for University Teaching</title>
+  <meta name="description" content="A practical bilingual (English / Dutch) library of AI prompts for university teachers, across all disciplines." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f7a8c'/%3E%3Ctext x='32' y='42' font-size='34' text-anchor='middle' fill='white' font-family='Arial, sans-serif' font-weight='700'%3EAI%3C/text%3E%3C/svg%3E" />
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skipLink">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-logo" aria-hidden="true">AI</div>
+        <div class="brand-text">
+          <h1 class="brand-title" data-i18n="siteTitle">AI Prompt Library for University Teaching</h1>
+          <p class="brand-subtitle" data-i18n="siteSubtitle">Practical prompts to help university teachers use AI in everyday education tasks.</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <div class="lang-toggle" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang-set="nl" aria-pressed="false">Nederlands</button>
+          <button type="button" class="lang-btn is-active" data-lang-set="en" aria-pressed="true">English</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="intro" aria-labelledby="introHeading">
+    <div class="container">
+      <h2 id="introHeading" class="intro-title" data-i18n="introTitle">How to use this library</h2>
+      <ol class="intro-steps">
+        <li>
+          <strong data-i18n="step1Title">Pick a prompt.</strong>
+          <span data-i18n="step1Body">Browse by category or use the search box to find a prompt that matches your task.</span>
+        </li>
+        <li>
+          <strong data-i18n="step2Title">Read what it does.</strong>
+          <span data-i18n="step2Body">Each prompt has a short explanation and a note about what you need to fill in.</span>
+        </li>
+        <li>
+          <strong data-i18n="step3Title">Copy and personalise.</strong>
+          <span data-i18n="step3Body">Replace the placeholders in square brackets with your own course, level, and content.</span>
+        </li>
+        <li>
+          <strong data-i18n="step4Title">Review the output.</strong>
+          <span data-i18n="step4Body">Always check the AI's output for accuracy, especially for factual and assessment content.</span>
+        </li>
+      </ol>
+
+      <div class="notice" role="note">
+        <h3 class="notice-title" data-i18n="noticeTitle">Responsible use</h3>
+        <ul class="notice-list">
+          <li data-i18n="noticeItem1">Do not enter confidential, personal, sensitive, or copyrighted material unless this is allowed by your institution.</li>
+          <li data-i18n="noticeItem2">Always verify factual, educational, and assessment-related outputs before using them with students.</li>
+          <li data-i18n="noticeItem3">AI can support teachers but does not replace professional judgement.</li>
+          <li data-i18n="noticeItem4">Follow your local institutional policy on AI use and be transparent with students and colleagues.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <main id="main" class="container main">
+    <section class="controls" aria-label="Filter and search">
+      <div class="search-wrap">
+        <label class="visually-hidden" for="searchInput" data-i18n="searchLabel">Search prompts</label>
+        <input
+          id="searchInput"
+          type="search"
+          class="search-input"
+          autocomplete="off"
+          placeholder="Search prompts..."
+          data-i18n-placeholder="searchPlaceholder"
+        />
+      </div>
+      <div class="filters" role="group" aria-label="Categories">
+        <button type="button" class="filter-btn is-active" data-filter="all" data-i18n="filterAll">All</button>
+        <!-- Category buttons added dynamically -->
+      </div>
+    </section>
+
+    <p class="results-summary" id="resultsSummary" aria-live="polite"></p>
+
+    <section class="grid" id="promptGrid" aria-label="Prompts"></section>
+
+    <p class="empty-state" id="emptyState" hidden data-i18n="emptyState">No prompts match your search. Try a different word or clear the filter.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+        <p data-i18n="footerText">An open, practical prompt library for university teaching. Content is provided as guidance, not as institutional policy.</p>
+      <p class="footer-meta">
+        <a href="README.md" data-i18n="readmeLink">README</a>
+        <span aria-hidden="true">·</span>
+        <a href="prompts/" data-i18n="dataLink">Prompt files</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- Prompt detail modal -->
+  <div class="modal" id="modal" hidden aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <header class="modal-header">
+        <div class="modal-meta">
+          <span class="badge" id="modalCategory"></span>
+        </div>
+        <h2 class="modal-title" id="modalTitle"></h2>
+        <button type="button" class="modal-close" aria-label="Close" data-close-modal>&times;</button>
+      </header>
+      <div class="modal-body">
+        <section class="modal-section">
+          <h3 class="section-title" data-i18n="aboutTitle">About this prompt</h3>
+          <p id="modalExplanation"></p>
+        </section>
+        <section class="modal-section">
+          <h3 class="section-title" data-i18n="fillInTitle">What you need to fill in</h3>
+          <p id="modalFillIn"></p>
+        </section>
+        <section class="modal-section">
+          <h3 class="section-title" data-i18n="promptTitle">The prompt</h3>
+          <div class="prompt-box">
+            <textarea id="modalPromptText" readonly rows="14" aria-label="Prompt text"></textarea>
+            <div class="prompt-actions">
+              <button type="button" class="btn btn-primary" id="modalCopyBtn" data-i18n="copyPrompt">Copy prompt</button>
+              <span class="copy-feedback" id="modalCopyFeedback" aria-live="polite"></span>
+            </div>
+          </div>
+        </section>
+        <section class="modal-section" id="modalTipsSection">
+          <h3 class="section-title" data-i18n="tipsTitle">Tips &amp; cautions</h3>
+          <p id="modalTips"></p>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
